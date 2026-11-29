@@ -70,7 +70,7 @@ Re-running the experiments: Python 3, NumPy, pandas, scikit-learn, SciPy, Tensor
 
 ## Data availability
 
-The raw thermal and MOS sensor recordings belong to the dataset of [22] (one acquisition session, 28 internal and 12 holdout recordings). They are available from the corresponding author on reasonable request.
+The dataset of [22] (raw thermal-camera and MOS-sensor recordings of one acquisition session: 28 internal and 12 holdout recordings) is **private and is not included in this repository**. It is shared through Google Drive by the corresponding author (Tukadi, tukadi@itats.ac.id) on reasonable request. The cross-check (`verify_tables.py`) does not need the dataset; re-running the experiments in `code/` does.
 
 ## License
 
