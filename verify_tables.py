@@ -372,8 +372,8 @@ check('Abstract', 'missed leak frames S+B (five-seed mean)', '2.4', b9[b9.config
 check('Abstract', 'flammable->non-flammable A', '52.8', b9[b9.config == 'A']['Flam→nonflam s=1 (sum)'].mean(), 'R9/R9b_per_seed_all.csv')
 check('Abstract', 'flammable->non-flammable S+B', '0', b9[b9.config == 'FINAL S+B']['Flam→nonflam s=1 (sum)'].mean(), 'R9/R9b_per_seed_all.csv')
 check('Abstract', 'healthy frames escalated by S+B (%) = 100 - coverage', '5.8', 100 - b9[b9.config == 'FINAL S+B']['Healthy coverage (%)'].mean(), 'R9/R9b_per_seed_all.csv')
-check('3.7', 'S+B healthy frames escalated, seed 42 (%)', '5.9', 100 - hc.loc['S+B', 'Healthy coverage (%)'], 'R78/R78_summary_for_paper.csv')
-check('3.7', 'S+B healthy maintenance alerts (%)', '38.4', hc.loc['S+B', 'Healthy alerts (%)'], 'R78/R78_summary_for_paper.csv')
+check('3.7', 'S+B healthy frames escalated, five-seed mean (%)', '5.8', 100 - b9[b9.config == 'FINAL S+B']['Healthy coverage (%)'].mean(), 'R9/R9b_per_seed_all.csv')
+check('3.7', 'S+B healthy maintenance alerts, five-seed mean (%)', '38.4', b9[b9.config == 'FINAL S+B']['Healthy alerts (%)'].mean(), 'R9/R9b_per_seed_all.csv')
 check('3.7', 'maintenance-alert episodes / min, A', '3.2', ob[(ob.data == 'holdout') & (ob.config == 'A')]['alert episodes / min'].iloc[0], 'R11/R11_operator_burden_healthy.csv')
 check('3.7', 'maintenance-alert episodes / min, S+B', '1.2', ob[(ob.data == 'holdout') & (ob.config == 'S+B')]['alert episodes / min'].iloc[0], 'R11/R11_operator_burden_healthy.csv')
 
