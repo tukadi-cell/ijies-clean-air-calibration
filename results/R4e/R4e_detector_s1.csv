@@ -1,0 +1,9 @@
+data,external,external,internal,internal
+indicator,cam,cons,cam,cons
+fault,,,,
+Camera: occlusion,0.0,0.915,0.0,0.943
+Camera: dead,0.0,0.915,0.0,0.943
+Camera: occlusion + noise,0.855,0.915,0.853,0.945
+Camera: covered lens + noise,0.855,0.915,0.856,0.945
+"Camera: covered lens, +2 °C",1.0,0.915,1.0,0.945
+Camera: frozen frame,0.564,0.482,0.524,0.491

@@ -1,0 +1,1081 @@
+data,fault,severity,config,model,recording,class,gas recording,frames,minutes,missed leak frames,detected (event),first alarm or escalation (s),flam→nonflam (majority),escalation episodes,escalation time (s),alert episodes,alert time (s),gas false-alarm episodes,gas false-alarm time (s)
+internal,healthy,0.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,6,3.0476009845733643,0,0.0
+internal,healthy,0.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,7,3.553059458732605,0,0.0
+internal,healthy,0.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,8,4.570073843002319,0,0.0
+internal,healthy,0.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,5,2.537190318107605,0,0.0
+internal,healthy,0.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,0.5072729587554932,4,24.498888850212097,0,0.0
+internal,healthy,0.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,0.5069769620895386,7,14.782972812652588,0,0.0
+internal,healthy,0.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,6,3.0476009845733643,0,0.0
+internal,healthy,0.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,7,3.553059458732605,1,0.5075799226760864
+internal,healthy,0.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,8,4.570073843002319,0,0.0
+internal,healthy,0.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,5,2.537190318107605,0,0.0
+internal,healthy,0.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,0.5072729587554932,4,24.498888850212097,0,0.0
+internal,healthy,0.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,0.5069769620895386,7,14.782972812652588,0,0.0
+internal,healthy,0.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,1,1.026268482208252,0,0.0
+internal,healthy,0.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,healthy,0.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,5,15.833314776420593,0,0.0
+internal,healthy,0.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,healthy,0.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,1.0145049095153809,3,27.04877495765686,0,0.0
+internal,healthy,0.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,0,0.0,5,13.241864919662476,0,0.0
+internal,healthy,0.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,1,1.026268482208252,0,0.0
+internal,healthy,0.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,healthy,0.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,5,15.833314776420593,0,0.0
+internal,healthy,0.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,healthy,0.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,1.0145049095153809,3,27.04877495765686,0,0.0
+internal,healthy,0.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,0,0.0,5,13.241864919662476,0,0.0
+internal,Sensor: all channels dead,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,6,3.0476009845733643,1,60.253865480422974,0,0.0
+internal,Sensor: all channels dead,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,7,3.553059458732605,1,60.25836992263794,0,0.0
+internal,Sensor: all channels dead,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: all channels dead,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,3,True,0.0,False,8,4.574254512786865,1,60.24326300621033,0,0.0
+internal,Sensor: all channels dead,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: all channels dead,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: all channels dead,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,6,3.0476009845733643,1,60.253865480422974,0,0.0
+internal,Sensor: all channels dead,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,7,3.553059458732605,1,60.25836992263794,0,0.0
+internal,Sensor: all channels dead,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: all channels dead,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,3,True,0.0,False,8,4.574254512786865,1,60.24326300621033,0,0.0
+internal,Sensor: all channels dead,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: all channels dead,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: all channels dead,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,1.026268482208252,1,60.253865480422974,0,0.0
+internal,Sensor: all channels dead,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Sensor: all channels dead,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: all channels dead,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: all channels dead,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: all channels dead,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Sensor: all channels dead,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,1.026268482208252,1,60.253865480422974,0,0.0
+internal,Sensor: all channels dead,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Sensor: all channels dead,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: all channels dead,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: all channels dead,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: all channels dead,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Sensor: drift,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,60.253865480422974,0,0.0,0,0.0
+internal,Sensor: drift,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,1,60.25836992263794,0,0.0,0,0.0
+internal,Sensor: drift,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: drift,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,11,6.096568703651428,1,60.24326300621033,0,0.0
+internal,Sensor: drift,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: drift,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: drift,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,60.253865480422974,0,0.0,0,0.0
+internal,Sensor: drift,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,1,60.25836992263794,0,0.0,0,0.0
+internal,Sensor: drift,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: drift,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,11,6.096568703651428,1,60.24326300621033,0,0.0
+internal,Sensor: drift,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: drift,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: drift,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,60.253865480422974,0,0.0,0,0.0
+internal,Sensor: drift,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,1,60.25836992263794,0,0.0,0,0.0
+internal,Sensor: drift,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: drift,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: drift,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: drift,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Sensor: drift,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,60.253865480422974,0,0.0,0,0.0
+internal,Sensor: drift,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,1,60.25836992263794,0,0.0,0,0.0
+internal,Sensor: drift,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: drift,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: drift,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: drift,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Sensor: noise,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,8,46.945348024368286,9,36.24395751953125,1,0.507933497428894
+internal,Sensor: noise,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,6,48.501980662345886,10,42.8991996049881,1,0.5075799226760864
+internal,Sensor: noise,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: noise,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,11,6.096568703651428,2,58.70569205284119,0,0.0
+internal,Sensor: noise,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: noise,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: noise,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,9,44.38690650463104,9,36.24395751953125,3,1.5238004922866821
+internal,Sensor: noise,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,6,48.501980662345886,10,42.8991996049881,2,1.0151598453521729
+internal,Sensor: noise,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: noise,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,11,6.096568703651428,2,58.70569205284119,0,0.0
+internal,Sensor: noise,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: noise,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: noise,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,8,38.78070688247681,6,23.979839205741882,0,0.0
+internal,Sensor: noise,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,6,37.253525733947754,10,28.062411189079285,0,0.0
+internal,Sensor: noise,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: noise,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: noise,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: noise,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Sensor: noise,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,8,38.78070688247681,6,23.979839205741882,0,0.0
+internal,Sensor: noise,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,6,37.253525733947754,10,28.062411189079285,0,0.0
+internal,Sensor: noise,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: noise,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: noise,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: noise,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,6,3.0476009845733643,1,60.253865480422974,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,7,3.553059458732605,1,60.25836992263794,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,1,True,0.0,False,10,5.589130640029907,1,60.24326300621033,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,6,3.0476009845733643,1,60.253865480422974,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,7,3.553059458732605,1,60.25836992263794,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,8,4.570073843002319,1,60.23940396308899,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,1,True,0.0,False,10,5.589130640029907,1,60.24326300621033,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,1.0145459175109863,1,60.24000000953674,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,6,4.577260851860046,1,60.236799001693726,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,1.026268482208252,1,60.253865480422974,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,1,1.026268482208252,1,60.253865480422974,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,5,15.833314776420593,5,45.93414795398712,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,2.549851894378662,2,58.708253026008606,0,0.0
+internal,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,3,2.5310369729995728,1,59.226385951042175,0,0.0
+internal,Camera: occlusion,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,3,23.991615891456604,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.71268892288208,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,1,60.23940396308899,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,1,60.24326300621033,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,60.24000000953674,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,60.236799001693726,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,25.51342797279358,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.710827946662903,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,1,60.23940396308899,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,1,60.24326300621033,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,60.24000000953674,0,0.0,0,0.0
+internal,Camera: occlusion,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,60.236799001693726,0,0.0,0,0.0
+internal,Camera: global offset,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,1,60.253865480422974,0,0.0
+internal,Camera: global offset,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Camera: global offset,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: global offset,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Camera: global offset,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,4,4.058138847351074,7,28.055869698524475,0,0.0
+internal,Camera: global offset,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,0.5069769620895386,9,15.796926736831665,0,0.0
+internal,Camera: global offset,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,1,60.253865480422974,0,0.0
+internal,Camera: global offset,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Camera: global offset,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: global offset,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Camera: global offset,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,7,True,0.5027120113372803,False,4,4.058138847351074,7,28.055869698524475,0,0.0
+internal,Camera: global offset,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,0.5069769620895386,9,15.796926736831665,0,0.0
+internal,Camera: global offset,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,1,60.253865480422974,0,0.0
+internal,Camera: global offset,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Camera: global offset,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: global offset,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Camera: global offset,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,4.582653045654297,6,29.580382704734802,0,0.0
+internal,Camera: global offset,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,2.5407570600509644,9,19.870484948158264,0,0.0
+internal,Camera: global offset,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,1,60.253865480422974,0,0.0
+internal,Camera: global offset,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,1,60.25836992263794,0,0.0
+internal,Camera: global offset,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: global offset,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,1,60.24326300621033,0,0.0
+internal,Camera: global offset,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,1,True,0.5027120113372803,False,2,4.582653045654297,6,29.580382704734802,0,0.0
+internal,Camera: global offset,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,2.5407570600509644,9,19.870484948158264,0,0.0
+internal,Camera: blur,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,4,3.564205288887024,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,True,0,0.0,3,23.991615891456604,0,0.0
+internal,Camera: blur,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,0,0.0,2,10.71268892288208,0,0.0
+internal,Camera: blur,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,3,True,0.0,False,8,12.237012386322021,0,0.0,0,0.0
+internal,Camera: blur,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,True,0,0.0,3,23.991615891456604,0,0.0
+internal,Camera: blur,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,0,0.0,2,10.71268892288208,0,0.0
+internal,Camera: blur,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,True,0,0.0,2,25.51342797279358,0,0.0
+internal,Camera: blur,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,0,0.0,2,10.710827946662903,0,0.0
+internal,Camera: blur,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,3,5.10315215587616,0,0.0,0,0.0
+internal,Camera: blur,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,True,0,0.0,2,25.51342797279358,0,0.0
+internal,Camera: blur,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,0,0.0,2,10.710827946662903,0,0.0
+internal,Camera: dead pixels,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: dead pixels,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,1,0.507438063621521,9,30.12410259246826,0,0.0
+internal,Camera: dead pixels,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,3,23.991615891456604,3,36.24331986904144,0,0.0
+internal,Camera: dead pixels,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.71268892288208,3,49.49275887012482,0,0.0
+internal,Camera: dead pixels,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: dead pixels,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,6,51.05105531215668,9,30.12410259246826,0,0.0
+internal,Camera: dead pixels,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,3,23.991615891456604,3,36.24331986904144,0,0.0
+internal,Camera: dead pixels,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.71268892288208,3,49.49275887012482,0,0.0
+internal,Camera: dead pixels,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: dead pixels,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,6,45.41963732242584,0,0.0
+internal,Camera: dead pixels,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,25.51342797279358,3,35.72981095314026,0,0.0
+internal,Camera: dead pixels,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.710827946662903,3,49.510931849479675,0,0.0
+internal,Camera: dead pixels,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead pixels,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,1,60.23940396308899,0,0.0
+internal,Camera: dead pixels,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,5,16.333832263946533,6,45.41963732242584,0,0.0
+internal,Camera: dead pixels,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,25.51342797279358,3,35.72981095314026,0,0.0
+internal,Camera: dead pixels,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.710827946662903,3,49.510931849479675,0,0.0
+internal,Camera: dead,1.0,A,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,3,23.991615891456604,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.71268892288208,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,1,60.23940396308899,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,1,60.24326300621033,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,60.24000000953674,0,0.0,0,0.0
+internal,Camera: dead,1.0,A,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,60.236799001693726,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,seen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,seen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,seen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,seen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,seen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,2,25.51342797279358,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,seen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,2,10.710827946662903,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,unseen,Clean air_0,Clean air,False,115,1.004231091340383,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,unseen,Clean air_4,Clean air,False,118,1.0043061653772989,0,,,False,0,0.0,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,unseen,HFC_1,HFC,True,118,1.003990066051483,0,True,0.0,False,1,60.23940396308899,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,unseen,Isobutane_3,Isobutane,True,118,1.0040543834368387,0,True,0.0,False,1,60.24326300621033,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,unseen,LPG_0,LPG,True,118,1.0040000001589457,0,True,0.0,False,1,60.24000000953674,0,0.0,0,0.0
+internal,Camera: dead,1.0,S,unseen,LPG_4,LPG,True,118,1.0039466500282288,0,True,0.0,False,1,60.236799001693726,0,0.0,0,0.0
+holdout,healthy,0.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,1,0.5082229375839233,3,1.52466881275177,2,1.0164458751678467
+holdout,healthy,0.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,2,2.5513259172439575,2,1.015333890914917,6,3.046001672744751
+holdout,healthy,0.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,4,3.5683727264404297,6,3.044813632965088,9,6.101104378700256
+holdout,healthy,0.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,0,0.0,0,0.0
+holdout,healthy,0.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,0.5071260929107666,0,0.0
+holdout,healthy,0.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,2,1.0141119956970215,0,0.0
+holdout,healthy,0.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,1.5306450128555298,4,22.972042322158813,0,0.0
+holdout,healthy,0.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,8,5.0696165561676025,0,0.0
+holdout,healthy,0.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,3,2.031233787536621,3,46.45417082309723,0,0.0
+holdout,healthy,0.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,5,2.5349897146224976,6,36.218987584114075,0,0.0
+holdout,healthy,0.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,healthy,0.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,2,58.1853461265564,0,0.0
+holdout,healthy,0.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,3,1.52466881275177,6,3.549556612968445
+holdout,healthy,0.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,2,2.5513259172439575,2,1.015333890914917,10,7.62623655796051
+holdout,healthy,0.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,0.5074689388275146,6,3.044813632965088,11,21.910871267318726
+holdout,healthy,0.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,0,0.0,0,0.0
+holdout,healthy,0.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,0.5071260929107666,0,0.0
+holdout,healthy,0.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,2,1.0141119956970215,0,0.0
+holdout,healthy,0.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,1.5306450128555298,4,22.972042322158813,0,0.0
+holdout,healthy,0.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,8,5.0696165561676025,0,0.0
+holdout,healthy,0.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,3,2.031233787536621,3,46.45417082309723,0,0.0
+holdout,healthy,0.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,5,2.5349897146224976,6,36.218987584114075,0,0.0
+holdout,healthy,0.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,healthy,0.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,2,58.1853461265564,0,0.0
+holdout,healthy,0.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,1.0164458751678467,0,0.0
+holdout,healthy,0.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,2,3.0585267543792725,0,0.0
+holdout,healthy,0.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,0.5074689388275146,4,6.112040758132935,0,0.0
+holdout,healthy,0.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,0,0.0,0,0.0
+holdout,healthy,0.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,4,17.850693106651306,0,0.0
+holdout,healthy,0.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,5,8.147963643074036,0,0.0
+holdout,healthy,0.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,42.361323833465576,0,0.0
+holdout,healthy,0.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,2.0213998556137085,5,36.726834774017334,0,0.0
+holdout,healthy,0.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,healthy,0.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,healthy,0.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,1.0164458751678467,0,0.0
+holdout,healthy,0.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,2,3.0585267543792725,0,0.0
+holdout,healthy,0.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,0.5074689388275146,4,6.112040758132935,5,8.147620797157288
+holdout,healthy,0.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,0,0.0,0,0.0
+holdout,healthy,0.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,4,17.850693106651306,0,0.0
+holdout,healthy,0.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,5,8.147963643074036,0,0.0
+holdout,healthy,0.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,42.361323833465576,0,0.0
+holdout,healthy,0.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,2.0213998556137085,5,36.726834774017334,0,0.0
+holdout,healthy,0.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,healthy,0.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,healthy,0.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,5.089558839797974,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,4,11.21712064743042,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,5,22.44168770313263,1,2.5429179668426514,0,0.0
+holdout,healthy,0.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,2,43.8961101770401,0,0.0
+holdout,healthy,0.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,4,9.675126671791077,0,0.0
+holdout,healthy,0.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,3,52.062068819999695,0,0.0
+holdout,healthy,0.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,2,52.04656183719635,0,0.0
+holdout,healthy,0.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,healthy,0.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,healthy,0.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,5.089558839797974,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,4,11.21712064743042,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,7,16.823410511016846,1,2.5429179668426514,5,9.175574779510498
+holdout,healthy,0.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,healthy,0.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,2,43.8961101770401,0,0.0
+holdout,healthy,0.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,4,9.675126671791077,0,0.0
+holdout,healthy,0.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,3,52.062068819999695,0,0.0
+holdout,healthy,0.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,2,52.04656183719635,0,0.0
+holdout,healthy,0.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,healthy,0.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,3,1.52466881275177,2,58.41256892681122,2,1.0164458751678467
+holdout,Sensor: all channels dead,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,5,2.5383347272872925,1,60.24749183654785,4,3.5666598081588745
+holdout,Sensor: all channels dead,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,9,5.088233470916748,1,60.240447878837585,7,7.120326519012451
+holdout,Sensor: all channels dead,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,1,60.22593092918396,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,Sensor: all channels dead,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,1,59.717751026153564,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,3,1.52466881275177,2,58.41256892681122,2,1.0164458751678467
+holdout,Sensor: all channels dead,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,5,2.5383347272872925,1,60.24749183654785,4,3.5666598081588745
+holdout,Sensor: all channels dead,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,9,5.088233470916748,1,60.240447878837585,7,7.120326519012451
+holdout,Sensor: all channels dead,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,1,60.22593092918396,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,Sensor: all channels dead,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,1,59.717751026153564,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,1.0164458751678467,2,58.41256892681122,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,2,3.0585267543792725,2,58.71817183494568,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,3,7.6515138149261475,3,54.09584879875183,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,57.672276854515076,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,Sensor: all channels dead,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,1.0164458751678467,2,58.41256892681122,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,2,3.0585267543792725,2,58.71817183494568,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,3,7.6515138149261475,3,54.09584879875183,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,57.672276854515076,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,Sensor: all channels dead,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,3,7.127196788787842,3,56.16032671928406,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,5,19.36865985393524,6,44.90666162967682,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,2,58.691956877708435,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,3,7.127196788787842,3,56.16032671928406,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,5,19.36865985393524,6,44.90666162967682,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,2,58.691956877708435,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: all channels dead,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: drift,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,58.41256892681122,2,1.0164458751678467,2,1.0164458751678467
+holdout,Sensor: drift,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,60.24749183654785,4,3.5666598081588745,4,3.5666598081588745
+holdout,Sensor: drift,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,60.240447878837585,7,7.120326519012451,7,7.120326519012451
+holdout,Sensor: drift,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: drift,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: drift,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: drift,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: drift,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: drift,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,6,36.72036361694336,0,0.0
+holdout,Sensor: drift,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: drift,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,3,54.10801804065704,0,0.0
+holdout,Sensor: drift,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,2.0410282611846924,4,46.96585941314697,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,58.41256892681122,2,1.0164458751678467,2,1.0164458751678467
+holdout,Sensor: drift,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,60.24749183654785,4,3.5666598081588745,4,3.5666598081588745
+holdout,Sensor: drift,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,60.240447878837585,7,7.120326519012451,7,7.120326519012451
+holdout,Sensor: drift,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,6,36.72036361694336,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,3,54.10801804065704,0,0.0
+holdout,Sensor: drift,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,2.0410282611846924,4,46.96585941314697,0,0.0
+holdout,Sensor: drift,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,58.41256892681122,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,60.24749183654785,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,60.240447878837585,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: drift,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: drift,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: drift,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: drift,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: drift,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,6,32.12973356246948,0,0.0
+holdout,Sensor: drift,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: drift,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,2,56.65176796913147,0,0.0
+holdout,Sensor: drift,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,3.559975266456604,4,38.271610260009766,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,58.41256892681122,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,60.24749183654785,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,60.240447878837585,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,6,32.12973356246948,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,2,56.65176796913147,0,0.0
+holdout,Sensor: drift,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,3.559975266456604,4,38.271610260009766,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,58.41256892681122,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,60.24749183654785,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,60.240447878837585,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,3,56.66054880619049,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: drift,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,58.41256892681122,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,60.24749183654785,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,60.240447878837585,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,3,56.66054880619049,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: drift,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: noise,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,9,42.566683530807495,8,35.7217652797699,4,2.0328917503356934
+holdout,Sensor: noise,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,6,49.49774754047394,8,46.43801033496857,4,3.5666598081588745
+holdout,Sensor: noise,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,8,45.945884466171265,12,39.259738087654114,8,7.627795457839966
+holdout,Sensor: noise,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: noise,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: noise,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: noise,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: noise,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: noise,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,1,60.22593092918396,0,0.0
+holdout,Sensor: noise,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: noise,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,Sensor: noise,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,1,59.717751026153564,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,10,37.44391655921936,8,35.7217652797699,7,3.5575605630874634
+holdout,Sensor: noise,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,6,49.49774754047394,8,46.43801033496857,6,6.107010722160339
+holdout,Sensor: noise,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,8,45.945884466171265,12,39.259738087654114,8,7.627795457839966
+holdout,Sensor: noise,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,1,60.22593092918396,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,Sensor: noise,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,1,59.717751026153564,0,0.0
+holdout,Sensor: noise,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,8,41.020997643470764,6,22.46677541732788,0,0.0
+holdout,Sensor: noise,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,4,46.46225583553314,11,22.413079500198364,0,0.0
+holdout,Sensor: noise,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,6,46.42880177497864,7,20.397555589675903,0,0.0
+holdout,Sensor: noise,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: noise,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: noise,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: noise,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: noise,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: noise,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,57.672276854515076,0,0.0
+holdout,Sensor: noise,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: noise,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,Sensor: noise,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,8,41.020997643470764,6,22.46677541732788,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,4,46.46225583553314,11,22.413079500198364,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,6,46.42880177497864,7,20.397555589675903,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,57.672276854515076,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,Sensor: noise,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,4,55.33170282840729,3,3.5629788637161255,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,59.22263288497925,3,2.5495187044143677,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,59.216609954833984,3,2.042510747909546,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,2,58.691956877708435,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: noise,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,4,55.33170282840729,3,3.5629788637161255,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,59.22263288497925,3,2.5495187044143677,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,59.216609954833984,3,2.042510747909546,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,2,58.691956877708435,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: noise,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,3,1.52466881275177,2,58.41256892681122,2,1.0164458751678467
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,4,2.030667781829834,1,60.24749183654785,4,3.5666598081588745
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,9,5.088233470916748,1,60.240447878837585,7,7.120326519012451
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,1,60.22593092918396,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,1,59.717751026153564,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,3,1.52466881275177,2,58.41256892681122,2,1.0164458751678467
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,4,2.030667781829834,1,60.24749183654785,4,3.5666598081588745
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,9,5.088233470916748,1,60.240447878837585,7,7.120326519012451
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,0.5079699754714966,1,60.23855495452881,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,1.0142521858215332,1,60.2334930896759,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,2,1.0141119956970215,1,60.23507606983185,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,2.038235068321228,1,60.24483609199524,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,5.0696165561676025,1,60.24869894981384,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,4,2.538733720779419,1,60.22593092918396,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,9,5.068203449249268,1,59.72805094718933,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,5,3.0453479290008545,1,60.23412299156189,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,6,4.579777479171753,1,59.717751026153564,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,1.0164458751678467,2,58.41256892681122,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,2,3.0585267543792725,2,58.71817183494568,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,3,7.6515138149261475,3,54.09584879875183,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,57.672276854515076,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,1.0164458751678467,2,58.41256892681122,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,2,3.0585267543792725,2,58.71817183494568,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,3,7.6515138149261475,3,54.09584879875183,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,3.5644609928131104,2,56.67414212226868,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,5,8.147963643074036,3,55.6548787355423,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,3.57139790058136,2,57.672276854515076,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,4.056723713874817,2,57.663015842437744,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,1.5341089963912964,1,60.23412299156189,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,3,7.127196788787842,3,56.16032671928406,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,5,19.36865985393524,6,44.90666162967682,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,2,58.691956877708435,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,3,7.127196788787842,3,56.16032671928406,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,5,19.36865985393524,6,44.90666162967682,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,1,60.23855495452881,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,0.5071260929107666,1,59.72874200344086,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,1.0230549573898315,1,60.24483609199524,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,1.521621823310852,1,60.24869894981384,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,1.5346059799194336,2,58.691956877708435,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,1.5183188915252686,1,59.20169186592102,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,0.5070440769195557,1,59.717751026153564,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,81,True,0.0,False,8,27.543343782424927,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,71,True,3.581947088241577,False,12,12.717206001281738,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,22.464452266693115,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,3,44.925373792648315,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,34.20439958572388,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,58.695552110672,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,81,True,0.0,False,8,27.543343782424927,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,71,True,3.581947088241577,False,12,23.94293999671936,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,1,60.23507606983185,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,60.24483609199524,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,60.24869894981384,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,60.22593092918396,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,60.2323739528656,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,88,True,0.0,False,8,16.330609679222107,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,72,True,15.820571064949036,False,6,12.249776601791382,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,21.42138707637787,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,44.91497790813446,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,35.702831864356995,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,88,True,0.0,False,8,16.330609679222107,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,72,True,15.820571064949036,False,6,23.475510597229004,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,1,60.23507606983185,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,60.24483609199524,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,60.24869894981384,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,60.22593092918396,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,60.2323739528656,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,60.23855495452881,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,49.00775909423828,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,43.8961101770401,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,8.153504848480225,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,53.59604287147522,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,53.07724392414093,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,60.23855495452881,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,60.2334930896759,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,1,60.23507606983185,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,60.24483609199524,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,60.24869894981384,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,60.22593092918396,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,60.2323739528656,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: global offset,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Camera: global offset,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,1,60.24749183654785,0,0.0
+holdout,Camera: global offset,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,1,60.240447878837585,0,0.0
+holdout,Camera: global offset,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,7,True,0.0,False,3,2.026723027229309,9,6.61746871471405,0,0.0
+holdout,Camera: global offset,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,9,True,0.5047510862350464,False,3,1.5213782787322998,10,8.145478963851929,0,0.0
+holdout,Camera: global offset,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,8,5.07944393157959,0,0.0
+holdout,Camera: global offset,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,22.464452266693115,3,42.36633121967316,0,0.0
+holdout,Camera: global offset,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Camera: global offset,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,3,44.925373792648315,2,14.788989901542664,0,0.0
+holdout,Camera: global offset,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,7,3.5489856004714966,7,38.76485753059387,0,0.0
+holdout,Camera: global offset,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,9,5.075579881668091,1,60.23412299156189,0,0.0
+holdout,Camera: global offset,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,8,5.593865633010864,2,58.1853461265564,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,1,60.24749183654785,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,1,60.240447878837585,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,25,True,0.0,False,9,5.074542880058289,9,6.61746871471405,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,53,True,0.5047510862350464,False,11,16.79888117313385,10,8.145478963851929,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,16,True,0.0,False,5,18.892457127571106,8,5.07944393157959,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,22.464452266693115,3,42.36633121967316,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,3,44.925373792648315,2,14.788989901542664,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,7,3.5489856004714966,7,38.76485753059387,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,9,5.075579881668091,1,60.23412299156189,0,0.0
+holdout,Camera: global offset,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,8,5.593865633010864,2,58.1853461265564,0,0.0
+holdout,Camera: global offset,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Camera: global offset,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,1,60.24749183654785,0,0.0
+holdout,Camera: global offset,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,1,60.240447878837585,0,0.0
+holdout,Camera: global offset,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,21,True,0.0,False,6,22.962114930152893,4,14.781577825546265,0,0.0
+holdout,Camera: global offset,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,21,True,0.5047510862350464,False,4,7.638678431510925,10,15.266220808029175,0,0.0
+holdout,Camera: global offset,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,6,11.211427092552185,0,0.0
+holdout,Camera: global offset,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,21.42138707637787,4,38.7705762386322,0,0.0
+holdout,Camera: global offset,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Camera: global offset,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,44.91497790813446,1,15.299997925758362,0,0.0
+holdout,Camera: global offset,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,6,6.597642660140991,7,41.850316524505615,0,0.0
+holdout,Camera: global offset,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,9,9.159799933433533,4,54.090157985687256,0,0.0
+holdout,Camera: global offset,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,5,7.139506459236145,4,54.09532821178436,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,1,60.24749183654785,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,1,60.240447878837585,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,33,True,0.0,False,6,22.962114930152893,4,14.781577825546265,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,66,True,0.5047510862350464,False,9,18.323718667030334,10,15.266220808029175,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,14,True,0.0,False,5,14.792599081993103,6,11.211427092552185,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,21.42138707637787,4,38.7705762386322,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,44.91497790813446,1,15.299997925758362,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,6,6.597642660140991,7,41.850316524505615,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,9,9.159799933433533,4,54.090157985687256,0,0.0
+holdout,Camera: global offset,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,5,7.139506459236145,4,54.09532821178436,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,1,60.24749183654785,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,1,60.240447878837585,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,1,True,0.0,False,8,10.682499885559082,2,1.0159399509429932,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,4,5.105120301246643,1,0.5071260929107666,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,43.8961101770401,2,16.320011019706726,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,8.153504848480225,3,52.05612087249756,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,53.59604287147522,2,6.61730694770813,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,5,4.563721656799316,4,51.53753185272217,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,3,2.0416669845581055,1,60.23412299156189,0,0.0
+holdout,Camera: global offset,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,1,60.24749183654785,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,1,60.240447878837585,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,7,True,0.0,False,9,15.787763833999634,2,1.0159399509429932,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,6,True,0.0,False,5,41.32323932647705,1,0.5071260929107666,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,5,True,0.0,False,4,22.972674012184143,0,0.0,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,43.8961101770401,2,16.320011019706726,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,8.153504848480225,3,52.05612087249756,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,53.59604287147522,2,6.61730694770813,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,5,4.563721656799316,4,51.53753185272217,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,3,2.0416669845581055,1,60.23412299156189,0,0.0
+holdout,Camera: global offset,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,4.578379273414612,2,57.68344819545746,0,0.0
+holdout,Camera: blur,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,0.5074689388275146,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,0.5075900554656982,3,22.464452266693115,0,0.0
+holdout,Camera: blur,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,3,44.925373792648315,0,0.0
+holdout,Camera: blur,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,0,0.0,4,34.20439958572388,0,0.0
+holdout,Camera: blur,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Camera: blur,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,0,0.0,2,58.695552110672,0,0.0
+holdout,Camera: blur,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,0.5074689388275146,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,1.0151801109313965,3,22.464452266693115,0,0.0
+holdout,Camera: blur,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,2,True,0.0,False,2,1.0145518779754639,0,0.0,0,0.0
+holdout,Camera: blur,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,3,44.925373792648315,0,0.0
+holdout,Camera: blur,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,0,0.0,4,34.20439958572388,0,0.0
+holdout,Camera: blur,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Camera: blur,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,0,0.0,2,58.695552110672,0,0.0
+holdout,Camera: blur,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,3,21.42138707637787,0,0.0
+holdout,Camera: blur,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,1,44.91497790813446,0,0.0
+holdout,Camera: blur,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,0,0.0,4,35.702831864356995,0,0.0
+holdout,Camera: blur,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Camera: blur,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,0,0.0,1,60.227957010269165,0,0.0
+holdout,Camera: blur,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,3,21.42138707637787,0,0.0
+holdout,Camera: blur,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,1,44.91497790813446,0,0.0
+holdout,Camera: blur,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,0,0.0,4,35.702831864356995,0,0.0
+holdout,Camera: blur,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Camera: blur,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,0,0.0,1,60.227957010269165,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,2.5474659204483032,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,2,43.8961101770401,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,2,8.153504848480225,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,2,53.59604287147522,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,0,0.0,2,53.07724392414093,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Camera: blur,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,0,0.0,1,60.227957010269165,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,2.5474659204483032,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,2,43.8961101770401,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,2,8.153504848480225,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,2,53.59604287147522,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,0,0.0,2,53.07724392414093,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Camera: blur,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,0,0.0,1,60.227957010269165,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,3,1.522406816482544,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,3,52.06358194351196,8,27.543343782424927,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,3,42.86187136173248,11,23.435813903808594,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,22.969930171966553,6,33.67900538444519,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,0.5072759389877319,3,57.18765878677368,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,3,44.925373792648315,2,15.81180191040039,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,34.20439958572388,4,26.036397576332092,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,1,2.0253740549087524,0,0.0
+holdout,Camera: dead pixels,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,58.695552110672,3,4.573328137397766,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,3,1.522406816482544,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,3,52.06358194351196,8,27.543343782424927,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,3,42.86187136173248,11,23.435813903808594,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,5,32.15437829494476,6,33.67900538444519,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,8,13.765563488006592,3,57.18765878677368,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,5,47.47599267959595,2,15.81180191040039,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,34.20439958572388,4,26.036397576332092,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,1,2.0253740549087524,0,0.0
+holdout,Camera: dead pixels,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,58.695552110672,3,4.573328137397766,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,2,3.0616538524627686,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,2,56.67437398433685,3,5.597445964813232,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,48.502899169921875,3,13.775350213050842,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,21.42138707637787,4,38.7705762386322,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,44.91497790813446,1,15.299997925758362,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,35.702831864356995,4,24.476457595825195,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,1,0.5070440769195557,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,2,3.0616538524627686,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,2,56.67437398433685,3,5.597445964813232,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,48.502899169921875,3,13.775350213050842,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,21.42138707637787,4,38.7705762386322,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,0.5072759389877319,1,60.24869894981384,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,44.91497790813446,1,15.299997925758362,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,35.702831864356995,4,24.476457595825195,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,1,0.5070440769195557,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,2,56.67437398433685,3,5.597445964813232,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,48.502899169921875,3,13.775350213050842,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,43.8961101770401,2,16.320011019706726,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,8.153504848480225,4,50.011467814445496,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,53.59604287147522,2,6.61730694770813,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,53.07724392414093,3,9.691215753555298,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,2,56.67437398433685,3,5.597445964813232,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,48.502899169921875,3,13.775350213050842,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,43.8961101770401,2,16.320011019706726,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,4,10.70922064781189,4,50.011467814445496,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,53.59604287147522,2,6.61730694770813,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,53.07724392414093,3,9.691215753555298,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,HFC_0,HFC,True,118,1.0039759159088135,81,True,0.0,False,8,27.543343782424927,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,HFC_1,HFC,True,118,1.0038915514945983,71,True,3.581947088241577,False,12,12.717206001281738,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,22.464452266693115,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,3,44.925373792648315,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,34.20439958572388,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,58.695552110672,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,HFC_0,HFC,True,118,1.0039759159088135,81,True,0.0,False,8,27.543343782424927,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,HFC_1,HFC,True,118,1.0038915514945983,71,True,3.581947088241577,False,12,23.94293999671936,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,1,60.23507606983185,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,60.24483609199524,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,60.24869894981384,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,60.22593092918396,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,60.2323739528656,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead,1.0,A,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,HFC_0,HFC,True,118,1.0039759159088135,88,True,0.0,False,8,16.330609679222107,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,HFC_1,HFC,True,118,1.0038915514945983,72,True,15.820571064949036,False,6,12.249776601791382,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,21.42138707637787,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,44.91497790813446,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,35.702831864356995,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,HFC_0,HFC,True,118,1.0039759159088135,88,True,0.0,False,8,16.330609679222107,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,HFC_1,HFC,True,118,1.0038915514945983,72,True,15.820571064949036,False,6,23.475510597229004,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,1,60.23507606983185,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,60.24483609199524,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,60.24869894981384,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,60.22593092918396,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,60.2323739528656,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,60.23855495452881,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,49.00775909423828,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,2,43.8961101770401,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,8.153504848480225,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,53.59604287147522,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,2,53.07724392414093,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,60.23855495452881,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,60.2334930896759,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,1,60.23507606983185,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,1,60.24483609199524,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,1,60.24869894981384,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,1,60.22593092918396,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,60.2323739528656,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+B,unseen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,healthy,0.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,4,6.112094879150391,0,0.0
+holdout,healthy,0.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,3,5.10136878490448,0,0.0
+holdout,healthy,0.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,6,15.794164657592773,0,0.0
+holdout,healthy,0.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,4,6.128423810005188,2,1.5197398662567139,0,0.0
+holdout,healthy,0.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,2,4.0723772048950195,1,2.049142003059387,0,0.0
+holdout,healthy,0.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,5,6.128243088722229,0,0.0
+holdout,healthy,0.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,3,46.45923829078674,0,0.0
+holdout,healthy,0.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,2,11.728200912475586,0,0.0
+holdout,healthy,0.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,2,54.10560584068298,0,0.0
+holdout,healthy,0.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,1.011320948600769,3,53.582650780677795,0,0.0
+holdout,healthy,0.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,healthy,0.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,1.0140881538391113,1,59.717751026153564,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,4,6.112094879150391,4,53.30810081958771,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,3,5.10136878490448,3,55.63145577907562,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,6,15.794164657592773,5,47.44812572002411,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,6,7.648163676261902,2,57.69665706157684,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,3,6.121519207954407,3,55.11322629451752,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,5,6.128243088722229,2,57.67626106739044,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,1,60.24483609199524,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,1,60.22593092918396,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,1.011320948600769,1,59.20169186592102,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: all channels dead,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,1.0140881538391113,1,59.717751026153564,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,2,58.41256892681122,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,1,60.24749183654785,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,1,60.240447878837585,0,0.0,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,6,7.648163676261902,2,57.69665706157684,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,3,6.121519207954407,3,55.11322629451752,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,5,6.128243088722229,2,57.67626106739044,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,1,60.24483609199524,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,1,60.22593092918396,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,1.011320948600769,1,59.20169186592102,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: drift,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,1.0140881538391113,1,59.717751026153564,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,5,52.26620578765869,7,9.666186451911926,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,2,56.675190806388855,7,7.63308048248291,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,2,57.18031585216522,5,5.094488620758057,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,6,7.648163676261902,2,57.69665706157684,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,3,6.121519207954407,3,55.11322629451752,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,5,6.128243088722229,2,57.67626106739044,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,1,60.24483609199524,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,1,60.22593092918396,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,1.011320948600769,1,59.20169186592102,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: noise,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,1.0140881538391113,1,59.717751026153564,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,4,6.112094879150391,4,53.30810081958771,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,3,5.10136878490448,3,55.63145577907562,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,6,15.794164657592773,5,47.44812572002411,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,6,7.648163676261902,2,57.69665706157684,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,3,6.121519207954407,3,55.11322629451752,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,5,6.128243088722229,2,57.67626106739044,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,0,0.0,1,60.24483609199524,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,1,60.24869894981384,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,0,0.0,1,60.22593092918396,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,1,1.011320948600769,1,59.20169186592102,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,2,1.0140881538391113,1,59.717751026153564,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,58.706364035606384,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,49.00775909423828,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,46.45923829078674,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,11.728200912475586,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,54.10560584068298,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,3,54.613332867622375,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: occlusion,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,2,58.41256892681122,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,1,60.24749183654785,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,1,60.240447878837585,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,11,True,0.0,False,4,45.41280794143677,9,21.436826586723328,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,3,True,0.0,False,4,40.31997334957123,6,18.829469561576843,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,4,48.47218906879425,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,46.45923829078674,3,13.771526098251343,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,11.728200912475586,4,49.513272762298584,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,54.10560584068298,2,6.111506938934326,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,4,5.0881747007369995,3,53.582650780677795,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,2,6.638440132141113,3,55.12380790710449,0,0.0
+holdout,Camera: global offset,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,3,5.090511202812195,1,59.21176505088806,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,4,16.841286301612854,5,32.67677438259125,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,0,0.0,2,11.728200912475586,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,2.033507823944092,2,52.56864285469055,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,0,0.0,3,54.613332867622375,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,0,0.0,1,60.23412299156189,0,0.0
+holdout,Camera: blur,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,0,0.0,1,60.227957010269165,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,3,50.01923596858978,8,16.330609679222107,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,3,43.88249135017395,5,18.34766948223114,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,1,60.23507606983185,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,46.45923829078674,3,11.219218134880066,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,3,13.259304881095886,6,32.67059361934662,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,54.10560584068298,2,4.067389965057373,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,3,54.613332867622375,3,7.142266750335693,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead pixels,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,Clean air_0,Clean air,False,114,1.004019816716512,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,Clean air_2,Clean air,False,118,1.0041248639424643,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,Clean air_3,Clean air,False,118,1.0040074646472932,0,,,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,HFC_0,HFC,True,118,1.0039759159088135,0,True,0.0,False,1,58.706364035606384,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,HFC_1,HFC,True,118,1.0038915514945983,0,True,0.0,False,1,49.00775909423828,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,HFC_2,HFC,True,118,1.0039179344971976,0,True,0.0,False,0,0.0,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,Isobutane_0,Isobutane,True,118,1.004080601533254,0,True,0.0,False,3,46.45923829078674,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,Isobutane_1,Isobutane,True,118,1.0041449824968973,0,True,0.0,False,2,11.728200912475586,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,Isobutane_2,Isobutane,True,118,1.0037655154863994,0,True,0.0,False,2,54.10560584068298,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,LPG_0,LPG,True,118,1.0038728992144266,0,True,0.0,False,3,54.613332867622375,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,LPG_1,LPG,True,118,1.003902049859365,0,True,0.0,False,1,60.23412299156189,0,0.0,0,0.0
+holdout,Camera: dead,1.0,S+D,seen,LPG_2,LPG,True,118,1.003799283504486,0,True,0.0,False,1,60.227957010269165,0,0.0,0,0.0

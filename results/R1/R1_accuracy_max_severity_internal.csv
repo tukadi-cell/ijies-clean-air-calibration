@@ -1,0 +1,10 @@
+fault,Intermediate Fusion,Early Fusion,Late Fusion,Camera Only,Sensor Only
+Sensor: all channels dead,60.0,52.34,91.63,98.16,33.05
+Sensor: drift,48.51,50.21,98.44,98.16,16.74
+Sensor: noise,70.5,49.93,87.09,98.16,29.08
+Sensor: MQ-2 (LPG) dead,96.03,92.77,97.59,98.16,51.91
+Camera: occlusion,49.79,49.79,33.05,33.05,74.61
+Camera: global offset,49.79,49.65,35.04,33.05,74.61
+Camera: blur,95.46,97.87,79.43,77.59,74.61
+Camera: dead pixels,50.5,49.79,33.48,33.05,74.61
+Camera: dead,49.79,49.79,33.05,33.05,74.61

@@ -1,0 +1,12 @@
+{
+ "v3_selected": "sen p99.5 / cons p95",
+ "c_escs": [
+  0.25,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "merged_recordings": {
+  "Clean air_1": "Clean air_0"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "seed": 42,
+ "th_pcts": [
+  95,
+  99
+ ],
+ "tau_pct": 1,
+ "c_esc": 1.0,
+ "ae_epochs": 100,
+ "ae_patience": 10,
+ "seed_test": 0
+}

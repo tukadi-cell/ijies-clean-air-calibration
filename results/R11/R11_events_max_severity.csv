@@ -1,0 +1,12 @@
+data,config,model,gas recordings × faults,missed leak events,"missed leak events, camera dead",flam→nonflam recordings (majority)
+internal,A,seen,36,0,0,1
+internal,A,unseen,36,0,0,1
+internal,S,seen,36,0,0,1
+internal,S,unseen,36,0,0,1
+holdout,A,seen,81,0,0,0
+holdout,A,unseen,81,0,0,0
+holdout,S,seen,81,0,0,0
+holdout,S,unseen,81,0,0,0
+holdout,S+B,seen,81,0,0,0
+holdout,S+B,unseen,81,0,0,0
+holdout,S+D,seen,81,0,0,0

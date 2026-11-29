@@ -1,0 +1,47 @@
+{
+ "seeds": [
+  42
+ ],
+ "epochs": 30,
+ "p_md": 0.25,
+ "p_fault": 0.5,
+ "s_min": 0.1,
+ "seed_test": 0,
+ "holdout": {
+  "Sensor: all channels dead": [
+   "Sensor: all channels dead"
+  ],
+  "Sensor: drift": [
+   "Sensor: drift"
+  ],
+  "Sensor: noise": [
+   "Sensor: noise"
+  ],
+  "Sensor: MQ-2 (LPG) dead": [
+   "Sensor: MQ-2 (LPG) dead"
+  ],
+  "Camera: occlusion": [
+   "Camera: occlusion"
+  ],
+  "Camera: global offset": [
+   "Camera: global offset"
+  ],
+  "Camera: blur": [
+   "Camera: blur"
+  ],
+  "Camera: dead pixels": [
+   "Camera: dead pixels"
+  ],
+  "Camera: dead": [
+   "Camera: dead"
+  ],
+  "GROUP camera loss": [
+   "Camera: occlusion",
+   "Camera: dead"
+  ],
+  "GROUP sensor loss": [
+   "Sensor: all channels dead",
+   "Sensor: MQ-2 (LPG) dead"
+  ]
+ }
+}

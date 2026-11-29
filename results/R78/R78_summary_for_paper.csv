@@ -1,0 +1,28 @@
+data,config,policy,Healthy accuracy (%),Healthy coverage (%),Healthy alerts (%),Healthy false alarms,"Missed leaks s=1, camera dead","Missed leaks s=1, all faults (sum)",Flam→nonflam s=1 (sum),Nonflam→flam s=1 (sum),Escalations s=1 (mean %),"Mean cost area, C_esc=1"
+internal,A,DM v3 (IF paper),96.738,99.716,14.184,0,0,5,84,45,15.571,0.378
+internal,A,DM v3 (IF+MD+FA),98.298,99.716,14.184,0,0,4,215,24,11.379,0.29
+internal,A,DM v3 (IF+MD+FA unseen),98.156,99.716,14.184,1,0,14,107,27,25.296,0.395
+internal,S,DM v3 (IF paper),97.589,99.716,15.035,0,0,0,85,4,16.265,0.367
+internal,S,DM v3 (IF+MD+FA),99.291,99.716,15.035,0,0,0,203,4,11.82,0.279
+internal,S,DM v3 (IF+MD+FA unseen),99.291,99.716,15.035,0,0,1,100,4,25.138,0.381
+holdout,A,DM v3 (IF paper),94.83,97.309,30.17,8,152,403,49,156,22.38,0.487
+holdout,A,DM v3 (IF+MD+FA),93.414,97.38,30.17,20,152,320,58,44,19.216,0.431
+holdout,A,DM v3 (IF+MD+FA unseen),90.935,97.734,30.17,50,152,400,50,76,26.613,0.545
+holdout,S,DM v3 (IF paper),96.955,97.946,31.445,0,160,427,0,117,23.678,0.446
+holdout,S,DM v3 (IF+MD+FA),96.884,97.946,31.445,0,160,362,0,32,20.837,0.37
+holdout,S,DM v3 (IF+MD+FA unseen),95.326,97.946,31.445,15,160,433,0,46,27.683,0.491
+holdout,B,DM v3 (IF paper),94.901,97.025,36.898,8,0,54,55,153,27.982,0.419
+holdout,B,DM v3 (IF+MD+FA),93.839,97.38,36.898,20,0,4,59,44,24.386,0.389
+holdout,B,DM v3 (IF+MD+FA unseen),91.501,98.017,36.898,51,0,50,56,74,30.477,0.447
+holdout,S+B,DM v3 (IF paper),93.909,94.122,38.385,0,0,12,0,130,30.225,0.406
+holdout,S+B,DM v3 (IF+MD+FA),93.839,94.122,38.385,0,0,1,0,32,26.338,0.366
+holdout,S+B,DM v3 (IF+MD+FA unseen),93.059,95.042,38.385,17,0,18,0,49,32.074,0.412
+holdout,C,DM v3 (IF paper),97.946,98.371,32.436,0,87,310,81,76,23.812,0.456
+holdout,C,DM v3 (IF+MD+FA),97.875,98.371,32.436,0,87,243,118,34,20.389,0.374
+holdout,C,DM v3 (IF+MD+FA unseen),97.521,98.371,32.436,2,87,307,89,63,29.422,0.488
+holdout,D,DM v3 (IF paper),97.45,97.805,39.306,0,0,59,97,70,29.249,0.412
+holdout,D,DM v3 (IF+MD+FA),97.45,97.805,39.306,0,0,35,113,34,25.409,0.361
+holdout,D,DM v3 (IF+MD+FA unseen),97.025,97.805,39.306,2,0,58,100,61,32.712,0.424
+holdout,S+D,DM v3 (IF paper),98.513,98.513,44.263,0,0,15,72,15,30.957,0.412
+holdout,S+D,DM v3 (IF+MD+FA),98.513,98.513,44.263,0,0,14,80,0,28.47,0.369
+holdout,S+D,DM v3 (IF+MD+FA unseen),98.229,98.513,44.263,0,0,15,72,23,33.703,0.415

@@ -1,0 +1,15 @@
+data,policy,Healthy coverage (%) min,Healthy coverage (%) max,Healthy alerts (%) max,"Missed leaks s=1, camera dead","Missed leaks s=1, all faults (sum)","Mean cost area, C_esc=1",Flam→nonflam s=1 (sum),Nonflam→flam s=1 (sum),Flam→nonflam healthy (max),Nonflam→flam healthy (max)
+internal,IF paper,100.0,100.0,0.0,139,365,0.677,348,371,13,2
+internal,IF+MD+FA,100.0,100.0,0.0,0,21,0.147,237,108,2,2
+internal,DM v3 (IF paper),99.716,99.716,14.184,0,5,0.378,84,45,14,2
+internal,DM v3 (IF+MD+FA),99.716,99.716,14.184,0,4,0.29,215,24,3,2
+internal,IF+MD+FA unseen,100.0,100.0,0.0,472,1081,1.076,120,181,4,6
+internal,DM v3 (IF+MD+FA unseen),99.574,99.716,14.184,0,14,0.395,107,27,5,4
+internal,"DM v3 (IF+MD+FA unseen, strict thr)",99.574,99.716,14.184,0,14,0.395,107,27,5,4
+external,IF paper,100.0,100.0,0.0,354,973,0.539,542,758,0,1
+external,IF+MD+FA,100.0,100.0,0.0,213,437,0.209,94,67,9,7
+external,DM v3 (IF paper),97.309,97.309,30.17,152,403,0.487,49,156,10,1
+external,DM v3 (IF+MD+FA),97.38,97.38,30.17,152,320,0.431,58,44,14,7
+external,IF+MD+FA unseen,100.0,100.0,0.0,1062,2475,1.047,101,784,25,48
+external,DM v3 (IF+MD+FA unseen),96.955,97.946,30.17,152,400,0.545,50,76,16,46
+external,"DM v3 (IF+MD+FA unseen, strict thr)",96.955,97.946,30.17,152,400,0.545,50,76,16,46

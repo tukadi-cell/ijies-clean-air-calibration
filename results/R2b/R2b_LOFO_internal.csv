@@ -1,0 +1,14 @@
+holdout,fault,AUDC IF-retrained,AUDC IF+MD+FA seen,AUDC IF+MD+FA unseen,Unseen - seen,Unseen - retrained,Gain retained (%),AUDC IF (paper),AUDC healthy modality,Healthy modality,Acc s=1 seen,Acc s=1 unseen,Missed leaks s=1 retrained,Missed leaks s=1 seen,Missed leaks s=1 unseen
+Sensor: all channels dead,Sensor: all channels dead,81.03,98.81,98.62,-0.2,17.59,98.9,78.49,98.16,Camera Only,98.44,98.01,49.0,6.0,8.0
+Sensor: drift,Sensor: drift,55.98,97.18,69.96,-27.22,13.99,33.95,57.27,98.16,Camera Only,96.74,65.53,0.0,1.0,0.0
+Sensor: noise,Sensor: noise,79.13,96.58,82.52,-14.06,3.39,19.41,80.69,98.16,Camera Only,93.9,71.06,10.0,4.0,9.0
+Sensor: MQ-2 (LPG) dead,Sensor: MQ-2 (LPG) dead,97.11,99.24,99.15,-0.09,2.04,95.83,97.0,98.16,Camera Only,99.01,99.15,16.0,1.0,0.0
+Camera: occlusion,Camera: occlusion,64.7,95.25,80.73,-14.52,16.03,52.47,72.22,74.61,Sensor Only,71.06,42.55,139.0,0.0,0.0
+Camera: global offset,Camera: global offset,71.76,95.5,58.39,-37.11,-13.37,-56.31,74.31,74.61,Sensor Only,83.83,14.61,142.0,1.0,7.0
+Camera: blur,Camera: blur,98.39,94.22,95.57,1.35,-2.82,,96.93,74.61,Sensor Only,79.57,86.81,0.0,5.0,19.0
+Camera: dead pixels,Camera: dead pixels,82.18,97.85,68.63,-29.22,-13.55,-86.43,85.25,74.61,Sensor Only,93.9,36.74,16.0,3.0,96.0
+Camera: dead,Camera: dead,73.56,85.18,67.39,-17.78,-6.17,-53.13,73.03,74.61,Sensor Only,71.06,38.01,139.0,0.0,368.0
+GROUP camera loss,Camera: occlusion,64.7,95.25,62.02,-33.23,-2.68,-8.76,72.22,74.61,Sensor Only,71.06,33.05,139.0,0.0,472.0
+GROUP camera loss,Camera: dead,73.56,85.18,65.25,-19.93,-8.32,-71.6,73.03,74.61,Sensor Only,71.06,33.05,139.0,0.0,472.0
+GROUP sensor loss,Sensor: all channels dead,81.03,98.81,97.38,-1.44,16.35,91.92,78.49,98.16,Camera Only,98.44,95.32,49.0,6.0,6.0
+GROUP sensor loss,Sensor: MQ-2 (LPG) dead,97.11,99.24,99.27,0.04,2.16,101.67,97.0,98.16,Camera Only,99.01,99.15,16.0,1.0,0.0

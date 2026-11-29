@@ -1,0 +1,10 @@
+fault,IF+FA,IF+MD,IF+MD+FA,IF-retrained
+Camera: blur,3.9,1.62,1.24,1.1
+Camera: dead,6.3,1.8,0.22,0.98
+Camera: dead pixels,2.11,3.9,2.2,2.38
+Camera: global offset,7.05,3.18,3.64,2.83
+Camera: occlusion,1.31,3.62,1.52,2.31
+Sensor: MQ-2 (LPG) dead,0.52,0.99,0.12,0.94
+Sensor: all channels dead,1.29,7.07,0.8,4.98
+Sensor: drift,1.7,4.82,3.41,1.14
+Sensor: noise,0.93,2.06,1.12,0.96

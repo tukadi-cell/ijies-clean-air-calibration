@@ -1,0 +1,5 @@
+,Intermediate Fusion,Early Fusion,Kamera Saja,Sensor Saja
+Akurasi,0.9787,0.9787,0.9816,0.7461
+Precision (avg),0.9803,0.9798,0.9817,0.6725
+Recall (avg),0.9787,0.9787,0.9816,0.7461
+F1-score (avg),0.9789,0.9789,0.9815,0.7057

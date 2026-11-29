@@ -1,0 +1,19 @@
+variant,policy,Healthy accuracy (%),Healthy coverage (%),Healthy alerts (%),"Missed leaks s=1, camera dead","Missed leaks s=1, all faults (sum)","Escalations s=1, drift",Escalations s=1 (mean %),Flam→nonflam s=1 (sum),"Mean cost area, C_esc=1"
+"A: train thr, train baseline",DM v3 (IF paper),94.83,97.309,30.17,152,403,376,22.38,49,0.487
+"A: train thr, train baseline",DM v3 (IF+MD+FA),93.414,97.38,30.17,152,320,376,19.216,58,0.431
+"A: train thr, train baseline",DM v3 (IF+MD+FA unseen),90.935,97.734,30.17,152,400,376,26.613,50,0.545
+"B: adapted thr, train baseline",DM v3 (IF paper),94.901,97.025,36.898,0,54,369,27.982,55,0.419
+"B: adapted thr, train baseline",DM v3 (IF+MD+FA),93.839,97.38,36.898,0,4,369,24.386,59,0.389
+"B: adapted thr, train baseline",DM v3 (IF+MD+FA unseen),91.501,98.017,36.898,0,50,369,30.477,56,0.447
+"B+: relax-only thr, train baseline",DM v3 (IF paper),95.397,97.734,30.099,152,404,366,22.002,49,0.484
+"B+: relax-only thr, train baseline",DM v3 (IF+MD+FA),93.98,97.805,30.099,152,315,366,18.768,58,0.427
+"B+: relax-only thr, train baseline",DM v3 (IF+MD+FA unseen),91.501,98.229,30.099,152,400,366,26.283,50,0.543
+"C: train thr, re-referenced baseline",DM v3 (IF paper),97.946,98.371,32.436,87,310,402,23.812,81,0.456
+"C: train thr, re-referenced baseline",DM v3 (IF+MD+FA),97.875,98.371,32.436,87,243,402,20.389,118,0.374
+"C: train thr, re-referenced baseline",DM v3 (IF+MD+FA unseen),97.521,98.371,32.436,87,307,402,29.422,89,0.488
+"D: adapted thr, re-referenced baseline",DM v3 (IF paper),97.45,97.805,39.306,0,59,404,29.249,97,0.412
+"D: adapted thr, re-referenced baseline",DM v3 (IF+MD+FA),97.45,97.805,39.306,0,35,404,25.409,113,0.361
+"D: adapted thr, re-referenced baseline",DM v3 (IF+MD+FA unseen),97.025,97.805,39.306,0,58,404,32.712,100,0.424
+"D+: relax-only thr, re-referenced baseline",DM v3 (IF paper),97.946,98.371,32.436,87,310,402,23.812,81,0.456
+"D+: relax-only thr, re-referenced baseline",DM v3 (IF+MD+FA),97.875,98.371,32.436,87,243,402,20.389,118,0.374
+"D+: relax-only thr, re-referenced baseline",DM v3 (IF+MD+FA unseen),97.521,98.371,32.436,87,307,402,29.422,89,0.488

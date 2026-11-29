@@ -1,0 +1,12 @@
+,AUROC (s=1),AUROC (s=1),AUROC (s=1),Flag rate p95 (s=1),Flag rate p95 (s=1),Flag rate p95 (s=1)
+indicator,cam,sen,cons,cam,sen,cons
+fault,,,,,,
+Sensor: all channels dead,0.5,0.956,0.8107,0.0511,1.0,0.6652
+Sensor: drift,0.5,0.9462,0.4667,0.0511,0.9986,0.3418
+Sensor: noise,0.5,0.9825,0.5403,0.0511,0.983,0.3702
+Sensor: MQ-2 (LPG) dead,0.5,0.9649,0.5767,0.0511,1.0,0.2298
+Camera: occlusion,0.0,0.5,0.9433,0.0,0.1546,0.6695
+Camera: global offset,0.8823,0.5,0.6851,0.6539,0.1546,0.227
+Camera: blur,0.0,0.5,0.5525,0.0,0.1546,0.0738
+Camera: dead pixels,0.6424,0.5,0.5999,0.5518,0.1546,0.1759
+Camera: dead,0.0,0.5,0.9433,0.0,0.1546,0.6695

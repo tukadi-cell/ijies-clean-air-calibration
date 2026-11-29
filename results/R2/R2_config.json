@@ -1,0 +1,36 @@
+{
+ "seeds": [
+  42,
+  1,
+  2,
+  3,
+  4
+ ],
+ "epochs": 30,
+ "batch": 16,
+ "patience": 5,
+ "lr": 0.001,
+ "augment_factor": 3,
+ "p_md": 0.25,
+ "p_fault": 0.5,
+ "s_min": 0.1,
+ "seed_test": 0,
+ "variants": {
+  "IF-retrained": {
+   "p_md": 0.0,
+   "fa": false
+  },
+  "IF+MD": {
+   "p_md": 0.25,
+   "fa": false
+  },
+  "IF+FA": {
+   "p_md": 0.0,
+   "fa": true
+  },
+  "IF+MD+FA": {
+   "p_md": 0.25,
+   "fa": true
+  }
+ }
+}

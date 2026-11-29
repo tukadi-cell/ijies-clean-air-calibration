@@ -1,0 +1,7 @@
+combo,Mean cost (val),Escalations (val)
+sen p99.5 / cons p95,0.1301,28.8378
+sen p99 / cons p95,0.1312,29.5405
+sen p95 / cons p95,0.1531,36.4324
+sen p99.5 / cons p99,0.1908,25.3243
+sen p99 / cons p99,0.1919,26.027
+sen p95 / cons p99,0.2144,32.8919

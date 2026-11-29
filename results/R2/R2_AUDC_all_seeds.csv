@@ -1,0 +1,433 @@
+data,fault,model,seed,AUDC
+external,Camera: blur,CO (paper),paper,98.61898016997166
+external,Camera: blur,IF (paper),paper,99.83179886685552
+external,Camera: blur,IF+FA,1,99.47769121813032
+external,Camera: blur,IF+FA,2,98.80488668555242
+external,Camera: blur,IF+FA,3,97.68059490084985
+external,Camera: blur,IF+FA,4,99.23866855524079
+external,Camera: blur,IF+FA,42,98.11437677053824
+external,Camera: blur,IF+MD,1,99.94688385269122
+external,Camera: blur,IF+MD,2,99.90262039660055
+external,Camera: blur,IF+MD,3,99.8849150141643
+external,Camera: blur,IF+MD,4,99.9734419263456
+external,Camera: blur,IF+MD,42,99.75212464589235
+external,Camera: blur,IF+MD+FA,1,98.53045325779036
+external,Camera: blur,IF+MD+FA,2,98.40651558073654
+external,Camera: blur,IF+MD+FA,3,99.36260623229462
+external,Camera: blur,IF+MD+FA,4,98.87570821529745
+external,Camera: blur,IF+MD+FA,42,98.90226628895185
+external,Camera: blur,IF-retrained,1,99.15899433427762
+external,Camera: blur,IF-retrained,2,99.66359773371106
+external,Camera: blur,IF-retrained,3,99.78753541076487
+external,Camera: blur,IF-retrained,4,99.78753541076486
+external,Camera: blur,IF-retrained,42,99.33604815864022
+external,Camera: blur,LF (paper),paper,99.11473087818698
+external,Camera: blur,SO (paper),paper,51.345609065155806
+external,Camera: dead,CO (paper),paper,61.154390934844194
+external,Camera: dead,IF (paper),paper,75.07967422096317
+external,Camera: dead,IF+FA,1,68.13916430594902
+external,Camera: dead,IF+FA,2,68.80311614730878
+external,Camera: dead,IF+FA,3,71.5828611898017
+external,Camera: dead,IF+FA,4,67.30701133144477
+external,Camera: dead,IF+FA,42,70.1841359773371
+external,Camera: dead,IF+MD,1,70.65332861189802
+external,Camera: dead,IF+MD,2,72.50354107648725
+external,Camera: dead,IF+MD,3,73.37110481586402
+external,Camera: dead,IF+MD,4,72.88420679886684
+external,Camera: dead,IF+MD,42,70.36118980169974
+external,Camera: dead,IF+MD+FA,1,68.85623229461756
+external,Camera: dead,IF+MD+FA,2,68.01522662889519
+external,Camera: dead,IF+MD+FA,3,71.88385269121812
+external,Camera: dead,IF+MD+FA,4,67.51062322946176
+external,Camera: dead,IF+MD+FA,42,71.9635269121813
+external,Camera: dead,IF-retrained,1,73.44192634560906
+external,Camera: dead,IF-retrained,2,73.03470254957507
+external,Camera: dead,IF-retrained,3,75.26558073654391
+external,Camera: dead,IF-retrained,4,74.91147308781869
+external,Camera: dead,IF-retrained,42,74.52195467422096
+external,Camera: dead,LF (paper),paper,61.89801699716715
+external,Camera: dead,SO (paper),paper,51.345609065155806
+external,Camera: dead pixels,CO (paper),paper,73.6012747875354
+external,Camera: dead pixels,IF (paper),paper,94.2457507082153
+external,Camera: dead pixels,IF+FA,1,98.8048866855524
+external,Camera: dead pixels,IF+FA,2,97.19369688385268
+external,Camera: dead pixels,IF+FA,3,98.86685552407933
+external,Camera: dead pixels,IF+FA,4,95.76841359773371
+external,Camera: dead pixels,IF+FA,42,94.41395184135976
+external,Camera: dead pixels,IF+MD,1,88.36756373937678
+external,Camera: dead pixels,IF+MD,2,90.5364730878187
+external,Camera: dead pixels,IF+MD,3,94.55559490084985
+external,Camera: dead pixels,IF+MD,4,87.84525495750708
+external,Camera: dead pixels,IF+MD,42,91.68732294617564
+external,Camera: dead pixels,IF+MD+FA,1,98.68980169971671
+external,Camera: dead pixels,IF+MD+FA,2,97.82223796033995
+external,Camera: dead pixels,IF+MD+FA,3,98.9465297450425
+external,Camera: dead pixels,IF+MD+FA,4,97.46813031161473
+external,Camera: dead pixels,IF+MD+FA,42,98.79603399433428
+external,Camera: dead pixels,IF-retrained,1,92.69652974504248
+external,Camera: dead pixels,IF-retrained,2,91.62535410764872
+external,Camera: dead pixels,IF-retrained,3,94.27230878186968
+external,Camera: dead pixels,IF-retrained,4,90.89058073654391
+external,Camera: dead pixels,IF-retrained,42,91.77584985835693
+external,Camera: dead pixels,LF (paper),paper,74.57507082152975
+external,Camera: dead pixels,SO (paper),paper,51.345609065155806
+external,Camera: global offset,CO (paper),paper,57.152974504249286
+external,Camera: global offset,IF (paper),paper,83.356940509915
+external,Camera: global offset,IF+FA,1,97.68059490084985
+external,Camera: global offset,IF+FA,2,91.83781869688386
+external,Camera: global offset,IF+FA,3,99.27407932011332
+external,Camera: global offset,IF+FA,4,85.32223796033995
+external,Camera: global offset,IF+FA,42,83.23300283286119
+external,Camera: global offset,IF+MD,1,74.15899433427762
+external,Camera: global offset,IF+MD,2,79.47946175637395
+external,Camera: global offset,IF+MD,3,80.70113314447592
+external,Camera: global offset,IF+MD,4,72.0166430594901
+external,Camera: global offset,IF+MD,42,73.31798866855523
+external,Camera: global offset,IF+MD+FA,1,95.9985835694051
+external,Camera: global offset,IF+MD+FA,2,90.31515580736544
+external,Camera: global offset,IF+MD+FA,3,88.26133144475921
+external,Camera: global offset,IF+MD+FA,4,85.79143059490085
+external,Camera: global offset,IF+MD+FA,42,99.14128895184136
+external,Camera: global offset,IF-retrained,1,84.48123229461756
+external,Camera: global offset,IF-retrained,2,77.2485835694051
+external,Camera: global offset,IF-retrained,3,82.55134560906517
+external,Camera: global offset,IF-retrained,4,80.40014164305948
+external,Camera: global offset,IF-retrained,42,80.09915014164307
+external,Camera: global offset,LF (paper),paper,58.50743626062324
+external,Camera: global offset,SO (paper),paper,51.345609065155806
+external,Camera: occlusion,CO (paper),paper,48.38881019830028
+external,Camera: occlusion,IF (paper),paper,79.52372521246458
+external,Camera: occlusion,IF+FA,1,89.7220254957507
+external,Camera: occlusion,IF+FA,2,84.29532577903683
+external,Camera: occlusion,IF+FA,3,88.31444759206799
+external,Camera: occlusion,IF+FA,4,86.99539660056656
+external,Camera: occlusion,IF+FA,42,84.70254957507082
+external,Camera: occlusion,IF+MD,1,67.8735835694051
+external,Camera: occlusion,IF+MD,2,72.46813031161473
+external,Camera: occlusion,IF+MD,3,71.47662889518413
+external,Camera: occlusion,IF+MD,4,67.51947592067988
+external,Camera: occlusion,IF+MD,42,69.74150141643058
+external,Camera: occlusion,IF+MD+FA,1,89.09348441926346
+external,Camera: occlusion,IF+MD+FA,2,85.04780453257791
+external,Camera: occlusion,IF+MD+FA,3,86.73866855524079
+external,Camera: occlusion,IF+MD+FA,4,85.41076487252126
+external,Camera: occlusion,IF+MD+FA,42,85.15403682719547
+external,Camera: occlusion,IF-retrained,1,64.28824362606234
+external,Camera: occlusion,IF-retrained,2,67.61685552407933
+external,Camera: occlusion,IF-retrained,3,74.57507082152975
+external,Camera: occlusion,IF-retrained,4,70.06019830028329
+external,Camera: occlusion,IF-retrained,42,72.80453257790369
+external,Camera: occlusion,LF (paper),paper,50.23016997167138
+external,Camera: occlusion,SO (paper),paper,51.345609065155806
+external,Sensor: MQ-2 (LPG) dead,CO (paper),paper,96.88385269121812
+external,Sensor: MQ-2 (LPG) dead,IF (paper),paper,98.00814447592067
+external,Sensor: MQ-2 (LPG) dead,IF+FA,1,97.91961756373938
+external,Sensor: MQ-2 (LPG) dead,IF+FA,2,96.06055240793201
+external,Sensor: MQ-2 (LPG) dead,IF+FA,3,97.35304532577904
+external,Sensor: MQ-2 (LPG) dead,IF+FA,4,97.28222379603399
+external,Sensor: MQ-2 (LPG) dead,IF+FA,42,95.04249291784703
+external,Sensor: MQ-2 (LPG) dead,IF+MD,1,99.89376770538243
+external,Sensor: MQ-2 (LPG) dead,IF+MD,2,99.75212464589235
+external,Sensor: MQ-2 (LPG) dead,IF+MD,3,99.66359773371106
+external,Sensor: MQ-2 (LPG) dead,IF+MD,4,99.8229461756374
+external,Sensor: MQ-2 (LPG) dead,IF+MD,42,99.21211048158641
+external,Sensor: MQ-2 (LPG) dead,IF+MD+FA,1,94.12181303116147
+external,Sensor: MQ-2 (LPG) dead,IF+MD+FA,2,94.9451133144476
+external,Sensor: MQ-2 (LPG) dead,IF+MD+FA,3,97.49468838526913
+external,Sensor: MQ-2 (LPG) dead,IF+MD+FA,4,97.3707507082153
+external,Sensor: MQ-2 (LPG) dead,IF+MD+FA,42,96.25531161473087
+external,Sensor: MQ-2 (LPG) dead,IF-retrained,1,97.74256373937678
+external,Sensor: MQ-2 (LPG) dead,IF-retrained,2,99.38916430594901
+external,Sensor: MQ-2 (LPG) dead,IF-retrained,3,99.54851274787536
+external,Sensor: MQ-2 (LPG) dead,IF-retrained,4,99.30949008498584
+external,Sensor: MQ-2 (LPG) dead,IF-retrained,42,96.96352691218131
+external,Sensor: MQ-2 (LPG) dead,LF (paper),paper,97.84879603399433
+external,Sensor: MQ-2 (LPG) dead,SO (paper),paper,51.62889518413597
+external,Sensor: all channels dead,CO (paper),paper,96.88385269121812
+external,Sensor: all channels dead,IF (paper),paper,84.67599150141642
+external,Sensor: all channels dead,IF+FA,1,96.64483002832863
+external,Sensor: all channels dead,IF+FA,2,94.23689801699717
+external,Sensor: all channels dead,IF+FA,3,95.29036827195468
+external,Sensor: all channels dead,IF+FA,4,96.1756373937677
+external,Sensor: all channels dead,IF+FA,42,93.64376770538244
+external,Sensor: all channels dead,IF+MD,1,84.60516997167139
+external,Sensor: all channels dead,IF+MD,2,97.53895184135978
+external,Sensor: all channels dead,IF+MD,3,85.24256373937676
+external,Sensor: all channels dead,IF+MD,4,94.768059490085
+external,Sensor: all channels dead,IF+MD,42,79.12535410764873
+external,Sensor: all channels dead,IF+MD+FA,1,94.02443342776203
+external,Sensor: all channels dead,IF+MD+FA,2,95.05134560906517
+external,Sensor: all channels dead,IF+MD+FA,3,96.92811614730878
+external,Sensor: all channels dead,IF+MD+FA,4,97.01664305949008
+external,Sensor: all channels dead,IF+MD+FA,42,95.94546742209633
+external,Sensor: all channels dead,IF-retrained,1,90.87287535410766
+external,Sensor: all channels dead,IF-retrained,2,91.39518413597733
+external,Sensor: all channels dead,IF-retrained,3,83.1179178470255
+external,Sensor: all channels dead,IF-retrained,4,89.37677053824362
+external,Sensor: all channels dead,IF-retrained,42,87.81869688385268
+external,Sensor: all channels dead,LF (paper),paper,95.98087818696884
+external,Sensor: all channels dead,SO (paper),paper,38.41182719546741
+external,Sensor: drift,CO (paper),paper,96.88385269121812
+external,Sensor: drift,IF (paper),paper,56.32967422096316
+external,Sensor: drift,IF+FA,1,90.18236543909349
+external,Sensor: drift,IF+FA,2,84.31303116147308
+external,Sensor: drift,IF+FA,3,89.48300283286119
+external,Sensor: drift,IF+FA,4,89.7485835694051
+external,Sensor: drift,IF+FA,42,82.38314447592067
+external,Sensor: drift,IF+MD,1,56.754603399433435
+external,Sensor: drift,IF+MD,2,65.13810198300284
+external,Sensor: drift,IF+MD,3,57.19723796033994
+external,Sensor: drift,IF+MD,4,65.48335694050992
+external,Sensor: drift,IF+MD,42,56.25885269121813
+external,Sensor: drift,IF+MD+FA,1,89.87252124645893
+external,Sensor: drift,IF+MD+FA,2,89.44759206798867
+external,Sensor: drift,IF+MD+FA,3,91.51912181303116
+external,Sensor: drift,IF+MD+FA,4,92.36898016997166
+external,Sensor: drift,IF+MD+FA,42,91.94405099150143
+external,Sensor: drift,IF-retrained,1,56.06409348441927
+external,Sensor: drift,IF-retrained,2,56.27655807365439
+external,Sensor: drift,IF-retrained,3,56.303116147308785
+external,Sensor: drift,IF-retrained,4,56.21458923512748
+external,Sensor: drift,IF-retrained,42,56.16147308781869
+external,Sensor: drift,LF (paper),paper,96.18449008498584
+external,Sensor: drift,SO (paper),paper,25.044263456090647
+external,Sensor: noise,CO (paper),paper,96.88385269121812
+external,Sensor: noise,IF (paper),paper,79.72733711048159
+external,Sensor: noise,IF+FA,1,93.82082152974503
+external,Sensor: noise,IF+FA,2,88.34985835694052
+external,Sensor: noise,IF+FA,3,93.75885269121812
+external,Sensor: noise,IF+FA,4,93.59065155807366
+external,Sensor: noise,IF+FA,42,87.50885269121812
+external,Sensor: noise,IF+MD,1,82.89660056657225
+external,Sensor: noise,IF+MD,2,86.99539660056658
+external,Sensor: noise,IF+MD,3,83.58711048158641
+external,Sensor: noise,IF+MD,4,87.26983002832863
+external,Sensor: noise,IF+MD,42,80.57719546742209
+external,Sensor: noise,IF+MD+FA,1,90.50106232294617
+external,Sensor: noise,IF+MD+FA,2,89.72202549575071
+external,Sensor: noise,IF+MD+FA,3,94.19263456090651
+external,Sensor: noise,IF+MD+FA,4,94.75920679886686
+external,Sensor: noise,IF+MD+FA,42,92.36898016997166
+external,Sensor: noise,IF-retrained,1,75.43378186968839
+external,Sensor: noise,IF-retrained,2,77.70007082152975
+external,Sensor: noise,IF-retrained,3,77.31940509915015
+external,Sensor: noise,IF-retrained,4,78.0099150141643
+external,Sensor: noise,IF-retrained,42,76.77053824362608
+external,Sensor: noise,LF (paper),paper,91.82896600566572
+external,Sensor: noise,SO (paper),paper,34.313031161473084
+internal,Camera: blur,CO (paper),paper,92.6418439716312
+internal,Camera: blur,IF (paper),paper,96.93262411347519
+internal,Camera: blur,IF+FA,1,93.84751773049645
+internal,Camera: blur,IF+FA,2,92.99645390070921
+internal,Camera: blur,IF+FA,3,86.66666666666666
+internal,Camera: blur,IF+FA,4,95.85106382978724
+internal,Camera: blur,IF+FA,42,96.48936170212767
+internal,Camera: blur,IF+MD,1,96.45390070921985
+internal,Camera: blur,IF+MD,2,93.82978723404256
+internal,Camera: blur,IF+MD,3,94.21985815602835
+internal,Camera: blur,IF+MD,4,96.64893617021278
+internal,Camera: blur,IF+MD,42,97.5354609929078
+internal,Camera: blur,IF+MD+FA,1,95.65602836879432
+internal,Camera: blur,IF+MD+FA,2,96.15248226950355
+internal,Camera: blur,IF+MD+FA,3,93.10283687943263
+internal,Camera: blur,IF+MD+FA,4,94.09574468085106
+internal,Camera: blur,IF+MD+FA,42,94.21985815602835
+internal,Camera: blur,IF-retrained,1,98.15602836879432
+internal,Camera: blur,IF-retrained,2,96.34751773049646
+internal,Camera: blur,IF-retrained,3,96.82624113475177
+internal,Camera: blur,IF-retrained,4,95.90425531914894
+internal,Camera: blur,IF-retrained,42,98.38652482269504
+internal,Camera: blur,LF (paper),paper,93.13829787234043
+internal,Camera: blur,SO (paper),paper,74.60992907801418
+internal,Camera: dead,CO (paper),paper,64.80496453900709
+internal,Camera: dead,IF (paper),paper,73.03191489361703
+internal,Camera: dead,IF+FA,1,83.70567375886525
+internal,Camera: dead,IF+FA,2,73.26241134751773
+internal,Camera: dead,IF+FA,3,85.54964539007092
+internal,Camera: dead,IF+FA,4,83.26241134751773
+internal,Camera: dead,IF+FA,42,72.322695035461
+internal,Camera: dead,IF+MD,1,67.90780141843972
+internal,Camera: dead,IF+MD,2,71.91489361702128
+internal,Camera: dead,IF+MD,3,71.79078014184398
+internal,Camera: dead,IF+MD,4,71.17021276595744
+internal,Camera: dead,IF+MD,42,69.00709219858156
+internal,Camera: dead,IF+MD+FA,1,85.2482269503546
+internal,Camera: dead,IF+MD+FA,2,85.19503546099291
+internal,Camera: dead,IF+MD+FA,3,85.0354609929078
+internal,Camera: dead,IF+MD+FA,4,85.62056737588652
+internal,Camera: dead,IF+MD+FA,42,85.177304964539
+internal,Camera: dead,IF-retrained,1,73.93617021276596
+internal,Camera: dead,IF-retrained,2,71.43617021276596
+internal,Camera: dead,IF-retrained,3,72.69503546099291
+internal,Camera: dead,IF-retrained,4,72.5354609929078
+internal,Camera: dead,IF-retrained,42,73.56382978723404
+internal,Camera: dead,LF (paper),paper,64.82269503546098
+internal,Camera: dead,SO (paper),paper,74.60992907801418
+internal,Camera: dead pixels,CO (paper),paper,60.54964539007093
+internal,Camera: dead pixels,IF (paper),paper,85.2482269503546
+internal,Camera: dead pixels,IF+FA,1,94.64539007092199
+internal,Camera: dead pixels,IF+FA,2,91.68439716312056
+internal,Camera: dead pixels,IF+FA,3,94.27304964539007
+internal,Camera: dead pixels,IF+FA,4,93.79432624113475
+internal,Camera: dead pixels,IF+FA,42,89.62765957446808
+internal,Camera: dead pixels,IF+MD,1,76.32978723404254
+internal,Camera: dead pixels,IF+MD,2,73.65248226950355
+internal,Camera: dead pixels,IF+MD,3,82.76595744680851
+internal,Camera: dead pixels,IF+MD,4,74.71631205673759
+internal,Camera: dead pixels,IF+MD,42,80.53191489361701
+internal,Camera: dead pixels,IF+MD+FA,1,96.45390070921985
+internal,Camera: dead pixels,IF+MD+FA,2,93.59929078014184
+internal,Camera: dead pixels,IF+MD+FA,3,95.2482269503546
+internal,Camera: dead pixels,IF+MD+FA,4,92.34042553191489
+internal,Camera: dead pixels,IF+MD+FA,42,97.85460992907802
+internal,Camera: dead pixels,IF-retrained,1,84.32624113475178
+internal,Camera: dead pixels,IF-retrained,2,81.96808510638297
+internal,Camera: dead pixels,IF-retrained,3,86.63120567375886
+internal,Camera: dead pixels,IF-retrained,4,80.53191489361703
+internal,Camera: dead pixels,IF-retrained,42,82.18085106382979
+internal,Camera: dead pixels,LF (paper),paper,61.36524822695036
+internal,Camera: dead pixels,SO (paper),paper,74.60992907801418
+internal,Camera: global offset,CO (paper),paper,51.01063829787235
+internal,Camera: global offset,IF (paper),paper,74.30851063829786
+internal,Camera: global offset,IF+FA,1,92.90780141843973
+internal,Camera: global offset,IF+FA,2,87.25177304964538
+internal,Camera: global offset,IF+FA,3,94.96453900709221
+internal,Camera: global offset,IF+FA,4,83.58156028368795
+internal,Camera: global offset,IF+FA,42,77.5709219858156
+internal,Camera: global offset,IF+MD,1,64.66312056737588
+internal,Camera: global offset,IF+MD,2,69.06028368794327
+internal,Camera: global offset,IF+MD,3,70.99290780141844
+internal,Camera: global offset,IF+MD,4,63.79432624113475
+internal,Camera: global offset,IF+MD,42,64.7517730496454
+internal,Camera: global offset,IF+MD+FA,1,91.95035460992908
+internal,Camera: global offset,IF+MD+FA,2,89.71631205673759
+internal,Camera: global offset,IF+MD+FA,3,89.8758865248227
+internal,Camera: global offset,IF+MD+FA,4,85.51418439716312
+internal,Camera: global offset,IF+MD+FA,42,95.49645390070921
+internal,Camera: global offset,IF-retrained,1,75.21276595744682
+internal,Camera: global offset,IF-retrained,2,68.12056737588652
+internal,Camera: global offset,IF-retrained,3,74.60992907801418
+internal,Camera: global offset,IF-retrained,4,71.56028368794325
+internal,Camera: global offset,IF-retrained,42,71.75531914893617
+internal,Camera: global offset,LF (paper),paper,52.23404255319149
+internal,Camera: global offset,SO (paper),paper,74.60992907801418
+internal,Camera: occlusion,CO (paper),paper,49.37943262411347
+internal,Camera: occlusion,IF (paper),paper,72.21631205673759
+internal,Camera: occlusion,IF+FA,1,94.13120567375887
+internal,Camera: occlusion,IF+FA,2,91.45390070921987
+internal,Camera: occlusion,IF+FA,3,91.89716312056737
+internal,Camera: occlusion,IF+FA,4,92.16312056737588
+internal,Camera: occlusion,IF+FA,42,90.58510638297872
+internal,Camera: occlusion,IF+MD,1,60.53191489361702
+internal,Camera: occlusion,IF+MD,2,68.86524822695034
+internal,Camera: occlusion,IF+MD,3,63.81205673758865
+internal,Camera: occlusion,IF+MD,4,59.609929078014176
+internal,Camera: occlusion,IF+MD,42,63.191489361702125
+internal,Camera: occlusion,IF+MD+FA,1,94.60992907801419
+internal,Camera: occlusion,IF+MD+FA,2,95.23049645390071
+internal,Camera: occlusion,IF+MD+FA,3,94.36170212765957
+internal,Camera: occlusion,IF+MD+FA,4,91.57801418439716
+internal,Camera: occlusion,IF+MD+FA,42,95.24822695035462
+internal,Camera: occlusion,IF-retrained,1,60.0
+internal,Camera: occlusion,IF-retrained,2,66.08156028368795
+internal,Camera: occlusion,IF-retrained,3,64.32624113475177
+internal,Camera: occlusion,IF-retrained,4,64.62765957446808
+internal,Camera: occlusion,IF-retrained,42,64.69858156028369
+internal,Camera: occlusion,LF (paper),paper,49.85815602836879
+internal,Camera: occlusion,SO (paper),paper,74.60992907801418
+internal,Sensor: MQ-2 (LPG) dead,CO (paper),paper,98.15602836879432
+internal,Sensor: MQ-2 (LPG) dead,IF (paper),paper,97.00354609929077
+internal,Sensor: MQ-2 (LPG) dead,IF+FA,1,98.95390070921985
+internal,Sensor: MQ-2 (LPG) dead,IF+FA,2,99.00709219858156
+internal,Sensor: MQ-2 (LPG) dead,IF+FA,3,98.70567375886526
+internal,Sensor: MQ-2 (LPG) dead,IF+FA,4,98.67021276595744
+internal,Sensor: MQ-2 (LPG) dead,IF+FA,42,97.7127659574468
+internal,Sensor: MQ-2 (LPG) dead,IF+MD,1,96.32978723404256
+internal,Sensor: MQ-2 (LPG) dead,IF+MD,2,98.67021276595744
+internal,Sensor: MQ-2 (LPG) dead,IF+MD,3,97.26950354609929
+internal,Sensor: MQ-2 (LPG) dead,IF+MD,4,97.19858156028369
+internal,Sensor: MQ-2 (LPG) dead,IF+MD,42,96.20567375886525
+internal,Sensor: MQ-2 (LPG) dead,IF+MD+FA,1,99.00709219858155
+internal,Sensor: MQ-2 (LPG) dead,IF+MD+FA,2,99.21985815602838
+internal,Sensor: MQ-2 (LPG) dead,IF+MD+FA,3,98.97163120567376
+internal,Sensor: MQ-2 (LPG) dead,IF+MD+FA,4,99.07801418439716
+internal,Sensor: MQ-2 (LPG) dead,IF+MD+FA,42,99.23758865248227
+internal,Sensor: MQ-2 (LPG) dead,IF-retrained,1,99.23758865248227
+internal,Sensor: MQ-2 (LPG) dead,IF-retrained,2,97.28723404255318
+internal,Sensor: MQ-2 (LPG) dead,IF-retrained,3,97.12765957446807
+internal,Sensor: MQ-2 (LPG) dead,IF-retrained,4,97.02127659574468
+internal,Sensor: MQ-2 (LPG) dead,IF-retrained,42,97.10992907801419
+internal,Sensor: MQ-2 (LPG) dead,LF (paper),paper,97.96099290780143
+internal,Sensor: MQ-2 (LPG) dead,SO (paper),paper,63.04964539007092
+internal,Sensor: all channels dead,CO (paper),paper,98.15602836879432
+internal,Sensor: all channels dead,IF (paper),paper,78.49290780141844
+internal,Sensor: all channels dead,IF+FA,1,94.7340425531915
+internal,Sensor: all channels dead,IF+FA,2,95.56737588652481
+internal,Sensor: all channels dead,IF+FA,3,92.4645390070922
+internal,Sensor: all channels dead,IF+FA,4,93.93617021276596
+internal,Sensor: all channels dead,IF+FA,42,95.51418439716312
+internal,Sensor: all channels dead,IF+MD,1,74.55673758865248
+internal,Sensor: all channels dead,IF+MD,2,90.86879432624113
+internal,Sensor: all channels dead,IF+MD,3,76.08156028368795
+internal,Sensor: all channels dead,IF+MD,4,79.8936170212766
+internal,Sensor: all channels dead,IF+MD,42,73.52836879432624
+internal,Sensor: all channels dead,IF+MD+FA,1,98.61702127659574
+internal,Sensor: all channels dead,IF+MD+FA,2,97.96099290780143
+internal,Sensor: all channels dead,IF+MD+FA,3,97.4645390070922
+internal,Sensor: all channels dead,IF+MD+FA,4,96.89716312056737
+internal,Sensor: all channels dead,IF+MD+FA,42,98.81205673758865
+internal,Sensor: all channels dead,IF-retrained,1,89.57446808510639
+internal,Sensor: all channels dead,IF-retrained,2,80.60283687943263
+internal,Sensor: all channels dead,IF-retrained,3,77.51773049645391
+internal,Sensor: all channels dead,IF-retrained,4,77.32269503546098
+internal,Sensor: all channels dead,IF-retrained,42,81.02836879432624
+internal,Sensor: all channels dead,LF (paper),paper,94.66312056737588
+internal,Sensor: all channels dead,SO (paper),paper,53.20921985815603
+internal,Sensor: drift,CO (paper),paper,98.15602836879432
+internal,Sensor: drift,IF (paper),paper,57.2695035460993
+internal,Sensor: drift,IF+FA,1,96.08156028368795
+internal,Sensor: drift,IF+FA,2,96.36524822695036
+internal,Sensor: drift,IF+FA,3,93.72340425531915
+internal,Sensor: drift,IF+FA,4,97.6595744680851
+internal,Sensor: drift,IF+FA,42,93.86524822695036
+internal,Sensor: drift,IF+MD,1,57.16312056737589
+internal,Sensor: drift,IF+MD,2,64.30851063829788
+internal,Sensor: drift,IF+MD,3,58.758865248226954
+internal,Sensor: drift,IF+MD,4,67.5531914893617
+internal,Sensor: drift,IF+MD,42,56.57801418439716
+internal,Sensor: drift,IF+MD+FA,1,97.5531914893617
+internal,Sensor: drift,IF+MD+FA,2,98.82978723404256
+internal,Sensor: drift,IF+MD+FA,3,90.19503546099291
+internal,Sensor: drift,IF+MD+FA,4,97.03900709219857
+internal,Sensor: drift,IF+MD+FA,42,97.18085106382979
+internal,Sensor: drift,IF-retrained,1,56.36524822695036
+internal,Sensor: drift,IF-retrained,2,54.94680851063829
+internal,Sensor: drift,IF-retrained,3,56.11702127659575
+internal,Sensor: drift,IF-retrained,4,53.59929078014184
+internal,Sensor: drift,IF-retrained,42,55.97517730496454
+internal,Sensor: drift,LF (paper),paper,98.74113475177306
+internal,Sensor: drift,SO (paper),paper,25.56737588652482
+internal,Sensor: noise,CO (paper),paper,98.15602836879432
+internal,Sensor: noise,IF (paper),paper,80.69148936170212
+internal,Sensor: noise,IF+FA,1,94.39716312056736
+internal,Sensor: noise,IF+FA,2,94.37943262411348
+internal,Sensor: noise,IF+FA,3,94.34397163120568
+internal,Sensor: noise,IF+FA,4,95.49645390070923
+internal,Sensor: noise,IF+FA,42,92.8723404255319
+internal,Sensor: noise,IF+MD,1,81.61347517730496
+internal,Sensor: noise,IF+MD,2,86.86170212765958
+internal,Sensor: noise,IF+MD,3,82.78368794326241
+internal,Sensor: noise,IF+MD,4,84.75177304964538
+internal,Sensor: noise,IF+MD,42,82.87234042553192
+internal,Sensor: noise,IF+MD+FA,1,96.84397163120568
+internal,Sensor: noise,IF+MD+FA,2,96.31205673758865
+internal,Sensor: noise,IF+MD+FA,3,94.06028368794325
+internal,Sensor: noise,IF+MD+FA,4,96.29432624113474
+internal,Sensor: noise,IF+MD+FA,42,96.57801418439715
+internal,Sensor: noise,IF-retrained,1,78.0496453900709
+internal,Sensor: noise,IF-retrained,2,80.10638297872342
+internal,Sensor: noise,IF-retrained,3,77.6595744680851
+internal,Sensor: noise,IF-retrained,4,78.72340425531917
+internal,Sensor: noise,IF-retrained,42,79.13120567375887
+internal,Sensor: noise,LF (paper),paper,93.88297872340425
+internal,Sensor: noise,SO (paper),paper,39.9822695035461

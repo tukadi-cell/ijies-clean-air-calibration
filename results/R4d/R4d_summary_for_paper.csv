@@ -1,0 +1,19 @@
+data,calibration,policy,Healthy accuracy (%),Healthy coverage (%),"Missed leaks s=1, camera dead","Missed leaks s=1, all faults (sum)",Faults evaluated,"Escalations s=1, all faults (mean %)",Healthy maintenance alerts (%),"Mean cost area, C_esc=0.25","Mean cost area, C_esc=0.5","Mean cost area, C_esc=1.0","Mean cost area, C_esc=2.0"
+internal,none,IF paper,97.872,100.0,139.0,365,9,0.0,0.0,0.677,0.677,0.677,0.677
+internal,none,IF+MD+FA,99.433,100.0,0.0,21,9,0.0,0.0,0.147,0.147,0.147,0.147
+internal,none,DM v3 (IF paper),96.738,99.716,0.0,5,9,15.571,14.184,0.33,0.346,0.378,0.443
+internal,none,DM v3 (IF+MD+FA),98.298,99.716,0.0,4,9,11.379,14.184,0.232,0.251,0.29,0.366
+internal,none,IF+MD+FA unseen,99.291,100.0,472.0,1081,9,0.0,0.0,1.076,1.076,1.076,1.076
+internal,none,DM v3 (IF+MD+FA unseen),98.156,99.716,0.0,14,9,25.296,14.184,0.315,0.342,0.395,0.502
+external,none,IF paper,99.221,100.0,354.0,973,9,0.0,0.0,0.539,0.539,0.539,0.539
+external,none,IF+MD+FA,97.45,100.0,213.0,437,9,0.0,0.0,0.209,0.209,0.209,0.209
+external,none,DM v3 (IF paper),94.83,97.309,152.0,403,9,22.38,30.17,0.399,0.428,0.487,0.605
+external,none,DM v3 (IF+MD+FA),93.414,97.38,152.0,320,9,19.216,30.17,0.34,0.371,0.431,0.552
+external,none,IF+MD+FA unseen,94.122,100.0,1062.0,2475,9,0.0,0.0,1.047,1.047,1.047,1.047
+external,none,DM v3 (IF+MD+FA unseen),90.935,97.734,152.0,400,9,26.613,30.17,0.442,0.476,0.545,0.683
+external,camera+sensor,IF paper,100.0,100.0,354.0,1149,9,0.0,0.0,0.577,0.577,0.577,0.577
+external,camera+sensor,IF+MD+FA,99.929,100.0,201.0,454,9,0.0,0.0,0.168,0.168,0.168,0.168
+external,camera+sensor,DM v3 (IF paper),97.946,98.371,87.0,310,9,23.812,32.436,0.367,0.397,0.456,0.576
+external,camera+sensor,DM v3 (IF+MD+FA),97.875,98.371,87.0,243,9,20.389,32.436,0.281,0.312,0.374,0.499
+external,camera+sensor,IF+MD+FA unseen,99.504,100.0,1062.0,2746,9,0.0,0.0,1.137,1.137,1.137,1.137
+external,camera+sensor,DM v3 (IF+MD+FA unseen),97.521,98.371,87.0,307,9,29.422,32.436,0.379,0.415,0.488,0.635

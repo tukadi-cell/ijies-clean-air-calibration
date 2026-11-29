@@ -1,0 +1,97 @@
+data,fault,severity,indicator,AUROC,Flag rate (%)
+internal,Camera: occlusion,0.25,cam,0.2623912278054424,0.9929078014184398
+internal,Camera: occlusion,0.25,cons,0.4772093959056385,0.14184397163120568
+internal,Camera: occlusion,0.5,cam,0.014272923897188271,0.0
+internal,Camera: occlusion,0.5,cons,0.6083607464413259,17.872340425531917
+internal,Camera: occlusion,0.75,cam,2.011971228811431e-06,0.0
+internal,Camera: occlusion,0.75,cons,0.7320698154016397,35.177304964539005
+internal,Camera: occlusion,1.0,cam,0.0,0.0
+internal,Camera: occlusion,1.0,cons,0.9433288063980685,66.95035460992908
+internal,Camera: dead,0.25,cam,0.370007544892108,3.404255319148936
+internal,Camera: dead,0.25,cons,0.6140153915799004,18.156028368794328
+internal,Camera: dead,0.5,cam,0.2468407021779589,2.4113475177304964
+internal,Camera: dead,0.5,cons,0.7295397615814094,35.74468085106383
+internal,Camera: dead,0.75,cam,0.11393994265881997,0.9929078014184398
+internal,Camera: dead,0.75,cons,0.8399547306473516,51.205673758865245
+internal,Camera: dead,1.0,cam,0.0,0.0
+internal,Camera: dead,1.0,cons,0.9433288063980685,66.95035460992908
+internal,Camera: occlusion + noise,0.25,cam,0.7922136713444997,18.01418439716312
+internal,Camera: occlusion + noise,0.25,cons,0.4802414365474574,0.28368794326241137
+internal,Camera: occlusion + noise,0.5,cam,0.8310014586791409,13.191489361702127
+internal,Camera: occlusion + noise,0.5,cons,0.6443217141994869,23.404255319148938
+internal,Camera: occlusion + noise,0.75,cam,0.8566913133142197,16.595744680851062
+internal,Camera: occlusion + noise,0.75,cons,0.7766108344650671,40.99290780141844
+internal,Camera: occlusion + noise,1.0,cam,0.8529691665409185,1.276595744680851
+internal,Camera: occlusion + noise,1.0,cons,0.9452663346914139,66.95035460992908
+internal,Camera: covered lens + noise,0.25,cam,0.5896665157688245,3.9716312056737593
+internal,Camera: covered lens + noise,0.25,cons,0.6144992706604296,18.156028368794328
+internal,Camera: covered lens + noise,0.5,cam,0.681909360696142,3.2624113475177303
+internal,Camera: covered lens + noise,0.5,cons,0.7303878074543534,35.74468085106383
+internal,Camera: covered lens + noise,0.75,cam,0.7738504099391379,1.8439716312056738
+internal,Camera: covered lens + noise,0.75,cons,0.8414224636587696,51.205673758865245
+internal,Camera: covered lens + noise,1.0,cam,0.8563019968814447,0.851063829787234
+internal,Camera: covered lens + noise,1.0,cons,0.9452029575977063,66.95035460992908
+internal,"Camera: covered lens, +2 °C",0.25,cam,0.6267451335445904,29.078014184397162
+internal,"Camera: covered lens, +2 °C",0.25,cons,0.6145495699411498,18.156028368794328
+internal,"Camera: covered lens, +2 °C",0.5,cam,0.7560605603339872,53.333333333333336
+internal,"Camera: covered lens, +2 °C",0.5,cons,0.7305326693828278,35.74468085106383
+internal,"Camera: covered lens, +2 °C",0.75,cam,0.8841527086162668,78.01418439716312
+internal,"Camera: covered lens, +2 °C",0.75,cons,0.8416095769830492,51.205673758865245
+internal,"Camera: covered lens, +2 °C",1.0,cam,1.0,100.0
+internal,"Camera: covered lens, +2 °C",1.0,cons,0.945435340274634,66.95035460992908
+internal,Camera: frozen frame,0.25,cam,0.5046295457974952,3.404255319148936
+internal,Camera: frozen frame,0.25,cons,0.496345254262864,0.7092198581560284
+internal,Camera: frozen frame,0.5,cam,0.513325285448418,2.4113475177304964
+internal,Camera: frozen frame,0.5,cons,0.4911765001760474,0.425531914893617
+internal,Camera: frozen frame,0.75,cam,0.5203531009506563,0.9929078014184398
+internal,Camera: frozen frame,0.75,cons,0.49073286052009457,0.14184397163120568
+internal,Camera: frozen frame,1.0,cam,0.5242201096524319,0.0
+internal,Camera: frozen frame,1.0,cons,0.4906141542175947,0.0
+external,Camera: occlusion,0.25,cam,0.2809001556869889,1.4872521246458925
+external,Camera: occlusion,0.25,cons,0.5080386448811883,22.025495750708217
+external,Camera: occlusion,0.5,cam,0.03157125488528116,0.0
+external,Camera: occlusion,0.5,cons,0.6476990024797566,35.76487252124646
+external,Camera: occlusion,0.75,cam,0.00027335505461082273,0.0
+external,Camera: occlusion,0.75,cons,0.6799421089166913,35.05665722379604
+external,Camera: occlusion,1.0,cam,0.0,0.0
+external,Camera: occlusion,1.0,cons,0.9147468280782287,64.44759206798867
+external,Camera: dead,0.25,cam,0.37917154860403346,3.3286118980169968
+external,Camera: dead,0.25,cons,0.601670525403462,28.18696883852691
+external,Camera: dead,0.5,cam,0.25098157035206126,2.0538243626062327
+external,Camera: dead,0.5,cons,0.7069275192803086,40.72237960339943
+external,Camera: dead,0.75,cam,0.13196027172997135,1.41643059490085
+external,Camera: dead,0.75,cons,0.7999354480815992,51.13314447592068
+external,Camera: dead,1.0,cam,0.0,0.0
+external,Camera: dead,1.0,cons,0.9147468280782287,64.44759206798867
+external,Camera: occlusion + noise,0.25,cam,0.805577847507002,19.05099150141643
+external,Camera: occlusion + noise,0.25,cons,0.5089030988933384,21.600566572237963
+external,Camera: occlusion + noise,0.5,cam,0.8494375406270815,20.18413597733711
+external,Camera: occlusion + noise,0.5,cons,0.6599069389048945,37.181303116147305
+external,Camera: occlusion + noise,0.75,cam,0.879407787559486,23.30028328611898
+external,Camera: occlusion + noise,0.75,cons,0.6962054807437665,36.18980169971671
+external,Camera: occlusion + noise,1.0,cam,0.8547180580856921,0.9206798866855523
+external,Camera: occlusion + noise,1.0,cons,0.9149399321076327,64.44759206798867
+external,Camera: covered lens + noise,0.25,cam,0.5901891115408999,3.5410764872521248
+external,Camera: covered lens + noise,0.25,cons,0.6017176728807709,28.18696883852691
+external,Camera: covered lens + noise,0.5,cam,0.6814809223250327,2.5495750708215295
+external,Camera: covered lens + noise,0.5,cons,0.7070147922702212,40.72237960339943
+external,Camera: covered lens + noise,0.75,cam,0.7668374174417578,2.1954674220963173
+external,Camera: covered lens + noise,0.75,cons,0.8000884265983998,51.13314447592068
+external,Camera: covered lens + noise,1.0,cam,0.8550794384835767,1.13314447592068
+external,Camera: covered lens + noise,1.0,cons,0.9149419383832629,64.44759206798867
+external,"Camera: covered lens, +2 °C",0.25,cam,0.6270469027116821,28.11614730878187
+external,"Camera: covered lens, +2 °C",0.25,cons,0.6017209330786701,28.18696883852691
+external,"Camera: covered lens, +2 °C",0.5,cam,0.7552308621367638,52.478753541076486
+external,"Camera: covered lens, +2 °C",0.5,cons,0.7070223158038345,40.72237960339943
+external,"Camera: covered lens, +2 °C",0.75,cam,0.8755863340529175,75.77903682719547
+external,"Camera: covered lens, +2 °C",0.75,cons,0.8001007150366346,51.13314447592068
+external,"Camera: covered lens, +2 °C",1.0,cam,1.0,100.0
+external,"Camera: covered lens, +2 °C",1.0,cons,0.9149569854504892,64.44759206798867
+external,Camera: frozen frame,0.25,cam,0.5200893394538115,7.223796033994335
+external,Camera: frozen frame,0.25,cons,0.4955092027863156,15.934844192634563
+external,Camera: frozen frame,0.5,cam,0.5326686876549849,9.631728045325778
+external,Camera: frozen frame,0.5,cons,0.49105376618061297,15.722379603399434
+external,Camera: frozen frame,0.75,cam,0.5506328796475375,13.172804532577903
+external,Camera: frozen frame,0.75,cons,0.4856496119862931,15.509915014164305
+external,Camera: frozen frame,1.0,cam,0.5637072763604556,16.71388101983003
+external,Camera: frozen frame,1.0,cons,0.4819317324591321,15.08498583569405

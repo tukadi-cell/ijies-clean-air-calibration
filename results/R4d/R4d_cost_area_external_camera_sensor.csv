@@ -1,0 +1,11 @@
+fault,IF paper,IF+MD+FA,DM v3 (IF paper),DM v3 (IF+MD+FA),IF+MD+FA unseen,DM v3 (IF+MD+FA unseen)
+Sensor: all channels dead,1.2762,0.0429,0.0739,0.0775,0.0883,0.0769
+Sensor: drift,0.657,0.0375,0.5935,0.2643,0.4575,0.4372
+Sensor: noise,0.4362,0.0745,0.1967,0.1817,0.3221,0.184
+Sensor: MQ-2 (LPG) dead,0.054,0.0114,0.0452,0.0488,0.011,0.0482
+Camera: occlusion,0.5579,0.2276,1.1877,1.0308,3.1196,1.485
+Camera: global offset,0.7471,0.0412,0.9827,0.7142,0.8,0.9642
+Camera: blur,0.0025,0.1801,0.097,0.1462,0.1908,0.1494
+Camera: dead pixels,0.1298,0.0778,0.3656,0.3684,1.5078,0.3905
+Camera: dead,1.3319,0.8214,0.5638,0.5374,3.7321,0.6595
+Mean (all faults),0.577,0.1683,0.4562,0.3743,1.1366,0.4883

@@ -1,0 +1,9 @@
+data,config,policy,Healthy accuracy (%),Healthy coverage (%),Healthy alerts (%),Healthy false alarms,"Missed leaks s=1, camera dead","Missed leaks s=1, all faults (sum)",Flam→nonflam s=1 (sum),Nonflam→flam s=1 (sum),Escalations s=1 (mean %),"Mean cost area, C_esc=1"
+internal,gate,Softmax gate (unseen),98.014,98.156,0.0,0,421,865,49,116,19.653,0.869
+internal,gate,MC dropout gate (unseen),98.298,98.298,0.0,0,434,886,35,102,21.86,0.894
+internal,A,DM v3 (IF+MD+FA unseen),98.156,99.716,14.184,1,0,14,107,27,25.296,0.395
+internal,final (S),DM v3 (IF+MD+FA unseen),99.291,99.716,15.035,0,0,1,100,4,25.138,0.381
+holdout,gate,Softmax gate (unseen),88.173,90.227,0.0,15,982,2018,31,502,17.918,0.871
+holdout,gate,MC dropout gate (unseen),87.677,89.377,0.0,14,964,1981,31,423,21.538,0.868
+holdout,A,DM v3 (IF+MD+FA unseen),90.935,97.734,30.17,50,152,400,50,76,26.613,0.545
+holdout,final (S+B),DM v3 (IF+MD+FA unseen),93.059,95.042,38.385,17,0,18,0,49,32.074,0.412

@@ -1,0 +1,11 @@
+fault,camera AE,sensor AE,consistency,softmax (1-max p),MC dropout entropy,MC dropout MI,ensemble entropy,ensemble MI
+Sensor: all channels dead,0.5,0.907,0.887,0.565,0.573,0.56,0.631,0.631
+Sensor: drift,0.5,0.827,0.4,0.559,0.599,0.598,0.603,0.599
+Sensor: noise,0.5,0.974,0.528,0.548,0.571,0.567,0.634,0.656
+Sensor: MQ-2 (LPG) dead,0.5,0.942,0.571,0.543,0.542,0.53,0.541,0.536
+Camera: occlusion,0.0,0.5,0.915,0.981,0.988,0.881,0.982,0.861
+Camera: global offset,0.84,0.5,0.674,0.88,0.863,0.832,0.932,0.913
+Camera: blur,0.0,0.5,0.539,0.592,0.576,0.58,0.643,0.661
+Camera: dead pixels,0.798,0.5,0.671,0.71,0.683,0.669,0.813,0.816
+Camera: dead,0.0,0.5,0.915,0.981,0.987,0.881,0.982,0.861
+Mean (all faults),0.404,0.683,0.678,0.707,0.709,0.678,0.751,0.726

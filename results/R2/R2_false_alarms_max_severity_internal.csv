@@ -1,0 +1,10 @@
+fault,IF (paper),IF-retrained,IF+MD,IF+FA,IF+MD+FA,LF (paper),CO (paper),SO (paper)
+Sensor: all channels dead,0.0,0.0,0.0,0.0,0.6,0.0,0.0,0.0
+Sensor: drift,233.0,233.0,233.0,33.2,29.0,1.0,0.0,233.0
+Sensor: noise,98.0,108.2,91.2,27.6,29.4,7.0,0.0,122.0
+Sensor: MQ-2 (LPG) dead,0.0,0.0,0.0,0.0,0.6,0.0,0.0,0.0
+Camera: occlusion,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camera: global offset,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camera: blur,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camera: dead pixels,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Camera: dead,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

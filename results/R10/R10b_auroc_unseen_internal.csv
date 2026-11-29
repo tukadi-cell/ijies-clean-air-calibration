@@ -1,0 +1,11 @@
+fault,"MC dropout entropy, unseen","softmax (1-max p), unseen"
+Sensor: all channels dead,0.705,0.705
+Sensor: drift,0.589,0.497
+Sensor: noise,0.539,0.501
+Sensor: MQ-2 (LPG) dead,0.566,0.577
+Camera: occlusion,0.816,0.867
+Camera: global offset,0.953,0.952
+Camera: blur,0.778,0.769
+Camera: dead pixels,0.75,0.739
+Camera: dead,0.813,0.867
+Mean (all faults),0.723,0.719

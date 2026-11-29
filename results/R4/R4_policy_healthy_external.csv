@@ -1,0 +1,12 @@
+policy,Accuracy (escalated = wrong),Coverage,Escalations,Maintenance alerts,Missed leaks,False alarms,Mean cost
+IF paper,0.9922,1.0,0,0,0,9,0.0081
+IF+MD+FA,0.9745,1.0,0,0,0,20,0.0751
+DM-AE p95 (IF+MD+FA),0.9313,0.9525,67,465,1,16,0.1183
+DM-AE+C p95 (IF+MD+FA),0.7776,0.7939,291,465,1,9,0.272
+DM-AE+C p95 (IF paper),0.7118,0.7118,407,407,0,0,0.2882
+DM-AE p99 (IF+MD+FA),0.9547,0.9752,35,429,0,16,0.0885
+DM-AE+C p99 (IF+MD+FA),0.8456,0.8626,194,429,0,11,0.1976
+DM-AE+C p99 (IF paper),0.7861,0.7861,302,383,0,0,0.2139
+IF+MD+FA unseen,0.9412,1.0,0,0,0,51,0.1409
+DM-AE+C p95 (IF+MD+FA unseen),0.7458,0.7897,297,477,2,25,0.3247
+DM-AE+C p99 (IF+MD+FA unseen),0.8109,0.8548,205,434,0,32,0.2539

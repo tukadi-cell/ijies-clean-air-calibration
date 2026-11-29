@@ -1,0 +1,43 @@
+variant,source,policy,Healthy accuracy (%),Healthy coverage (%),Healthy alerts (%),Healthy false alarms,"Missed leaks s=1, camera dead","Missed leaks s=1, all faults (sum)",Flam→nonflam s=1 (sum),Nonflam→flam s=1 (sum),Escalations s=1 (mean %),"Mean cost area, C_esc=1"
+A,,DM v3 (IF+MD+FA),93.414,97.38,30.17,20,152,320,58,44,19.216,0.431
+A,,DM v3 (IF+MD+FA unseen),90.935,97.734,30.17,50,152,400,50,76,26.613,0.545
+B,"4 Oct, full (3.4 min)",DM v3 (IF+MD+FA),93.839,97.38,36.898,20,0,4,59,44,24.386,0.389
+B,"4 Oct, full (3.4 min)",DM v3 (IF+MD+FA unseen),91.501,98.017,36.898,51,0,50,56,74,30.477,0.447
+S+B,"4 Oct, full (3.4 min)",DM v3 (IF+MD+FA),93.839,94.122,38.385,0,0,1,0,32,26.338,0.366
+S+B,"4 Oct, full (3.4 min)",DM v3 (IF+MD+FA unseen),93.059,95.042,38.385,17,0,18,0,49,32.074,0.412
+B,"4 Oct, first half",DM v3 (IF+MD+FA),93.555,97.096,36.615,20,0,4,59,44,24.528,0.391
+B,"4 Oct, first half",DM v3 (IF+MD+FA unseen),91.218,97.734,36.615,51,0,49,56,74,30.587,0.448
+S+B,"4 Oct, first half",DM v3 (IF+MD+FA),93.98,94.193,41.997,0,0,1,0,32,27.683,0.379
+S+B,"4 Oct, first half",DM v3 (IF+MD+FA unseen),93.201,95.113,41.997,17,0,18,0,49,32.641,0.414
+B,"4 Oct, second half",DM v3 (IF+MD+FA),92.21,95.751,36.827,20,0,4,59,44,25.496,0.401
+B,"4 Oct, second half",DM v3 (IF+MD+FA unseen),89.873,96.388,36.827,51,0,45,56,75,31.618,0.457
+S+B,"4 Oct, second half",DM v3 (IF+MD+FA),93.343,93.555,38.385,0,0,1,0,32,30.036,0.384
+S+B,"4 Oct, second half",DM v3 (IF+MD+FA unseen),92.564,94.476,38.385,17,0,12,0,51,35.812,0.429
+B,"4 Oct, first 1 min",DM v3 (IF+MD+FA),94.334,97.663,36.615,20,0,3,59,44,24.016,0.386
+B,"4 Oct, first 1 min",DM v3 (IF+MD+FA unseen),91.997,98.3,36.615,51,0,51,56,74,30.138,0.444
+S+B,"4 Oct, first 1 min",DM v3 (IF+MD+FA),94.263,94.405,44.547,0,0,1,0,35,28.439,0.384
+S+B,"4 Oct, first 1 min",DM v3 (IF+MD+FA unseen),93.484,95.326,44.547,17,0,19,0,52,32.845,0.414
+B,"4 Oct, middle 1 min",DM v3 (IF+MD+FA),93.555,97.096,36.615,20,0,4,59,44,24.551,0.391
+B,"4 Oct, middle 1 min",DM v3 (IF+MD+FA unseen),91.218,97.734,36.615,51,0,45,56,75,30.634,0.446
+S+B,"4 Oct, middle 1 min",DM v3 (IF+MD+FA),92.918,93.414,39.943,0,0,2,0,32,27.746,0.377
+S+B,"4 Oct, middle 1 min",DM v3 (IF+MD+FA unseen),92.139,94.193,39.943,15,0,13,0,50,33.019,0.417
+B,"4 Oct, last 1 min",DM v3 (IF+MD+FA),78.612,82.153,36.119,20,0,5,59,44,37.126,0.517
+B,"4 Oct, last 1 min",DM v3 (IF+MD+FA unseen),76.275,82.79,36.119,51,0,44,56,75,43.201,0.574
+S+B,"4 Oct, last 1 min",DM v3 (IF+MD+FA),85.127,85.623,37.535,0,0,2,0,32,39.133,0.465
+S+B,"4 Oct, last 1 min",DM v3 (IF+MD+FA unseen),84.348,86.402,37.535,15,0,11,0,51,45.011,0.513
+B,"4 Oct, first 2 min",DM v3 (IF+MD+FA),94.193,97.592,36.615,20,0,4,59,44,24.087,0.387
+B,"4 Oct, first 2 min",DM v3 (IF+MD+FA unseen),91.856,98.229,36.615,51,0,51,56,74,30.201,0.445
+S+B,"4 Oct, first 2 min",DM v3 (IF+MD+FA),93.98,94.193,40.014,0,0,1,0,32,26.857,0.371
+S+B,"4 Oct, first 2 min",DM v3 (IF+MD+FA unseen),93.201,95.113,40.014,17,0,18,0,49,32.255,0.412
+B,"4 Oct, internal background (earlier)",DM v3 (IF+MD+FA),93.697,97.025,51.487,20,4,33,59,114,28.942,0.437
+B,"4 Oct, internal background (earlier)",DM v3 (IF+MD+FA unseen),91.714,97.663,51.487,51,4,73,58,129,31.901,0.467
+S+B,"4 Oct, internal background (earlier)",DM v3 (IF+MD+FA),96.034,96.176,44.476,0,0,3,0,35,27.817,0.374
+S+B,"4 Oct, internal background (earlier)",DM v3 (IF+MD+FA unseen),95.042,96.884,44.476,17,0,30,0,52,32.2,0.408
+B,2026-10-18 S1 (other day),DM v3 (IF+MD+FA),97.238,100.0,10.907,20,213,442,81,57,6.972,0.312
+B,2026-10-18 S1 (other day),DM v3 (IF+MD+FA unseen),94.193,100.0,10.907,51,354,906,46,638,14.613,0.634
+S+B,2026-10-18 S1 (other day),DM v3 (IF+MD+FA),99.929,100.0,10.127,0,215,463,6,31,5.438,0.246
+S+B,2026-10-18 S1 (other day),DM v3 (IF+MD+FA unseen),98.229,100.0,10.127,17,354,941,0,633,13.692,0.724
+S+B,"4 Oct, full, CI95 lower thresholds",DM v3 (IF+MD+FA),92.21,92.918,39.873,0,0,2,0,32,28.392,0.38
+S+B,"4 Oct, full, CI95 lower thresholds",DM v3 (IF+MD+FA unseen),91.431,93.697,39.873,15,0,14,0,49,33.538,0.419
+S+B,"4 Oct, full, CI95 upper thresholds",DM v3 (IF+MD+FA),94.405,94.547,38.598,0,0,1,0,32,25.834,0.363
+S+B,"4 Oct, full, CI95 upper thresholds",DM v3 (IF+MD+FA unseen),93.626,95.467,38.598,17,0,18,0,49,31.626,0.409

@@ -1,0 +1,10 @@
+# cross-check only
+pandas>=2.0
+tabulate>=0.9
+# re-running the experiments additionally needs
+numpy
+scikit-learn
+scipy
+tensorflow>=2.15
+matplotlib
+jupyter

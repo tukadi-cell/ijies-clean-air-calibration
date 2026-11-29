@@ -1,0 +1,6 @@
+seed,selected,val mean cost,same as R4d (seed 42)
+42,sen p99.5 / cons p95,0.1301,True
+1,sen p99.5 / cons p95,0.1519,True
+2,sen p99.5 / cons p95,0.1663,True
+3,sen p99.5 / cons p95,0.1579,True
+4,sen p99.5 / cons p95,0.214,True

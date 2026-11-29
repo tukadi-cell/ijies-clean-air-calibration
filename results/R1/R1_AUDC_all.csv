@@ -1,0 +1,91 @@
+data,fault,model,AUDC
+external,Camera: blur,Camera Only,98.61898016997166
+external,Camera: blur,Early Fusion,99.31834277620398
+external,Camera: blur,Intermediate Fusion,99.83179886685551
+external,Camera: blur,Late Fusion,99.11473087818698
+external,Camera: blur,Sensor Only,51.345609065155806
+external,Camera: dead,Camera Only,61.154390934844194
+external,Camera: dead,Early Fusion,75.15049575070822
+external,Camera: dead,Intermediate Fusion,75.07967422096317
+external,Camera: dead,Late Fusion,61.89801699716715
+external,Camera: dead,Sensor Only,51.345609065155806
+external,Camera: dead pixels,Camera Only,73.60127478753542
+external,Camera: dead pixels,Early Fusion,88.88987252124647
+external,Camera: dead pixels,Intermediate Fusion,94.2457507082153
+external,Camera: dead pixels,Late Fusion,74.57507082152975
+external,Camera: dead pixels,Sensor Only,51.345609065155806
+external,Camera: global offset,Camera Only,57.152974504249286
+external,Camera: global offset,Early Fusion,76.97415014164307
+external,Camera: global offset,Intermediate Fusion,83.356940509915
+external,Camera: global offset,Late Fusion,58.50743626062324
+external,Camera: global offset,Sensor Only,51.345609065155806
+external,Camera: occlusion,Camera Only,48.38881019830028
+external,Camera: occlusion,Early Fusion,71.00743626062322
+external,Camera: occlusion,Intermediate Fusion,79.52372521246458
+external,Camera: occlusion,Late Fusion,50.23016997167138
+external,Camera: occlusion,Sensor Only,51.345609065155806
+external,Sensor: MQ-2 (LPG) dead,Camera Only,96.88385269121812
+external,Sensor: MQ-2 (LPG) dead,Early Fusion,97.56550991501418
+external,Sensor: MQ-2 (LPG) dead,Intermediate Fusion,98.00814447592067
+external,Sensor: MQ-2 (LPG) dead,Late Fusion,97.84879603399433
+external,Sensor: MQ-2 (LPG) dead,Sensor Only,51.62889518413597
+external,Sensor: all channels dead,Camera Only,96.88385269121812
+external,Sensor: all channels dead,Early Fusion,82.40970254957506
+external,Sensor: all channels dead,Intermediate Fusion,84.67599150141642
+external,Sensor: all channels dead,Late Fusion,95.98087818696884
+external,Sensor: all channels dead,Sensor Only,38.41182719546742
+external,Sensor: drift,Camera Only,96.88385269121812
+external,Sensor: drift,Early Fusion,55.73654390934845
+external,Sensor: drift,Intermediate Fusion,56.32967422096318
+external,Sensor: drift,Late Fusion,96.18449008498584
+external,Sensor: drift,Sensor Only,25.044263456090654
+external,Sensor: noise,Camera Only,96.88385269121812
+external,Sensor: noise,Early Fusion,72.11402266288951
+external,Sensor: noise,Intermediate Fusion,79.72733711048159
+external,Sensor: noise,Late Fusion,91.82896600566572
+external,Sensor: noise,Sensor Only,34.313031161473084
+internal,Camera: blur,Camera Only,92.6418439716312
+internal,Camera: blur,Early Fusion,98.12056737588652
+internal,Camera: blur,Intermediate Fusion,96.93262411347519
+internal,Camera: blur,Late Fusion,93.13829787234043
+internal,Camera: blur,Sensor Only,74.60992907801418
+internal,Camera: dead,Camera Only,64.80496453900709
+internal,Camera: dead,Early Fusion,72.99645390070921
+internal,Camera: dead,Intermediate Fusion,73.03191489361703
+internal,Camera: dead,Late Fusion,64.82269503546098
+internal,Camera: dead,Sensor Only,74.60992907801418
+internal,Camera: dead pixels,Camera Only,60.54964539007093
+internal,Camera: dead pixels,Early Fusion,75.79787234042553
+internal,Camera: dead pixels,Intermediate Fusion,85.2482269503546
+internal,Camera: dead pixels,Late Fusion,61.36524822695036
+internal,Camera: dead pixels,Sensor Only,74.60992907801418
+internal,Camera: global offset,Camera Only,51.01063829787235
+internal,Camera: global offset,Early Fusion,67.80141843971631
+internal,Camera: global offset,Intermediate Fusion,74.30851063829786
+internal,Camera: global offset,Late Fusion,52.23404255319149
+internal,Camera: global offset,Sensor Only,74.60992907801418
+internal,Camera: occlusion,Camera Only,49.37943262411347
+internal,Camera: occlusion,Early Fusion,64.16666666666666
+internal,Camera: occlusion,Intermediate Fusion,72.21631205673759
+internal,Camera: occlusion,Late Fusion,49.858156028368796
+internal,Camera: occlusion,Sensor Only,74.60992907801418
+internal,Sensor: MQ-2 (LPG) dead,Camera Only,98.15602836879432
+internal,Sensor: MQ-2 (LPG) dead,Early Fusion,95.42553191489363
+internal,Sensor: MQ-2 (LPG) dead,Intermediate Fusion,97.00354609929077
+internal,Sensor: MQ-2 (LPG) dead,Late Fusion,97.9609929078014
+internal,Sensor: MQ-2 (LPG) dead,Sensor Only,63.04964539007092
+internal,Sensor: all channels dead,Camera Only,98.15602836879432
+internal,Sensor: all channels dead,Early Fusion,74.37943262411348
+internal,Sensor: all channels dead,Intermediate Fusion,78.49290780141844
+internal,Sensor: all channels dead,Late Fusion,94.6631205673759
+internal,Sensor: all channels dead,Sensor Only,53.20921985815603
+internal,Sensor: drift,Camera Only,98.15602836879432
+internal,Sensor: drift,Early Fusion,57.05673758865248
+internal,Sensor: drift,Intermediate Fusion,57.2695035460993
+internal,Sensor: drift,Late Fusion,98.74113475177305
+internal,Sensor: drift,Sensor Only,25.56737588652482
+internal,Sensor: noise,Camera Only,98.15602836879432
+internal,Sensor: noise,Early Fusion,69.822695035461
+internal,Sensor: noise,Intermediate Fusion,80.69148936170212
+internal,Sensor: noise,Late Fusion,93.88297872340425
+internal,Sensor: noise,Sensor Only,39.9822695035461

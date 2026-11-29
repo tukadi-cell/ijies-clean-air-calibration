@@ -1,0 +1,4 @@
+,"Missed leaks s=1, camera dead","Missed leaks s=1, all faults (sum)",Flam→nonflam s=1 (sum),Healthy coverage (%),Healthy alerts (%),Escalations s=1 (mean %),"Mean cost area, C_esc=1"
+min,0.0,1.0,0.0,85.623,10.127,5.438,0.246
+median,0.0,1.0,0.0,94.193,39.873,27.746,0.377
+max,215.0,463.0,6.0,100.0,44.547,39.133,0.465
