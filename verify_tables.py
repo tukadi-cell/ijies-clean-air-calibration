@@ -252,8 +252,8 @@ for k, m in zip(['cam', 'sen', 'cons'], ['4.25', '29.82', '16.29']):
     check('3.2', f'healthy holdout flag rate {k} (%)', m, fr.loc['A: train thr, train baseline', f'Flag rate {k} (%)'], 'R8/R8_healthy_flag_rates.csv')
 dsum = f('R10/R10_decision_summary.csv'); ho = dsum[(dsum.data == 'holdout') & (dsum.config == 'gate')]
 check('3.2', 'ensemble gate, missed under camera failure, holdout', '0', ho[ho.policy == 'Ensemble gate']['Missed leaks s=1, camera dead'].iloc[0], 'R10/R10_decision_summary.csv')
-check('3.2', 'uncertainty gates, healthy holdout escalation, min (%)', '9', 100 - ho['Healthy coverage (%)'].max(), 'R10/R10_decision_summary.csv')
-check('3.2', 'uncertainty gates, healthy holdout escalation, max (%)', '13', 100 - ho['Healthy coverage (%)'].min(), 'R10/R10_decision_summary.csv')
+check('3.2', 'uncertainty gates, healthy holdout escalation, min (%)', '8.85', 100 - ho['Healthy coverage (%)'].max(), 'R10/R10_decision_summary.csv')
+check('3.2', 'uncertainty gates, healthy holdout escalation, max (%)', '13.24', 100 - ho['Healthy coverage (%)'].min(), 'R10/R10_decision_summary.csv')
 du = f('R10/R10b_decision_summary_unseen.csv').set_index(['data', 'policy']).sort_index()
 for dn, pol, m in [('internal', 'Softmax gate (unseen)', '421'), ('internal', 'MC dropout gate (unseen)', '434'),
                    ('holdout', 'Softmax gate (unseen)', '982'), ('holdout', 'MC dropout gate (unseen)', '964')]:
@@ -291,8 +291,8 @@ cam = d1[d1.indicator == 'cam']; con = d1[d1.indicator == 'cons']
 check('3.3', 'camera AE AUROC with noise, min', '0.85', cam.AUROC.min(), 'R4e/R4e_detector_all.csv')
 check('3.3', 'camera AE AUROC with noise, max', '1.00', cam.AUROC.max(), 'R4e/R4e_detector_all.csv')
 nz = cam[~cam.fault.str.contains(r'\+2')]
-check('3.3', 'camera AE flag rate with noise, min (%)', '0.9', nz['Flag rate (%)'].min(), 'R4e/R4e_detector_all.csv')
-check('3.3', 'camera AE flag rate with noise, max (%)', '1.3', nz['Flag rate (%)'].max(), 'R4e/R4e_detector_all.csv')
+check('3.3', 'camera AE flag rate with noise, min (%)', '0.85', nz['Flag rate (%)'].min(), 'R4e/R4e_detector_all.csv')
+check('3.3', 'camera AE flag rate with noise, max (%)', '1.28', nz['Flag rate (%)'].max(), 'R4e/R4e_detector_all.csv')
 check('3.3', 'consistency AUROC for the variants, min', '0.91', con.AUROC.min(), 'R4e/R4e_detector_all.csv')
 check('3.3', 'consistency AUROC for the variants, max', '0.95', con.AUROC.max(), 'R4e/R4e_detector_all.csv')
 fz = da[(da.severity == 1.0) & (da.fault == 'Camera: frozen frame')]
@@ -316,15 +316,15 @@ for w, m in [(1, '98.30'), (3, '99.29'), (5, '99.29')]:
 for w, m in [(1, '4'), (3, '0'), (5, '0')]:
     check('3.4', f'internal missed all faults W={w}', m, Z('internal', w, 'Missed leaks s=1, all faults (sum)'), 'R7/R7_summary_for_paper.csv')
 check('3.4', 'holdout missed camera dead W=5', '160', Z('holdout', 5, 'Missed leaks s=1, camera dead'), 'R7/R7_summary_for_paper.csv')
-al7 = [Z('holdout', w, 'Healthy alerts (%)') for w in (1, 3, 5, 10)]
-check('3.4', 'holdout healthy alerts over W, min (%)', '30', min(al7), 'R7/R7_summary_for_paper.csv')
-check('3.4', 'holdout healthy alerts over W, max (%)', '34', max(al7), 'R7/R7_summary_for_paper.csv')
+al7 = [Z('holdout', w, 'Healthy alerts (%)') for w in (3, 5, 10)]
+check('3.4', 'holdout healthy alerts with smoothing (W = 3-10), min (%)', '30.24', min(al7), 'R7/R7_summary_for_paper.csv')
+check('3.4', 'holdout healthy alerts with smoothing (W = 3-10), max (%)', '33.64', max(al7), 'R7/R7_summary_for_paper.csv')
 th = f('R8/R8_thresholds.csv', index_col=0)
 for v, k, m in [('B: adapted thr, train baseline', 'sen p99.5', '0.0014'), ('B: adapted thr, train baseline', 'cons p95', '0.197'),
                 ('A: train thr, train baseline', 'sen p99.5', '0.0089'), ('A: train thr, train baseline', 'cons p95', '0.354')]:
     check('3.4', f'threshold {k}, {v[:1]}', m, th.loc[v, k], 'R8/R8_thresholds.csv')
-check('3.4', 'sensor flag rate, healthy holdout, B (%)', '37.0', fr.loc['B: adapted thr, train baseline', 'Flag rate sen (%)'], 'R8/R8_healthy_flag_rates.csv')
-check('3.4', 'sensor flag rate, healthy holdout, A (%)', '29.8', fr.loc['A: train thr, train baseline', 'Flag rate sen (%)'], 'R8/R8_healthy_flag_rates.csv')
+check('3.4', 'sensor flag rate, healthy holdout, B (%)', '37.04', fr.loc['B: adapted thr, train baseline', 'Flag rate sen (%)'], 'R8/R8_healthy_flag_rates.csv')
+check('3.4', 'sensor flag rate, healthy holdout, A (%)', '29.82', fr.loc['A: train thr, train baseline', 'Flag rate sen (%)'], 'R8/R8_healthy_flag_rates.csv')
 check('3.4', 'B missed camera dead', '0', Y('holdout', 'B', 'Missed leaks s=1, camera dead'), 'R78/R78_summary_for_paper.csv')
 check('3.4', 'B missed all faults', '4', Y('holdout', 'B', 'Missed leaks s=1, all faults (sum)'), 'R78/R78_summary_for_paper.csv')
 acc_r = [Y('holdout', c, 'Healthy accuracy (%)') for c in ('C', 'D', 'S+D')]
@@ -349,8 +349,8 @@ check('3.4', 'S+B within-day sources: max missed camera dead', '0', wd['Missed l
 check('3.4', 'S+B within-day sources: missed all faults, min', '1', wd['Missed leaks s=1, all faults (sum)'].min(), 'R12/R12_holdout_by_source.csv')
 check('3.4', 'S+B within-day sources: missed all faults, max', '3', wd['Missed leaks s=1, all faults (sum)'].max(), 'R12/R12_holdout_by_source.csv')
 check('3.4', 'S+B within-day sources: max flammable->non-flammable', '0', wd['Flam→nonflam s=1 (sum)'].max(), 'R12/R12_holdout_by_source.csv')
-check('3.4', 'S+B within-day sources: healthy coverage, min', '85.6', wd['Healthy coverage (%)'].min(), 'R12/R12_holdout_by_source.csv')
-check('3.4', 'S+B within-day sources: healthy coverage, max', '96.2', wd['Healthy coverage (%)'].max(), 'R12/R12_holdout_by_source.csv')
+check('3.4', 'S+B within-day sources: healthy coverage, min', '85.62', wd['Healthy coverage (%)'].min(), 'R12/R12_holdout_by_source.csv')
+check('3.4', 'S+B within-day sources: healthy coverage, max', '96.18', wd['Healthy coverage (%)'].max(), 'R12/R12_holdout_by_source.csv')
 t12 = f('R12/R12_thresholds_by_source.csv').set_index('source')
 lo, hi = [float(x) for x in t12.loc['4 Oct, full (3.4 min)', 'thr W5 cons CI95 (block bootstrap)'].strip('[]').split(',')]
 check('3.4', 'block-bootstrap CI of consistency threshold, lower', '0.188', lo, 'R12/R12_thresholds_by_source.csv')
@@ -382,6 +382,7 @@ w = qm.loc[qm['missed leak frames'].idxmax()]
 check('3.6', 'A: duration of those frames (s)', '41', w['missed leak frames'] / w['frames'] * w['minutes'] * 60, 'R11/R11_per_recording.csv')
 check('3.6', 'A: latest first alarm or escalation (s)', '3.6', q['first alarm or escalation (s)'].max(), 'R11/R11_per_recording.csv')
 sb = pr[(pr.data == 'holdout') & (pr.config == 'S+B') & (pr.model == 'seen') & (pr.severity == 1.0) & pr['gas recording']]
+check('3.6', 'S+B alert time on healthy holdout recordings (%)', '38.76', ob[(ob.data == 'holdout') & (ob.config == 'S+B')]['alert time (%)'].iloc[0], 'R11/R11_operator_burden_healthy.csv')
 check('3.6', 'S+B: max missed frames per event', '1', sb['missed leak frames'].max(), 'R11/R11_per_recording.csv')
 ei = ev[(ev.data == 'internal') & (ev.model == 'seen')]
 check('3.6', 'internal combinations detected (of 36)', '36', (ei['gas recordings × faults'] - ei['missed leak events']).min(), 'R11/R11_events_max_severity.csv')
@@ -395,11 +396,11 @@ check('Abstract', 'missed leak frames A (five-seed mean)', '337.2', b9[b9.config
 check('Abstract', 'missed leak frames S+B (five-seed mean)', '2.4', b9[b9.config == 'FINAL S+B']['Missed leaks s=1, all faults (sum)'].mean(), 'R9/R9b_per_seed_all.csv')
 check('Abstract', 'flammable->non-flammable A', '52.8', b9[b9.config == 'A']['Flam→nonflam s=1 (sum)'].mean(), 'R9/R9b_per_seed_all.csv')
 check('Abstract', 'flammable->non-flammable S+B', '0', b9[b9.config == 'FINAL S+B']['Flam→nonflam s=1 (sum)'].mean(), 'R9/R9b_per_seed_all.csv')
-check('Abstract', 'healthy frames escalated by S+B (%) = 100 - coverage', '5.8', 100 - b9[b9.config == 'FINAL S+B']['Healthy coverage (%)'].mean(), 'R9/R9b_per_seed_all.csv')
-check('3.7', 'S+B healthy frames escalated, five-seed mean (%)', '5.8', 100 - b9[b9.config == 'FINAL S+B']['Healthy coverage (%)'].mean(), 'R9/R9b_per_seed_all.csv')
-check('3.7', 'S+B healthy maintenance alerts, five-seed mean (%)', '38.4', b9[b9.config == 'FINAL S+B']['Healthy alerts (%)'].mean(), 'R9/R9b_per_seed_all.csv')
-check('3.7', 'maintenance-alert episodes / min, A', '3.2', ob[(ob.data == 'holdout') & (ob.config == 'A')]['alert episodes / min'].iloc[0], 'R11/R11_operator_burden_healthy.csv')
-check('3.7', 'maintenance-alert episodes / min, S+B', '1.2', ob[(ob.data == 'holdout') & (ob.config == 'S+B')]['alert episodes / min'].iloc[0], 'R11/R11_operator_burden_healthy.csv')
+check('Abstract', 'healthy frames escalated by S+B (%) = 100 - coverage', '5.78', 100 - b9[b9.config == 'FINAL S+B']['Healthy coverage (%)'].mean(), 'R9/R9b_per_seed_all.csv')
+check('3.7', 'S+B healthy frames escalated, five-seed mean (%)', '5.78', 100 - b9[b9.config == 'FINAL S+B']['Healthy coverage (%)'].mean(), 'R9/R9b_per_seed_all.csv')
+check('3.7', 'S+B healthy maintenance alerts, five-seed mean (%)', '38.39', b9[b9.config == 'FINAL S+B']['Healthy alerts (%)'].mean(), 'R9/R9b_per_seed_all.csv')
+check('3.7', 'maintenance-alert episodes / min, A', '3.15', ob[(ob.data == 'holdout') & (ob.config == 'A')]['alert episodes / min'].iloc[0], 'R11/R11_operator_burden_healthy.csv')
+check('3.7', 'maintenance-alert episodes / min, S+B', '1.16', ob[(ob.data == 'holdout') & (ob.config == 'S+B')]['alert episodes / min'].iloc[0], 'R11/R11_operator_burden_healthy.csv')
 
 # ----------------------------------------------------------------------------------------------
 # Output

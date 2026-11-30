@@ -24,9 +24,9 @@ python verify_tables.py
 `verify_tables.py` needs only the files in `results/` (no dataset, no GPU, no training). It
 
 1. rebuilds Tables 2-7 of the manuscript from the result files and prints them, and
-2. compares **470 reported quantities** (every cell of Tables 2-7 and every number in the abstract, Sections 2.6-3.7 and the conclusion) with the value in the result file, rounded to the decimals printed in the manuscript,
+2. compares **471 reported quantities** (every cell of Tables 2-7 and every number in the abstract, Sections 2.6-3.7 and the conclusion) with the value in the result file, rounded to the decimals printed in the manuscript,
 
-and writes the outcome, with the source file of each number, to [`CROSSCHECK.md`](CROSSCHECK.md). Current result: **469 OK, 0 mismatch, 1 not in the exported files** (the healthy internal flag rates in Section 3.2, which need the frame-level detector scores and are printed by `code/R4d_final_degraded_mode.py`). The exit code is 0 only when nothing mismatches, so the check can also run in CI.
+and writes the outcome, with the source file of each number, to [`CROSSCHECK.md`](CROSSCHECK.md). Current result: **470 OK, 0 mismatch, 1 not in the exported files** (the healthy internal flag rates in Section 3.2, which need the frame-level detector scores and are printed by `code/R4d_final_degraded_mode.py`). The exit code is 0 only when nothing mismatches, so the check can also run in CI.
 
 ## How the cells are run
 
