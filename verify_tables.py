@@ -5,7 +5,7 @@ verify_tables.py - cross-check every table and every numerical claim of the manu
 against the exported result files in ./results.
 
 Usage:   python verify_tables.py            (needs only Python 3.9+ and pandas)
-Output:  - the manuscript Tables 2-6 rebuilt from ./results, printed to the console
+Output:  - the manuscript Tables 2-7 rebuilt from ./results, printed to the console
          - CROSSCHECK.md: one row per reported number (manuscript value, source file, value in file, status)
 Exit code 0 if every checkable number matches, 1 otherwise.
 
@@ -87,7 +87,30 @@ for k, (dn, tag) in enumerate([('internal', 'internal'), ('holdout', 'holdout')]
             check('Table 2', f'{dn} | {fault} | {nm}', ms, t2[dn].loc[fault, nm], src)
 
 # ----------------------------------------------------------------------------------------------
-# Table 3 - camera-fault variants (R4e)
+# Table 3 - decision rule DM v3 vs. fusion models without decision layer, seed 42 (R4d)
+# ----------------------------------------------------------------------------------------------
+_r4 = f('R4d/R4d_summary_for_paper.csv')
+T3R_MS = [  # row label, policy in file, internal (cov, missed, cost), holdout, holdout re-referenced
+    ('IF (baseline)', 'IF paper', '100.00 139 0.677', '100.00 354 0.539', '100.00 354 0.577'),
+    ('IF+MD+FA', 'IF+MD+FA', '100.00 0 0.147', '100.00 213 0.209', '100.00 201 0.168'),
+    ('DM v3 with IF', 'DM v3 (IF paper)', '99.72 0 0.378', '97.31 152 0.487', '98.37 87 0.456'),
+    ('DM v3 with IF+MD+FA', 'DM v3 (IF+MD+FA)', '99.72 0 0.290', '97.38 152 0.431', '98.37 87 0.374'),
+    ('IF+MD+FA, unseen fault', 'IF+MD+FA unseen', '100.00 472 1.076', '100.00 1062 1.047', '100.00 1062 1.137'),
+    ('DM v3 with IF+MD+FA, unseen', 'DM v3 (IF+MD+FA unseen)', '99.72 0 0.395', '97.73 152 0.545', '98.37 87 0.488')]
+K3 = ['Healthy coverage (%)', 'Missed leaks s=1, camera dead', 'Mean cost area, C_esc=1.0']
+t3r = []
+for lab, pol, *ms3 in T3R_MS:
+    row = {'Decision policy': lab}
+    for (dn, cal, tag), m in zip([('internal', 'none', 'Int.'), ('external', 'none', 'Hold.'), ('external', 'camera+sensor', 'Hold. re-ref.')], ms3):
+        r = _r4[(_r4.data == dn) & (_r4.calibration == cal) & (_r4.policy == pol)].iloc[0]
+        for k, v in zip(K3, m.split()):
+            row[f'{tag} {k.split(",")[0].split(" (")[0]}'] = r[k]
+            check('Table 3', f'{tag} | {lab} | {k}', v, r[k], 'R4d/R4d_summary_for_paper.csv')
+    t3r.append(row)
+t3r = pd.DataFrame(t3r).set_index('Decision policy')
+
+# ----------------------------------------------------------------------------------------------
+# Table 4 - camera-fault variants (R4e)
 # ----------------------------------------------------------------------------------------------
 e = f('R4e/R4e_summary.csv')
 # unrounded AUROC from the full detector file (R4e_detector_s1.csv holds the same values rounded to 3 decimals)
@@ -110,13 +133,13 @@ for lab, fault, mi, mh in T3_MS:
              r['Missed s=1 IF+MD+FA mean'], r['Missed s=1 DM v3 (IF+MD+FA)']]
         for nm, x, m in zip(['AE', 'Consist.', 'MD+FA', 'DM v3'], v, ms.split()):
             row[f'{dn} {nm}'] = x
-            check('Table 3', f'{dn} | {lab} | {nm}', m, x,
+            check('Table 4', f'{dn} | {lab} | {nm}', m, x,
                   'R4e/R4e_detector_all.csv' if nm in ('AE', 'Consist.') else 'R4e/R4e_summary.csv')
     t3.append(row)
 t3 = pd.DataFrame(t3).set_index('Variant')
 
 # ----------------------------------------------------------------------------------------------
-# Table 4 - configurations, IF+MD+FA, seed 42 (R78)
+# Table 5 - configurations, IF+MD+FA, seed 42 (R78)
 # ----------------------------------------------------------------------------------------------
 s = f('R78/R78_summary_for_paper.csv')
 s = s[s.policy == 'DM v3 (IF+MD+FA)']
@@ -132,12 +155,12 @@ for dn, cf, ms in T4_MS:
     r = s[(s.data == dn) & (s.config == cf)].iloc[0]
     row = {'Set': dn, 'Config.': cf}
     for k, m in zip(['miss', 'acc', 'cov', 'esc'], ms.split()):
-        row[k] = r[C[k]]; check('Table 4', f'{dn} | {cf} | {C[k]}', m, r[C[k]], 'R78/R78_summary_for_paper.csv')
+        row[k] = r[C[k]]; check('Table 5', f'{dn} | {cf} | {C[k]}', m, r[C[k]], 'R78/R78_summary_for_paper.csv')
     t4.append(row)
 t4 = pd.DataFrame(t4); t4['miss'] = t4['miss'].astype(int); t4 = t4.rename(columns={'miss': 'Missed all', 'acc': 'Acc. (%)', 'cov': 'Cov. (%)', 'esc': 'Esc. (%)'})
 
 # ----------------------------------------------------------------------------------------------
-# Table 5 - five training seeds (R9b per-seed file, mean ± sample SD)
+# Table 6 - five training seeds (R9b per-seed file, mean ± sample SD)
 # ----------------------------------------------------------------------------------------------
 p = f('R9/R9b_per_seed_all.csv')
 MAP = {'A': 'A', 'S': 'FINAL S+D (int.: S)', 'S+D': 'FINAL S+D (int.: S)', 'S+B': 'FINAL S+B'}
@@ -156,8 +179,8 @@ for dn, cf, ms in T5_MS:
     for k, m in zip(K5, ms.split('|')):
         mu, sd = g[k].mean(), g[k].std(ddof=1); mm, ms_ = m.split()
         row[k] = f'{mu:.{max(ndp(mm), 1)}f} ± {sd:.{max(ndp(ms_), 1)}f}'
-        check('Table 5', f'{dn} | {cf} | {k} (mean)', mm, mu, 'R9/R9b_per_seed_all.csv')
-        check('Table 5', f'{dn} | {cf} | {k} (SD)', ms_, sd, 'R9/R9b_per_seed_all.csv')
+        check('Table 6', f'{dn} | {cf} | {k} (mean)', mm, mu, 'R9/R9b_per_seed_all.csv')
+        check('Table 6', f'{dn} | {cf} | {k} (SD)', ms_, sd, 'R9/R9b_per_seed_all.csv')
     t5.append(row)
 t5 = pd.DataFrame(t5)
 sel = f('R9/R9_selection_per_seed.csv')
@@ -165,7 +188,7 @@ check('3.5', 'all five seeds select the seed-42 operating point (1 = yes)', '1',
       'R9/R9_selection_per_seed.csv')
 
 # ----------------------------------------------------------------------------------------------
-# Table 6 - event level and operator workload (R11)
+# Table 7 - event level and operator workload (R11)
 # ----------------------------------------------------------------------------------------------
 ev = f('R11/R11_events_max_severity.csv'); ob = f('R11/R11_operator_burden_healthy.csv')
 T6_MS = {'A': ('2.49', '3.15', '1.41', '2.96', '32.68'), 'S': ('0.91', '2.24', '0', '2.25', '32.26'),
@@ -177,10 +200,10 @@ for cf, ms in T6_MS.items():
     o = ob[(ob.data == 'holdout') & (ob.config == cf)].iloc[0]
     det_ = int(e1['gas recordings × faults'] - e1['missed leak events'])
     row = {'Config.': cf, 'Leak events detected': f"{det_} / {int(e1['gas recordings × faults'])}"}
-    check('Table 6', f'{cf} | leak events detected (of 81)', '81', det_, 'R11/R11_events_max_severity.csv')
+    check('Table 7', f'{cf} | leak events detected (of 81)', '81', det_, 'R11/R11_events_max_severity.csv')
     for k, m in zip(K6, ms):
         row[k] = f"{o[k]:.2f} {o[k + ' CI95']}" if k + ' CI95' in o else f'{o[k]:.2f}'
-        check('Table 6', f'{cf} | {k}', m, o[k], 'R11/R11_operator_burden_healthy.csv')
+        check('Table 7', f'{cf} | {k}', m, o[k], 'R11/R11_operator_burden_healthy.csv')
     t6.append(row)
 t6 = pd.DataFrame(t6)
 
@@ -218,6 +241,7 @@ check('3.1', 'drift gain retained, internal (%)', '33.95', li[li.holdout == 'Sen
 check('3.1', 'drift gain retained, holdout (%)', '13.75', le[le.holdout == 'Sensor: drift']['Gain retained (%)'].iloc[0], 'R2b/R2b_LOFO_external.csv')
 check('3.1', 'camera-loss group unseen, missed, camera dead, internal (all 472)', '472',
       li[(li.holdout == 'GROUP camera loss') & (li.fault == 'Camera: dead')]['Missed leaks s=1 unseen'].iloc[0], 'R2b/R2b_LOFO_internal.csv')
+check('Abstract', 'IF missed share of leak frames under camera failure, max over sets ("up to a third")', '0.33', max(139 / 472, 354 / 1062) if (mi.loc['Camera: dead', 'IF (paper)'] == 139 and me.loc['Camera: dead', 'IF (paper)'] == 354) else 0, 'R2/R2_missed_leaks_max_severity_*.csv')
 check('3.1', 'IF+MD+FA missed under camera failure, holdout (seen)', '265.8', me.loc['Camera: dead', 'IF+MD+FA'], 'R2/R2_missed_leaks_max_severity_external.csv')
 
 # 3.2 detectors, uncertainty gates and DM v3
@@ -383,10 +407,11 @@ check('3.7', 'maintenance-alert episodes / min, S+B', '1.2', ob[(ob.data == 'hol
 pd.set_option('display.width', 250); pd.set_option('display.max_columns', 30)
 print('=' * 100, '\nTable 2. Detector AUROC at s = 1, internal test set (file values, 3 decimals; manuscript shows 2)\n', t2['internal'])
 print('\nTable 2 (cont.), holdout set\n', t2['holdout'])
-print('\nTable 3. Camera-fault variants\n', hu(t3))
-print('\nTable 4. Configurations, IF+MD+FA, seed 42\n', hu(t4).to_string(index=False))
-print('\nTable 5. Five training seeds (mean ± SD)\n', t5.to_string(index=False))
-print('\nTable 6. Event level and operator workload, holdout\n', t6.to_string(index=False))
+print('\nTable 3. Decision rule vs. fusion models, seed 42\n', hu(t3r, 3))
+print('\nTable 4. Camera-fault variants\n', hu(t3))
+print('\nTable 5. Configurations, IF+MD+FA, seed 42\n', hu(t4).to_string(index=False))
+print('\nTable 6. Five training seeds (mean ± SD)\n', t5.to_string(index=False))
+print('\nTable 7. Event level and operator workload, holdout\n', t6.to_string(index=False))
 
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()
