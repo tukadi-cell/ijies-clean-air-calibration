@@ -32,7 +32,7 @@ and writes the outcome, with the source file of each number, to [`CROSSCHECK.md`
 
 The cells are Jupyter cells that share one kernel. Run them in this order:
 
-1. `00_base_pipeline_3-Fusion.ipynb` — data loading, preprocessing (background subtraction, pseudo-absorbance, normalization fitted on the training split only), and the five baseline models of [21] (the JIDMIS dataset article).
+1. `00_base_pipeline_3-Fusion.ipynb` — data loading, preprocessing (background subtraction, pseudo-absorbance, normalization fitted on the training split only), and the five baseline models of [25] (the JIDMIS dataset article).
 2. `R1_lengkap.py` — fault model (Table 1) and robustness of the baseline models.
 3. `R2_modality_dropout.py` — robust training (IF-retrained, IF+MD, IF+FA, IF+MD+FA), five seeds.
 4. `R2b_leave_one_fault_out.py` — leave-one-fault-type-out models and retained gain G, Eq. (4).
@@ -70,7 +70,7 @@ Re-running the experiments: Python 3, NumPy, pandas, scikit-learn, SciPy, Tensor
 
 ## Data availability
 
-The dataset of [21] (raw thermal-camera and MOS-sensor recordings of one acquisition session: 28 internal and 12 holdout recordings) is **private and is not included in this repository**. It is shared through Google Drive by the corresponding author (Tukadi, tukadi@itats.ac.id) on reasonable request. The cross-check (`verify_tables.py`) does not need the dataset; re-running the experiments in `code/` does.
+The dataset of [25] (raw thermal-camera and MOS-sensor recordings of one acquisition session: 28 internal and 12 holdout recordings) is **private and is not included in this repository**. It is shared through Google Drive by the corresponding author (Tukadi, tukadi@itats.ac.id) on reasonable request. The cross-check (`verify_tables.py`) does not need the dataset; re-running the experiments in `code/` does.
 
 ## License
 
