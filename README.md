@@ -12,7 +12,7 @@ Corresponding author: Tukadi (tukadi@itats.ac.id)
 |---|---|
 | `code/` | Analysis cells (Python) in the order in which they were run, the base pipeline notebook, and the figure scripts |
 | `results/` | Result tables (CSV/JSON) produced by each cell; every number in the manuscript is taken from these files |
-| `figures/` | Figures 1-5 of the manuscript (Figures 1-3: experimental setup, thermal input, and sensor response; Figure 4: decision layer; Figure 5: configurations) |
+| `figures/` | Figures 1-3 of the manuscript at print size (all text 10 pt), the editable PowerPoint of Figure 2, and the original images in `figures/source/` |
 
 ## Cross-check in one command
 
@@ -40,7 +40,7 @@ The cells are Jupyter cells that share one kernel. Run them in this order:
 6. `R4e_simulasi_kamera_realistis.py` — camera-fault variants with sensor noise (Table 4).
 7. `R7_penghalusan_temporal.py` — causal temporal smoothing (configuration S).
 8. `R8_ambang_adaptif.py` — clean-air threshold calibration and re-referencing (B, C, D).
-9. `R78_gabungan.py` — combined configurations S+B and S+D (Table 5, Figure 5).
+9. `R78_gabungan.py` — combined configurations S+B and S+D (Table 5, Figure 3).
 10. `R9_lima_seed.py`, `R9b_lima_seed_SB.py` — five training seeds (Table 6).
 11. `R10_ketidakpastian.py`, `R10b_ketidakpastian_unseen.py` — uncertainty-based gating (Table 2, Section 3.2).
 12. `R11_rekaman_bootstrap_beban.py` — event-level detection and operator workload with recording-level bootstrap (Table 7).
@@ -57,12 +57,22 @@ Each cell checks that the variables of the previous cells exist and writes its r
 | Section 3.2 and Table 3 (DM v3 vs. fusion models, coverage, cost area, uncertainty gates) | `results/R4d/R4d_summary_for_paper.csv`; `results/R10/R10_decision_summary.csv`, `R10b_decision_summary_unseen.csv` |
 | Table 4 (camera-fault model) | `results/R4e/R4e_summary.csv`, `R4e_detector_all.csv`, `R4e_noise_stats.csv` |
 | Section 3.4 (smoothing, calibration thresholds) | `results/R7/R7_summary_for_paper.csv`; `results/R8/R8_summary_for_paper.csv`, `R8_thresholds.csv`, `R8_healthy_flag_rates.csv` |
-| Table 5 and Figure 5 (configurations, seed 42) | `results/R78/R78_summary_for_paper.csv`, `R78_thresholds.csv` |
+| Table 5 and Figure 3 (configurations, seed 42) | `results/R78/R78_summary_for_paper.csv`, `R78_thresholds.csv` |
 | Table 6 (five seeds) | `results/R9/R9_mean_sd_for_paper.csv`, `R9b_mean_sd_for_paper.csv`, `R9b_per_seed_all.csv` |
 | Table 7 and Section 3.6 (events and workload) | `results/R11/R11_events_max_severity.csv`, `R11_operator_burden_healthy.csv`, `R11_summary_ci.csv`, `R11_per_recording.csv` |
 | Calibration stability (Section 3.4) | `results/R12/R12_holdout_by_source.csv`, `R12_thresholds_by_source.csv`, `R12_SB_range_over_sources.csv` |
 
 Key values (holdout, five seeds, `results/R9/R9b_mean_sd_for_paper.csv`): missed leak frames at s = 1 summed over nine faults, A = 337.20 ± 20.28, S+B = 2.40 ± 1.95; flammable-to-non-flammable errors, A = 52.80 ± 3.27, S+B = 0.00 ± 0.00; healthy coverage of S+B = 94.22 ± 0.22 %.
+
+## Figures
+
+| File | Manuscript | Made by |
+|---|---|---|
+| `figures/Figure1a_experimental_setup.png` | Figure 1(a), experimental setup | `python code/fig1a_relabel_10pt.py figures/source/setup_photo_original.png figures/Figure1a_experimental_setup.png 3.86` (labels redrawn at 10 pt for a 3.86-in print width) |
+| `figures/Figure1b_thermal_input.png` | Figure 1(b), raw temperature and pseudo-absorbance during a gas release | `python code/fig1b_compose_10pt.py figures/source/thermal_input_original.png figures/Figure1b_thermal_input.png 2.46` (heatmap pixels enlarged 4x without interpolation; panel titles at 10 pt above the images) |
+| `figures/Figure1c_sensor_response.png` | Figure 1(c), normalized MOS responses during an R-134a release | original image of the preliminary sensor test (its source data are not in this repository) |
+| `figures/Figure2_decision_layer.png`, `.pptx` | Figure 2, hazard-conservative decision layer | `node code/fig2_decision_layer_pptx.js` (needs `pptxgenjs`); the PNG is the slide exported at 600 dpi and cropped |
+| `figures/Figure3{a,b,c,d}_configurations.png` | Figure 3(a)-(d), configurations on the holdout set (IF+MD+FA, seed 42) | `python code/fig3_panels_10pt.py results/R78/R78_summary_for_paper.csv figures` |
 
 ## Software
 
