@@ -70,7 +70,7 @@ Key values (holdout, five seeds, `results/R9/R9b_mean_sd_for_paper.csv`): missed
 |---|---|---|
 | `figures/Figure1a_experimental_setup.png` | Figure 1(a), experimental setup | `python code/fig1a_relabel_10pt.py figures/source/setup_photo_original.png figures/Figure1a_experimental_setup.png 3.86` (labels redrawn at 10 pt for a 3.86-in print width) |
 | `figures/Figure1b_thermal_input.png` | Figure 1(b), raw temperature and pseudo-absorbance during a gas release | `python code/fig1b_compose_10pt.py figures/source/thermal_input_original.png figures/Figure1b_thermal_input.png 2.46` (heatmap pixels enlarged 4x without interpolation; panel titles at 10 pt above the images) |
-| `figures/Figure1c_sensor_response.png` | Figure 1(c), normalized MOS responses during an R-134a release | original image of the preliminary sensor test (its source data are not in this repository) |
+| `figures/Figure1c_sensor_response.png` | Figure 1(c), normalized MOS responses during an R-134a release | the three curves were digitized from the original image of the preliminary sensor test (`figures/source/sensor_response_original.png`) by colour tracing per pixel column: `python code/fig1c_digitize.py` → `results/Fig1c/fig1c_digitized.csv` (columns `*_found` = 0 mark interpolated points where curves overlap); redrawn at 10 pt with `python code/fig1c_plot_10pt.py` |
 | `figures/Figure2_decision_layer.png`, `.pptx` | Figure 2, hazard-conservative decision layer | `node code/fig2_decision_layer_pptx.js` (needs `pptxgenjs`); the PNG is the slide exported at 600 dpi and cropped |
 | `figures/Figure3{a,b,c,d}_configurations.png` | Figure 3(a)-(d), configurations on the holdout set (IF+MD+FA, seed 42) | `python code/fig3_panels_10pt.py results/R78/R78_summary_for_paper.csv figures` |
 
