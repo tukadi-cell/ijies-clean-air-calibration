@@ -12,7 +12,7 @@ Corresponding author: Tukadi (tukadi@itats.ac.id)
 |---|---|
 | `code/` | Analysis cells (Python) in the order in which they were run, the base pipeline notebook, and the figure scripts |
 | `results/` | Result tables (CSV/JSON) produced by each cell; every number in the manuscript is taken from these files |
-| `figures/` | Figure 1 and Figure 2 of the manuscript |
+| `figures/` | Figures 1-5 of the manuscript (Figures 1-3: experimental setup, thermal input, and sensor response; Figure 4: decision layer; Figure 5: configurations) |
 
 ## Cross-check in one command
 
@@ -40,7 +40,7 @@ The cells are Jupyter cells that share one kernel. Run them in this order:
 6. `R4e_simulasi_kamera_realistis.py` — camera-fault variants with sensor noise (Table 4).
 7. `R7_penghalusan_temporal.py` — causal temporal smoothing (configuration S).
 8. `R8_ambang_adaptif.py` — clean-air threshold calibration and re-referencing (B, C, D).
-9. `R78_gabungan.py` — combined configurations S+B and S+D (Table 5, Figure 2).
+9. `R78_gabungan.py` — combined configurations S+B and S+D (Table 5, Figure 5).
 10. `R9_lima_seed.py`, `R9b_lima_seed_SB.py` — five training seeds (Table 6).
 11. `R10_ketidakpastian.py`, `R10b_ketidakpastian_unseen.py` — uncertainty-based gating (Table 2, Section 3.2).
 12. `R11_rekaman_bootstrap_beban.py` — event-level detection and operator workload with recording-level bootstrap (Table 7).
@@ -57,7 +57,7 @@ Each cell checks that the variables of the previous cells exist and writes its r
 | Section 3.2 and Table 3 (DM v3 vs. fusion models, coverage, cost area, uncertainty gates) | `results/R4d/R4d_summary_for_paper.csv`; `results/R10/R10_decision_summary.csv`, `R10b_decision_summary_unseen.csv` |
 | Table 4 (camera-fault model) | `results/R4e/R4e_summary.csv`, `R4e_detector_all.csv`, `R4e_noise_stats.csv` |
 | Section 3.4 (smoothing, calibration thresholds) | `results/R7/R7_summary_for_paper.csv`; `results/R8/R8_summary_for_paper.csv`, `R8_thresholds.csv`, `R8_healthy_flag_rates.csv` |
-| Table 5 and Figure 2 (configurations, seed 42) | `results/R78/R78_summary_for_paper.csv`, `R78_thresholds.csv` |
+| Table 5 and Figure 5 (configurations, seed 42) | `results/R78/R78_summary_for_paper.csv`, `R78_thresholds.csv` |
 | Table 6 (five seeds) | `results/R9/R9_mean_sd_for_paper.csv`, `R9b_mean_sd_for_paper.csv`, `R9b_per_seed_all.csv` |
 | Table 7 and Section 3.6 (events and workload) | `results/R11/R11_events_max_severity.csv`, `R11_operator_burden_healthy.csv`, `R11_summary_ci.csv`, `R11_per_recording.csv` |
 | Calibration stability (Section 3.4) | `results/R12/R12_holdout_by_source.csv`, `R12_thresholds_by_source.csv`, `R12_SB_range_over_sources.csv` |
