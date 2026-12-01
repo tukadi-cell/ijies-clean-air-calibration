@@ -2,7 +2,7 @@
 
 Artifact accompanying the manuscript submitted to the *International Journal of Intelligent Engineering and Systems* (IJIES):
 
-> Tukadi, M. Rivai, T. Mujiono, W. S. Pambudi, S. Muharom, E. L. Talakua, "Fault-Tolerant Gas Leak Identification Using an Infrared Camera, MOS Gas Sensors, and Deep Learning with a Hazard-Conservative Decision Layer and Clean-Air Calibration".
+> Tukadi, S. Muharom, W. S. Pambudi, M. Rivai, T. Mujiono, E. L. Talakua, "Fault-Tolerant Gas Leak Identification Using an Infrared Camera, MOS Gas Sensors, and Deep Learning with a Hazard-Conservative Decision Layer and Clean-Air Calibration".
 
 Corresponding author: Tukadi (tukadi@itats.ac.id)
 
