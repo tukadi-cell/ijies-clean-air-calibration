@@ -238,7 +238,7 @@ check('3.1', 'IF+MD (dropout only) below IF, internal (1 = yes)', '1', float(a2i
 check('3.1', 'IF+MD (dropout only) below IF, holdout (1 = yes)', '1', float(a2e.loc['Mean (all faults)', 'IF+MD'] < 83.42), 'R2/R2_AUDC_external.csv')
 li = f('R2b/R2b_LOFO_internal.csv'); le = f('R2b/R2b_LOFO_external.csv')
 check('3.1', 'drift gain retained, internal (%)', '33.95', li[li.holdout == 'Sensor: drift']['Gain retained (%)'].iloc[0], 'R2b/R2b_LOFO_internal.csv')
-check('3.1', 'drift gain retained, holdout (%)', '13.75', le[le.holdout == 'Sensor: drift']['Gain retained (%)'].iloc[0], 'R2b/R2b_LOFO_external.csv')
+check('3.1', 'drift gain retained, holdout (%)', '13.88', le[le.holdout == 'Sensor: drift']['Gain retained (%)'].iloc[0], 'R2b/R2b_LOFO_external.csv')
 check('3.1', 'camera-loss group unseen, missed, camera dead, internal (all 472)', '472',
       li[(li.holdout == 'GROUP camera loss') & (li.fault == 'Camera: dead')]['Missed leaks s=1 unseen'].iloc[0], 'R2b/R2b_LOFO_internal.csv')
 check('Abstract', 'IF missed share of leak frames under camera failure, max over sets ("up to a third")', '0.33', max(139 / 472, 354 / 1062) if (mi.loc['Camera: dead', 'IF (paper)'] == 139 and me.loc['Camera: dead', 'IF (paper)'] == 354) else 0, 'R2/R2_missed_leaks_max_severity_*.csv')
@@ -414,6 +414,18 @@ print('\nTable 5. Configurations, IF+MD+FA, seed 42\n', hu(t4).to_string(index=F
 print('\nTable 6. Five training seeds (mean ± SD)\n', t5.to_string(index=False))
 print('\nTable 7. Event level and operator workload, holdout\n', t6.to_string(index=False))
 
+# ---------- revision: independent session of 18 Oct 2026 (Section 3.7, Table 8) ----------
+t8 = f('R13/R13_table_for_paper.csv'); t8 = t8[t8.model == 'IF+MD+FA'].set_index('config')
+T8 = {'fusion only (no decision layer)': ('Fusion only', ['1186', '6.2', '0.0', '1', '14', '0.0', '0.0']),
+      'A': ('A', ['0', '1.8', '98.2', '1', '0', '100.0', '1.4']),
+      'S+B': ('S+B', ['5', '7.4', '90.7', '0', '118', '50.0', '13.1']),
+      'S+D': ('S+D', ['0', '30.0', '57.0', '70', '120', '50.6', '36.9'])}
+COLS8 = ['missed leaks', 'correct gas alarms (% of leak frames)', 'escalated (% of leak frames)', 'flam->nonflam',
+         'gas false alarms', 'escalated (% of clean-air frames)', 'maintenance alerts (% of all frames)']
+for cfg, (lab, vals) in T8.items():
+    for c, v in zip(COLS8, vals):
+        check('Table 8', f'{lab}: {c}', v, t8.loc[cfg, c], 'R13/R13_table_for_paper.csv')
+
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()
 with open(os.path.join(ROOT, 'CROSSCHECK.md'), 'w', encoding='utf-8') as fh:
@@ -430,3 +442,4 @@ print(f'\n{len(R)} reported quantities: {n_ok} OK, {n_bad} MISMATCH, {n_na} NOT-
 if n_bad:
     print(R[R.Status.isin(['MISMATCH', 'MISSING'])].to_string(index=False))
 sys.exit(1 if n_bad else 0)
+

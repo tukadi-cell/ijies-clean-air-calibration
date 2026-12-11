@@ -1,0 +1,21 @@
+data,fault,camera AE p95 (%),sensor AE p99.5 (%),consistency p95 (%)
+internal,healthy,5.11,9.65,1.13
+internal,Sensor: all channels dead,5.11,100.0,66.52
+internal,Sensor: drift,5.11,99.86,34.18
+internal,Sensor: noise,5.11,96.6,37.02
+internal,Sensor: MQ-2 (LPG) dead,5.11,100.0,22.98
+internal,Camera: occlusion,0.0,9.65,66.95
+internal,Camera: global offset,65.39,9.65,22.7
+internal,Camera: blur,0.0,9.65,7.38
+internal,Camera: dead pixels,55.18,9.65,17.59
+internal,Camera: dead,0.0,9.65,66.95
+holdout,healthy,4.25,29.82,16.29
+holdout,Sensor: all channels dead,4.25,100.0,76.98
+holdout,Sensor: drift,4.25,93.06,23.73
+holdout,Sensor: noise,4.25,97.24,33.22
+holdout,Sensor: MQ-2 (LPG) dead,4.25,100.0,31.09
+holdout,Camera: occlusion,0.0,29.82,64.45
+holdout,Camera: global offset,53.97,29.82,37.61
+holdout,Camera: blur,0.0,29.82,15.79
+holdout,Camera: dead pixels,70.25,29.82,39.8
+holdout,Camera: dead,0.0,29.82,64.45

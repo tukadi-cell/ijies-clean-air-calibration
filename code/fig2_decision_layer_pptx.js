@@ -31,7 +31,7 @@ const fus = box(c2, cae.b + 0.12, w2, sae.y - cae.b - 0.24, [t('Fusion model IF+
 const smo = box(c3, top, w3, bot - top, [t('Causal temporal smoothing of probabilities and indicators (moving average over the last W = 5 frames, about 2.5 s)')], { dashed: true, name: 'Temporal smoothing' });
 const cal = box(c4, top, w4, 0.74, [t('Clean-air recording of the same session (1–10 min, unlabeled) → detector thresholds')], { dashed: true, name: 'Clean-air calibration' });
 const rul = box(c4, cal.b + 0.2, w4, bot - cal.b - 0.2, [t('Hazard-conservative decision rule', br),
-  t('flag: score or consistency > threshold; never “no hazard” while a modality indicates gas')], { name: 'Decision rule' });
+  t('flag: score or consistency > threshold; never “no hazard” while consistency is flagged')], { name: 'Decision rule' });
 const hh = 0.5;
 const nor = box(c5, top, w5, hh, [t('Normal mode:', br), t('fused gas class')], { name: 'Normal mode' });
 const esc = box(c5, bot - hh, w5, hh, [t('Escalation to operator')], { name: 'Escalation' });
