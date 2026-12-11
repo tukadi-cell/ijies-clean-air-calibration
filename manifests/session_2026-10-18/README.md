@@ -1,0 +1,1 @@
+Event codes in fault_log.csv: R = recording started, E = ended, F = fault applied during the recording, X = fault removed. Without an F event the fault was in place for the whole recording (only LPG/N1 has an F event, 44 s after the start).

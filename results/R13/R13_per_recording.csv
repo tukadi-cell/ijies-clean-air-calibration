@@ -4,11 +4,11 @@ A,DM v3 (IF paper),3,LPG,SEHAT,healthy,118,0.0,1,0.0,0,0,0,0,100.0,0.0,100.0,100
 A,DM v3 (IF paper),4,Isobutane,SEHAT,healthy,118,100.0,0,5.08,0,0,0,0,94.92,5.08,100.0,100.0,94.92,100.0
 A,DM v3 (IF paper),5,HFC,SEHAT,healthy,118,0.0,74,0.0,0,0,0,0,100.0,0.0,100.0,98.31,100.0,100.0
 A,DM v3 (IF paper),6,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-A,DM v3 (IF paper),7,HFC,C4,C4,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,75.42,100.0,100.0
+A,DM v3 (IF paper),7,HFC,C4,thin plastic film on the lens,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,75.42,100.0,100.0
 A,DM v3 (IF paper),8,Clean air,C2,lens fully covered,118,96.61,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF paper),9,Isobutane,C2,lens fully covered,118,100.0,0,10.17,0,0,0,0,89.83,10.17,100.0,100.0,89.83,100.0
 A,DM v3 (IF paper),10,LPG,C2,lens fully covered,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-A,DM v3 (IF paper),11,LPG,C4,C4,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),11,LPG,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF paper),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF paper),13,Isobutane,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF paper),14,Clean air,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,96.61,100.0,100.0
@@ -20,11 +20,11 @@ A,DM v3 (IF+MD+FA),3,LPG,SEHAT,healthy,118,0.0,114,0.0,0,0,0,0,100.0,0.0,100.0,1
 A,DM v3 (IF+MD+FA),4,Isobutane,SEHAT,healthy,118,1.69,116,5.08,0,0,0,0,94.92,5.08,100.0,100.0,94.92,100.0
 A,DM v3 (IF+MD+FA),5,HFC,SEHAT,healthy,118,1.69,113,0.0,0,0,0,0,100.0,0.0,100.0,98.31,100.0,100.0
 A,DM v3 (IF+MD+FA),6,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-A,DM v3 (IF+MD+FA),7,HFC,C4,C4,118,0.0,102,0.0,0,0,0,0,100.0,0.0,100.0,75.42,100.0,100.0
+A,DM v3 (IF+MD+FA),7,HFC,C4,thin plastic film on the lens,118,0.0,102,0.0,0,0,0,0,100.0,0.0,100.0,75.42,100.0,100.0
 A,DM v3 (IF+MD+FA),8,Clean air,C2,lens fully covered,118,88.14,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF+MD+FA),9,Isobutane,C2,lens fully covered,118,71.19,34,10.17,0,0,0,0,89.83,10.17,100.0,100.0,89.83,100.0
 A,DM v3 (IF+MD+FA),10,LPG,C2,lens fully covered,118,0.0,31,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-A,DM v3 (IF+MD+FA),11,LPG,C4,C4,118,0.0,97,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),11,LPG,C4,thin plastic film on the lens,118,0.0,97,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF+MD+FA),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,109,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF+MD+FA),13,Isobutane,C1,"lens half covered (cardboard, left half)",118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 A,DM v3 (IF+MD+FA),14,Clean air,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,96.61,100.0,100.0
@@ -36,11 +36,11 @@ S+B,DM v3 (IF paper),3,LPG,SEHAT,healthy,118,0.0,1,0.0,0,0,0,0,100.0,0.0,100.0,0
 S+B,DM v3 (IF paper),4,Isobutane,SEHAT,healthy,118,100.0,0,13.56,0,0,0,0,86.44,0.0,100.0,0.0,86.44,100.0
 S+B,DM v3 (IF paper),5,HFC,SEHAT,healthy,118,0.0,74,0.0,0,0,0,0,100.0,0.0,100.0,0.0,100.0,100.0
 S+B,DM v3 (IF paper),6,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,118,69.49,0,0,0,20,13.56,86.44,100.0,94.92,9.32,100.0
-S+B,DM v3 (IF paper),7,HFC,C4,C4,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,0.0,0.0,100.0
+S+B,DM v3 (IF paper),7,HFC,C4,thin plastic film on the lens,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,0.0,0.0,100.0
 S+B,DM v3 (IF paper),8,Clean air,C2,lens fully covered,118,96.61,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
 S+B,DM v3 (IF paper),9,Isobutane,C2,lens fully covered,118,100.0,0,14.41,0,0,0,0,85.59,14.41,100.0,100.0,85.59,100.0
 S+B,DM v3 (IF paper),10,LPG,C2,lens fully covered,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-S+B,DM v3 (IF paper),11,LPG,C4,C4,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,0.0,100.0,100.0
+S+B,DM v3 (IF paper),11,LPG,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,0.0,100.0,100.0
 S+B,DM v3 (IF paper),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,0,5.08,0,0,0,0,94.92,5.08,100.0,100.0,94.92,100.0
 S+B,DM v3 (IF paper),13,Isobutane,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 S+B,DM v3 (IF paper),14,Clean air,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,91.53,100.0,100.0
@@ -52,11 +52,11 @@ S+B,DM v3 (IF+MD+FA),3,LPG,SEHAT,healthy,118,0.0,114,0.0,0,0,0,0,100.0,0.0,100.0
 S+B,DM v3 (IF+MD+FA),4,Isobutane,SEHAT,healthy,118,1.69,116,0.0,0,0,0,0,100.0,0.0,100.0,0.0,86.44,100.0
 S+B,DM v3 (IF+MD+FA),5,HFC,SEHAT,healthy,118,1.69,113,0.0,0,0,0,0,100.0,0.0,100.0,0.0,100.0,100.0
 S+B,DM v3 (IF+MD+FA),6,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,118,69.49,0,0,0,20,13.56,86.44,100.0,94.92,9.32,100.0
-S+B,DM v3 (IF+MD+FA),7,HFC,C4,C4,118,0.0,102,0.0,0,0,0,2,98.31,0.0,100.0,0.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),7,HFC,C4,thin plastic film on the lens,118,0.0,102,0.0,0,0,0,2,98.31,0.0,100.0,0.0,0.0,100.0
 S+B,DM v3 (IF+MD+FA),8,Clean air,C2,lens fully covered,118,88.14,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
 S+B,DM v3 (IF+MD+FA),9,Isobutane,C2,lens fully covered,118,71.19,34,14.41,0,0,0,0,85.59,14.41,100.0,100.0,85.59,100.0
 S+B,DM v3 (IF+MD+FA),10,LPG,C2,lens fully covered,118,0.0,31,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-S+B,DM v3 (IF+MD+FA),11,LPG,C4,C4,118,0.0,97,0.0,0,0,0,0,100.0,0.0,100.0,0.0,100.0,100.0
+S+B,DM v3 (IF+MD+FA),11,LPG,C4,thin plastic film on the lens,118,0.0,97,0.0,0,0,0,0,100.0,0.0,100.0,0.0,100.0,100.0
 S+B,DM v3 (IF+MD+FA),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,109,5.08,0,0,0,0,94.92,5.08,100.0,100.0,94.92,100.0
 S+B,DM v3 (IF+MD+FA),13,Isobutane,C1,"lens half covered (cardboard, left half)",118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 S+B,DM v3 (IF+MD+FA),14,Clean air,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,91.53,100.0,100.0
@@ -68,11 +68,11 @@ S+D,DM v3 (IF paper),3,LPG,SEHAT,healthy,118,0.0,0,0.0,0,0,0,0,76.27,22.88,100.0
 S+D,DM v3 (IF paper),4,Isobutane,SEHAT,healthy,118,100.0,0,50.85,0,0,0,0,49.15,50.85,100.0,1.69,100.0,72.88
 S+D,DM v3 (IF paper),5,HFC,SEHAT,healthy,118,24.58,0,77.12,0,0,0,18,7.63,78.81,100.0,0.0,86.44,27.12
 S+D,DM v3 (IF paper),6,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,72,100.0,0,0,0,0,0.0,100.0,100.0,100.0,0.0,92.37
-S+D,DM v3 (IF paper),7,HFC,C4,C4,118,44.07,0,49.15,0,0,0,60,0.0,24.58,100.0,24.58,0.0,0.0
+S+D,DM v3 (IF paper),7,HFC,C4,thin plastic film on the lens,118,44.07,0,49.15,0,0,0,60,0.0,24.58,100.0,24.58,0.0,0.0
 S+D,DM v3 (IF paper),8,Clean air,C2,lens fully covered,118,66.1,0,0.0,0,2,0,0,98.31,1.69,100.0,100.0,98.31,87.29
 S+D,DM v3 (IF paper),9,Isobutane,C2,lens fully covered,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 S+D,DM v3 (IF paper),10,LPG,C2,lens fully covered,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-S+D,DM v3 (IF paper),11,LPG,C4,C4,118,0.0,0,0.0,0,0,0,0,51.69,48.31,100.0,26.27,100.0,93.22
+S+D,DM v3 (IF paper),11,LPG,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,51.69,48.31,100.0,26.27,100.0,93.22
 S+D,DM v3 (IF paper),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,0,5.93,0,0,0,0,94.07,5.93,100.0,100.0,94.07,100.0
 S+D,DM v3 (IF paper),13,Isobutane,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 S+D,DM v3 (IF paper),14,Clean air,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,92.37
@@ -84,11 +84,11 @@ S+D,DM v3 (IF+MD+FA),3,LPG,SEHAT,healthy,118,0.0,8,0.0,0,0,0,0,77.12,22.88,100.0
 S+D,DM v3 (IF+MD+FA),4,Isobutane,SEHAT,healthy,118,94.07,7,50.85,0,0,0,0,49.15,50.85,100.0,1.69,100.0,72.88
 S+D,DM v3 (IF+MD+FA),5,HFC,SEHAT,healthy,118,91.53,0,85.59,0,0,0,8,7.63,78.81,100.0,0.0,86.44,27.12
 S+D,DM v3 (IF+MD+FA),6,HFC,C1,"lens half covered (cardboard, left half)",118,0.85,102,100.0,0,0,0,0,0.0,100.0,100.0,100.0,0.0,92.37
-S+D,DM v3 (IF+MD+FA),7,HFC,C4,C4,118,99.15,0,100.0,0,0,0,0,0.0,24.58,100.0,24.58,0.0,0.0
+S+D,DM v3 (IF+MD+FA),7,HFC,C4,thin plastic film on the lens,118,99.15,0,100.0,0,0,0,0,0.0,24.58,100.0,24.58,0.0,0.0
 S+D,DM v3 (IF+MD+FA),8,Clean air,C2,lens fully covered,118,41.53,0,0.0,0,2,0,0,98.31,1.69,100.0,100.0,98.31,87.29
 S+D,DM v3 (IF+MD+FA),9,Isobutane,C2,lens fully covered,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 S+D,DM v3 (IF+MD+FA),10,LPG,C2,lens fully covered,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
-S+D,DM v3 (IF+MD+FA),11,LPG,C4,C4,118,36.44,0,0.0,0,0,0,0,51.69,48.31,100.0,26.27,100.0,93.22
+S+D,DM v3 (IF+MD+FA),11,LPG,C4,thin plastic film on the lens,118,36.44,0,0.0,0,0,0,0,51.69,48.31,100.0,26.27,100.0,93.22
 S+D,DM v3 (IF+MD+FA),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,0,5.93,0,0,0,0,94.07,5.93,100.0,100.0,94.07,100.0
 S+D,DM v3 (IF+MD+FA),13,Isobutane,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
 S+D,DM v3 (IF+MD+FA),14,Clean air,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,92.37

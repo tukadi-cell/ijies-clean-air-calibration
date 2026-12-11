@@ -1,0 +1,7 @@
+code,description_original,description_english,source
+SEHAT,Tanpa gangguan,healthy,DESC in acquisition program R6 (--1.gangguan18.ipynb)
+C1,Karton 50% lensa (kiri),cardboard over the left half of the lens,DESC in acquisition program R6
+C2,Lensa ditutup penuh,lens fully covered,DESC in acquisition program R6
+C4,Plastik tipis di lensa,thin plastic film on the lens,DESC in acquisition program R6
+N1,Kipas meniup sensor,fan blowing on the sensor board,DESC in acquisition program R6
+BACKGROUND,"Background, tanpa gas",clean-air recording without gas,DESC in acquisition program R6

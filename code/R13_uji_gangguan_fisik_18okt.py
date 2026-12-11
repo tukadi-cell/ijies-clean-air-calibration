@@ -23,7 +23,7 @@ assert not miss, f"Jalankan dulu SEL R78 (dan prasyaratnya) di kernel ini. Belum
 SES_DIR = globals().get('SES_DIR', r'C:\1. Tukadi_ITS\3. FUSI DATA\1. Data_R6_GangguanFisik\2026-10-18_S1')
 R13_DIR = os.path.join(OUT_DIR, 'riset_lanjutan_R13'); os.makedirs(R13_DIR, exist_ok=True)
 CODE_DESC = {'SEHAT': 'healthy', 'C1': 'lens half covered (cardboard, left half)', 'C2': 'lens fully covered',
-             'C4': 'C4', 'N1': 'fan blowing on sensor board'}
+             'C4': 'thin plastic film on the lens', 'N1': 'fan blowing on sensor board'}
 
 def npy_time(p):
     m = re.search(r'_(\d{8})_(\d{6})_(\d+)\.npy$', os.path.basename(p))
