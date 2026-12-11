@@ -1,0 +1,51 @@
+order,recording_id,set,class,role,start,end,frames,pieces,first_file,last_file
+1,INT_background_1,internal,background,background reference (internal; noise statistics),2026-10-04 15:41:26.550820,2026-10-04 15:42:26.298876,118,1,background_20261004_154126_550820.npy,background_20261004_154226_298876.npy
+2,INT_background_2,internal,background,background reference (internal; noise statistics),2026-10-04 15:42:43.148925,2026-10-04 15:43:42.885948,118,1,background_20261004_154243_148925.npy,background_20261004_154342_885948.npy
+3,INT_background_3,internal,background,background reference (internal; noise statistics),2026-10-04 15:43:53.598226,2026-10-04 15:44:53.347296,118,1,background_20261004_154353_598226.npy,background_20261004_154453_347296.npy
+4,INT_background_4,internal,background,background reference (internal; noise statistics),2026-10-04 15:45:17.850420,2026-10-04 15:46:17.576792,118,1,background_20261004_154517_850420.npy,background_20261004_154617_576792.npy
+5,INT_background_5,internal,background,background reference (internal; noise statistics),2026-10-04 15:46:34.440912,2026-10-04 15:47:34.170216,118,1,background_20261004_154634_440912.npy,background_20261004_154734_170216.npy
+6,INT_background_6,internal,background,background reference (internal; noise statistics),2026-10-04 15:47:44.889086,2026-10-04 15:48:44.618929,118,1,background_20261004_154744_889086.npy,background_20261004_154844_618929.npy
+7,INT_background_7,internal,background,background reference (internal; noise statistics),2026-10-04 15:49:59.666984,2026-10-04 15:50:59.396519,118,1,background_20261004_154959_666984.npy,background_20261004_155059_396519.npy
+8,HO_background_1,holdout,background,clean-air calibration and re-referencing recording (not scored),2026-10-04 15:51:54.362321,2026-10-04 15:52:54.016687,114,2,background_20261004_155154_362321.npy,background_20261004_155254_016687.npy
+9,HO_background_2,holdout,background,clean-air calibration and re-referencing recording (not scored),2026-10-04 15:53:06.784384,2026-10-04 15:54:06.521566,118,1,background_20261004_155306_784384.npy,background_20261004_155406_521566.npy
+10,HO_background_3,holdout,background,clean-air calibration and re-referencing recording (not scored),2026-10-04 15:54:15.711504,2026-10-04 15:55:15.453972,118,1,background_20261004_155415_711504.npy,background_20261004_155515_453972.npy
+11,INT_Cleanair_1,internal,Clean air,internal recording (train/val/test),2026-10-04 15:55:51.442114,2026-10-04 15:56:51.188046,115,1,Clean air_20261004_155551_442114.npy,Clean air_20261004_155651_188046.npy
+12,INT_Cleanair_2,internal,Clean air,internal recording (train/val/test),2026-10-04 15:57:32.546422,2026-10-04 15:58:32.285638,118,1,Clean air_20261004_155732_546422.npy,Clean air_20261004_155832_285638.npy
+13,INT_Cleanair_3,internal,Clean air,internal recording (train/val/test),2026-10-04 15:59:15.185062,2026-10-04 16:00:14.919320,118,1,Clean air_20261004_155915_185062.npy,Clean air_20261004_160014_919320.npy
+14,INT_Cleanair_4,internal,Clean air,internal recording (train/val/test),2026-10-04 16:00:20.526938,2026-10-04 16:01:20.260085,118,1,Clean air_20261004_160020_526938.npy,Clean air_20261004_160120_260085.npy
+15,INT_Cleanair_5,internal,Clean air,internal recording (train/val/test),2026-10-04 16:02:07.232090,2026-10-04 16:03:06.982880,118,1,Clean air_20261004_160207_232090.npy,Clean air_20261004_160306_982880.npy
+16,INT_Cleanair_6,internal,Clean air,internal recording (train/val/test),2026-10-04 16:03:19.738416,2026-10-04 16:04:19.477490,118,1,Clean air_20261004_160319_738416.npy,Clean air_20261004_160419_477490.npy
+17,INT_Cleanair_7,internal,Clean air,internal recording (train/val/test),2026-10-04 16:04:40.916257,2026-10-04 16:05:40.651455,118,1,Clean air_20261004_160440_916257.npy,Clean air_20261004_160540_651455.npy
+18,HO_Cleanair_1,holdout,Clean air,holdout recording (scored),2026-10-04 16:07:03.878573,2026-10-04 16:08:03.611539,114,2,Clean air_20261004_160703_878573.npy,Clean air_20261004_160803_611539.npy
+19,HO_Cleanair_2,holdout,Clean air,holdout recording (scored),2026-10-04 16:08:29.149427,2026-10-04 16:09:28.889252,118,1,Clean air_20261004_160829_149427.npy,Clean air_20261004_160928_889252.npy
+20,HO_Cleanair_3,holdout,Clean air,holdout recording (scored),2026-10-04 16:09:33.982910,2026-10-04 16:10:33.715889,118,1,Clean air_20261004_160933_982910.npy,Clean air_20261004_161033_715889.npy
+21,INT_Isobutane_1,internal,Isobutane,internal recording (train/val/test),2026-10-04 16:12:23.486849,2026-10-04 16:13:23.212262,118,1,Isobutane_20261004_161223_486849.npy,Isobutane_20261004_161323_212262.npy
+22,INT_Isobutane_2,internal,Isobutane,internal recording (train/val/test),2026-10-04 16:13:27.810488,2026-10-04 16:14:27.539330,118,1,Isobutane_20261004_161327_810488.npy,Isobutane_20261004_161427_539330.npy
+23,INT_Isobutane_3,internal,Isobutane,internal recording (train/val/test),2026-10-04 16:14:35.198687,2026-10-04 16:15:34.941899,118,1,Isobutane_20261004_161435_198687.npy,Isobutane_20261004_161534_941899.npy
+24,INT_Isobutane_4,internal,Isobutane,internal recording (train/val/test),2026-10-04 16:15:38.505784,2026-10-04 16:16:38.241609,118,1,Isobutane_20261004_161538_505784.npy,Isobutane_20261004_161638_241609.npy
+25,INT_Isobutane_5,internal,Isobutane,internal recording (train/val/test),2026-10-04 16:16:41.306494,2026-10-04 16:17:41.028705,118,1,Isobutane_20261004_161641_306494.npy,Isobutane_20261004_161741_028705.npy
+26,INT_Isobutane_6,internal,Isobutane,internal recording (train/val/test),2026-10-04 16:17:50.221625,2026-10-04 16:18:49.950779,118,1,Isobutane_20261004_161750_221625.npy,Isobutane_20261004_161849_950779.npy
+27,INT_Isobutane_7,internal,Isobutane,internal recording (train/val/test),2026-10-04 16:18:52.502785,2026-10-04 16:19:52.226669,118,1,Isobutane_20261004_161852_502785.npy,Isobutane_20261004_161952_226669.npy
+28,HO_Isobutane_1,holdout,Isobutane,holdout recording (scored),2026-10-04 16:20:21.583609,2026-10-04 16:21:21.320855,118,1,Isobutane_20261004_162021_583609.npy,Isobutane_20261004_162121_320855.npy
+29,HO_Isobutane_2,holdout,Isobutane,holdout recording (scored),2026-10-04 16:21:24.378672,2026-10-04 16:22:24.120095,118,1,Isobutane_20261004_162124_378672.npy,Isobutane_20261004_162224_120095.npy
+30,HO_Isobutane_3,holdout,Isobutane,holdout recording (scored),2026-10-04 16:22:27.184477,2026-10-04 16:23:26.902908,118,1,Isobutane_20261004_162227_184477.npy,Isobutane_20261004_162326_902908.npy
+31,INT_HFC_1,internal,HFC,internal recording (train/val/test),2026-10-04 16:26:17.923431,2026-10-04 16:27:17.650772,118,1,HFC_20261004_162617_923431.npy,HFC_20261004_162717_650772.npy
+32,INT_HFC_2,internal,HFC,internal recording (train/val/test),2026-10-04 16:27:51.858874,2026-10-04 16:28:51.590079,118,1,HFC_20261004_162751_858874.npy,HFC_20261004_162851_590079.npy
+33,INT_HFC_3,internal,HFC,internal recording (train/val/test),2026-10-04 16:30:53.088599,2026-10-04 16:31:52.824827,118,1,HFC_20261004_163053_088599.npy,HFC_20261004_163152_824827.npy
+34,INT_HFC_4,internal,HFC,internal recording (train/val/test),2026-10-04 16:31:57.422716,2026-10-04 16:32:57.140798,118,1,HFC_20261004_163157_422716.npy,HFC_20261004_163257_140798.npy
+35,INT_HFC_5,internal,HFC,internal recording (train/val/test),2026-10-04 16:35:07.835945,2026-10-04 16:36:07.559375,118,1,HFC_20261004_163507_835945.npy,HFC_20261004_163607_559375.npy
+36,INT_HFC_6,internal,HFC,internal recording (train/val/test),2026-10-04 16:36:34.617004,2026-10-04 16:37:34.349404,118,1,HFC_20261004_163634_617004.npy,HFC_20261004_163734_349404.npy
+37,INT_HFC_7,internal,HFC,internal recording (train/val/test),2026-10-04 16:37:49.157897,2026-10-04 16:38:48.887958,118,1,HFC_20261004_163749_157897.npy,HFC_20261004_163848_887958.npy
+38,HO_HFC_1,holdout,HFC,holdout recording (scored),2026-10-04 16:39:38.666663,2026-10-04 16:40:38.397248,118,1,HFC_20261004_163938_666663.npy,HFC_20261004_164038_397248.npy
+39,HO_HFC_2,holdout,HFC,holdout recording (scored),2026-10-04 16:40:40.949207,2026-10-04 16:41:40.675574,118,1,HFC_20261004_164040_949207.npy,HFC_20261004_164140_675574.npy
+40,HO_HFC_3,holdout,HFC,holdout recording (scored),2026-10-04 16:42:11.312246,2026-10-04 16:43:11.040266,118,1,HFC_20261004_164211_312246.npy,HFC_20261004_164311_040266.npy
+41,INT_LPG_1,internal,LPG,internal recording (train/val/test),2026-10-04 16:46:48.768649,2026-10-04 16:47:48.501376,118,1,LPG_20261004_164648_768649.npy,LPG_20261004_164748_501376.npy
+42,INT_LPG_2,internal,LPG,internal recording (train/val/test),2026-10-04 16:47:52.581323,2026-10-04 16:48:52.307546,118,1,LPG_20261004_164752_581323.npy,LPG_20261004_164852_307546.npy
+43,INT_LPG_3,internal,LPG,internal recording (train/val/test),2026-10-04 16:48:55.365932,2026-10-04 16:49:55.092176,118,1,LPG_20261004_164855_365932.npy,LPG_20261004_164955_092176.npy
+44,INT_LPG_4,internal,LPG,internal recording (train/val/test),2026-10-04 16:49:59.180675,2026-10-04 16:50:58.906085,118,1,LPG_20261004_164959_180675.npy,LPG_20261004_165058_906085.npy
+45,INT_LPG_5,internal,LPG,internal recording (train/val/test),2026-10-04 16:51:02.987661,2026-10-04 16:52:02.717483,118,1,LPG_20261004_165102_987661.npy,LPG_20261004_165202_717483.npy
+46,INT_LPG_6,internal,LPG,internal recording (train/val/test),2026-10-04 16:52:05.779078,2026-10-04 16:53:05.523046,118,1,LPG_20261004_165205_779078.npy,LPG_20261004_165305_523046.npy
+47,INT_LPG_7,internal,LPG,internal recording (train/val/test),2026-10-04 16:53:19.292225,2026-10-04 16:54:19.035874,118,1,LPG_20261004_165319_292225.npy,LPG_20261004_165419_035874.npy
+48,HO_LPG_1,holdout,LPG,holdout recording (scored),2026-10-04 16:54:50.167944,2026-10-04 16:55:49.893320,118,1,LPG_20261004_165450_167944.npy,LPG_20261004_165549_893320.npy
+49,HO_LPG_2,holdout,LPG,holdout recording (scored),2026-10-04 16:55:58.072830,2026-10-04 16:56:57.799395,118,1,LPG_20261004_165558_072830.npy,LPG_20261004_165657_799395.npy
+50,HO_LPG_3,holdout,LPG,holdout recording (scored),2026-10-04 16:57:08.001137,2026-10-04 16:58:07.722050,118,1,LPG_20261004_165708_001137.npy,LPG_20261004_165807_722050.npy
