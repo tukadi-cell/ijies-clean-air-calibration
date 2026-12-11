@@ -1,0 +1,37 @@
+timestamp,no_urut,kelas,kode_gangguan,event,catatan
+2026-10-18T13:51:08.547,1,background,BACKGROUND,R,jadwal #0
+2026-10-18T13:55:08.917,1,background,BACKGROUND,E,otomatis 240s; frame kamera hilang: 0
+2026-10-18T14:07:39.374,2,Clean air,SEHAT,R,jadwal #1
+2026-10-18T14:08:39.623,2,Clean air,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:10:48.270,3,LPG,SEHAT,R,jadwal #2
+2026-10-18T14:11:48.518,3,LPG,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:13:59.725,4,Isobutane,SEHAT,R,jadwal #3
+2026-10-18T14:14:59.977,4,Isobutane,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:16:29.829,5,HFC,SEHAT,R,jadwal #4
+2026-10-18T14:17:30.079,5,HFC,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:18:21.128,6,HFC,C1,R,jadwal #5
+2026-10-18T14:19:21.375,6,HFC,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:21:06.517,7,HFC,C4,R,jadwal #6
+2026-10-18T14:22:06.765,7,HFC,C4,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:24:00.632,8,Clean air,C2,R,jadwal #7
+2026-10-18T14:25:00.886,8,Clean air,C2,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:32:04.038,9,Isobutane,C2,R,jadwal #12
+2026-10-18T14:33:04.270,9,Isobutane,C2,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:35:47.087,10,LPG,C2,R,jadwal #25
+2026-10-18T14:36:47.332,10,LPG,C2,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:39:50.572,11,LPG,C4,R,jadwal #28
+2026-10-18T14:40:50.830,11,LPG,C4,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:44:26.288,12,LPG,C1,R,jadwal #22
+2026-10-18T14:45:26.534,12,LPG,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:46:29.312,13,Isobutane,C1,R,jadwal #23
+2026-10-18T14:47:29.551,13,Isobutane,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:47:50.468,14,Clean air,C1,R,jadwal #24
+2026-10-18T14:48:50.704,14,Clean air,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:50:17.458,15,Clean air,N1,R,jadwal #13
+2026-10-18T14:51:17.677,15,Clean air,N1,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:53:16.055,16,Isobutane,N1,R,jadwal #27
+2026-10-18T14:54:16.277,16,Isobutane,N1,E,otomatis 60s; frame kamera hilang: 0
+2026-10-18T14:55:28.191,17,LPG,N1,R,jadwal #20
+2026-10-18T14:56:12.569,17,LPG,N1,F,
+2026-10-18T14:56:28.386,17,LPG,N1,X,otomatis saat stop
+2026-10-18T14:56:28.386,17,LPG,N1,E,otomatis 60s; frame kamera hilang: 0

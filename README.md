@@ -24,9 +24,9 @@ python verify_tables.py
 `verify_tables.py` needs only the files in `results/` (no dataset, no GPU, no training). It
 
 1. rebuilds Tables 2-7 of the manuscript from the result files and prints them, and
-2. compares **471 reported quantities** (every cell of Tables 2-7 and every number in the abstract, Sections 2.6-3.7 and the conclusion) with the value in the result file, rounded to the decimals printed in the manuscript,
+2. compares **499 reported quantities** (every cell of Tables 2-8 and every number in the abstract, Sections 2.6-3.8 and the conclusion of the revised manuscript) with the value in the result file, rounded to the decimals printed in the manuscript,
 
-and writes the outcome, with the source file of each number, to [`CROSSCHECK.md`](CROSSCHECK.md). Current result: **470 OK, 0 mismatch, 1 not in the exported files** (the healthy internal flag rates in Section 3.2, which need the frame-level detector scores and are printed by `code/R4d_final_degraded_mode.py`). The exit code is 0 only when nothing mismatches, so the check can also run in CI.
+and writes the outcome, with the source file of each number, to [`CROSSCHECK.md`](CROSSCHECK.md). Current result: **498 OK, 0 mismatch, 1 not in the exported files** (the healthy internal flag rates in Section 3.2, which need the frame-level detector scores and are printed by `code/R4d_final_degraded_mode.py`). The exit code is 0 only when nothing mismatches, so the check can also run in CI.
 
 ## How the cells are run
 
@@ -45,6 +45,8 @@ The cells are Jupyter cells that share one kernel. Run them in this order:
 11. `R10_ketidakpastian.py`, `R10b_ketidakpastian_unseen.py` — uncertainty-based gating (Table 2, Section 3.2).
 12. `R11_rekaman_bootstrap_beban.py` — event-level detection and operator workload with recording-level bootstrap (Table 7).
 13. `R12_kestabilan_kalibrasi.py` — stability of the calibration (window length, block bootstrap, another day).
+14. `R13_uji_gangguan_fisik_18okt.py`, `R13b_ringkasan_naskah.py`, `R13c_sensitivitas_ambang_terpilih.py` — frozen pipeline on the independent session of 18 Oct 2026 with physical faults (Section 3.7, Table 8) and indicator flag rates at the selected thresholds (Section 3.2). Set `SES_DIR` to the session folder before running.
+15. `R14_paket_reproduksi.py` — reproduction package: fault draws (hashes and masks) and per-frame decisions.
 
 Each cell checks that the variables of the previous cells exist and writes its results to `riset_lanjutan_<cell>/`. The path `BASE_DIR` in the base notebook must point to the local copy of the dataset.
 
@@ -61,6 +63,8 @@ Each cell checks that the variables of the previous cells exist and writes its r
 | Table 6 (five seeds) | `results/R9/R9_mean_sd_for_paper.csv`, `R9b_mean_sd_for_paper.csv`, `R9b_per_seed_all.csv` |
 | Table 7 and Section 3.6 (events and workload) | `results/R11/R11_events_max_severity.csv`, `R11_operator_burden_healthy.csv`, `R11_summary_ci.csv`, `R11_per_recording.csv` |
 | Calibration stability (Section 3.4) | `results/R12/R12_holdout_by_source.csv`, `R12_thresholds_by_source.csv`, `R12_SB_range_over_sources.csv` |
+| Section 3.2, flag rates at the selected thresholds | `results/R13/R13_indicator_sensitivity_selected_thresholds.csv` |
+| Section 3.7 and Table 8 (independent session, 18 Oct 2026) | `results/R13/R13_table_for_paper.csv`, `R13_per_recording.csv`, `R13_summary.csv`, `R13_thresholds.csv`, `R13_baseline_shift.csv` |
 
 Key values (holdout, five seeds, `results/R9/R9b_mean_sd_for_paper.csv`): missed leak frames at s = 1 summed over nine faults, A = 337.20 ± 20.28, S+B = 2.40 ± 1.95; flammable-to-non-flammable errors, A = 52.80 ± 3.27, S+B = 0.00 ± 0.00; healthy coverage of S+B = 94.22 ± 0.22 %.
 
@@ -86,6 +90,21 @@ The dataset of [25] (raw thermal-camera and MOS-sensor recordings of one acquisi
 
 Code: MIT License (`LICENSE`). Result files and figures: CC BY 4.0.
 
+## Reproduction package
+
+| File | Content |
+|---|---|
+| `manifests/recording_manifest_2026-10-04.csv` | All 50 recordings of the 4 Oct 2026 session in acquisition order: ID, role (internal, holdout, calibration), start and end time, frames |
+| `manifests/pipeline_freeze_2026-12-11.csv` | SHA-256 of all configuration, threshold and weight files, frozen before new sessions |
+| `manifests/archive_comparison_2026-10-23.csv` | Byte-level comparison of the pipeline files with the archive of 23 Oct 2026 (file times 17 Oct 2026) |
+| `manifests/session_2026-10-18/fault_log.csv` | Start and end time and fault code of every recording of the 18 Oct 2026 session |
+| `results/R14/R14_fault_draws.csv` | Every simulated fault (data set, fault, severity, seed): frames changed and SHA-256 of the corrupted arrays, to verify that a re-run reproduces the same draws |
+| `results/R14/R14_fault_masks.npz` | Bit-packed masks of the changed frames and pixels for every fault draw |
+| `results/R14/R14_per_frame_decisions.csv.gz` | Per-frame decisions of IF+MD+FA (seed 42) for configurations A, S (internal and holdout) and S+B, S+D (holdout), healthy and at s = 1 for each fault: decided class or ESCALATE, maintenance alert, and the three flags |
+| `results/R13/R13_per_recording.csv` | Per-recording decisions of the 18 Oct 2026 session, alarms, escalations and alerts separated |
+
+`results/R2b/R2b_LOFO_external.csv` is the complete-holdout result of 17 Oct 2026; a re-run on 17 Nov 2026, made while the LPG holdout files were temporarily incomplete, is kept as `R2b_LOFO_external_incomplete_holdout_2026-11-17.csv` for transparency.
+
 ## Notes on scope
 
-All faults are simulated; all results come from one acquisition session, and the holdout is a within-session chronological split. The three-frame event criterion and the 2-s episode merging gap are evaluation conventions, not operating procedures.
+The faults of Sections 3.1-3.6 are simulated and come from one acquisition session; the holdout is chronological within each class but not across classes (see the manifest). Section 3.7 adds one independent session with physical faults, recorded after the decision rule had been fixed. The three-frame event criterion and the 2-s episode merging gap are evaluation conventions, not operating procedures.
