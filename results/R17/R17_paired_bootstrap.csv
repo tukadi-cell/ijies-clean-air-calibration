@@ -1,0 +1,25 @@
+data,comparison,quantity,recordings,difference,CI low,CI high
+holdout,S+B - A,missed leaks (faults),12,-319.0,-789.0,0.0
+holdout,S+B - A,flam->nonflam (faults),12,-58.0,-140.0,-9.0
+holdout,S+B - A,escalated healthy/clean-air frames (%),12,3.258,-1.483,9.561
+holdout,S+B - A,mean cost per frame,12,-0.217,-0.502,0.007
+holdout,S+B - S,missed leaks (faults),12,-361.0,-887.0,0.0
+holdout,S+B - S,flam->nonflam (faults),12,0.0,0.0,0.0
+holdout,S+B - S,escalated healthy/clean-air frames (%),12,3.824,-1.487,10.876
+holdout,S+B - S,mean cost per frame,12,-0.212,-0.561,0.037
+session 18 Oct,S+B - A,missed leaks (faults),16,5.0,0.0,15.0
+session 18 Oct,S+B - A,flam->nonflam (faults),16,-1.0,-3.0,0.0
+session 18 Oct,S+B - A,escalated healthy/clean-air frames (%),16,-50.0,-100.0,0.0
+session 18 Oct,S+B - A,mean cost per frame,16,-0.073,-0.229,0.041
+session 18 Oct,S+B - S+D,missed leaks (faults),16,5.0,0.0,15.0
+session 18 Oct,S+B - S+D,flam->nonflam (faults),16,-70.0,-188.0,0.0
+session 18 Oct,S+B - S+D,escalated healthy/clean-air frames (%),16,-0.636,-98.305,100.0
+session 18 Oct,S+B - S+D,mean cost per frame,16,-0.033,-0.44,0.289
+session 12 Dec,S+B - A,missed leaks (faults),30,0.0,0.0,0.0
+session 12 Dec,S+B - A,flam->nonflam (faults),30,5.0,-21.0,36.0
+session 12 Dec,S+B - A,escalated healthy/clean-air frames (%),30,-54.555,-83.475,-22.787
+session 12 Dec,S+B - A,mean cost per frame,30,-0.04,-0.233,0.171
+session 12 Dec,S+B - S+D,missed leaks (faults),30,-75.0,-225.0,0.0
+session 12 Dec,S+B - S+D,flam->nonflam (faults),30,65.0,0.0,192.0
+session 12 Dec,S+B - S+D,escalated healthy/clean-air frames (%),30,-65.572,-98.475,-32.458
+session 12 Dec,S+B - S+D,mean cost per frame,30,-0.084,-0.53,0.333

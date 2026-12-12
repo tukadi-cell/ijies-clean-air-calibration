@@ -450,6 +450,15 @@ for (g, c, col, v) in [('holdout, nine faults', 'S+B', 'detected by automatic al
                        ('session 12 Dec', 'S+B', 'events', '22'), ('session 12 Dec', 'S+B', 'detected by automatic alarm', '19'), ('session 12 Dec', 'S+B', 'detected by correct-gas alarm', '9')]:
     check('3.6', f'{g} {c}: {col}', v, e16.loc[(g, c), col], 'R16/R16_summary.csv')
 
+# ---------- revision: paired bootstrap and cost sensitivity (end of Section 3.8) ----------
+bt = f('R17/R17_paired_bootstrap.csv').set_index(['data', 'comparison', 'quantity'])
+for q, vals in [('missed leaks (faults)', ('-319', '-789', '0')), ('flam->nonflam (faults)', ('-58', '-140', '-9')), ('mean cost per frame', ('-0.217', '-0.502', '0.007'))]:
+    r = bt.loc[('holdout', 'S+B - A', q)]
+    for col, v in zip(['difference', 'CI low', 'CI high'], vals): check('3.8', f'bootstrap S+B - A {q}: {col}', v, r[col], 'R17/R17_paired_bootstrap.csv')
+wn = f('R17/R17_cost_sensitivity_wins.csv').set_index('data')
+for d_, v in [('holdout', '108'), ('session 18 Oct', '29'), ('session 12 Dec', '42')]:
+    check('3.8', f'cost grid: S+B lowest cost, {d_}', v, wn.loc[d_, 'S+B'], 'R17/R17_cost_sensitivity_wins.csv')
+
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()
 with open(os.path.join(ROOT, 'CROSSCHECK.md'), 'w', encoding='utf-8') as fh:
