@@ -439,6 +439,17 @@ b9 = f('R15/R15_burden_matched_safety.csv').set_index('policy')
 check('3.8', 'confidence gate healthy escalation at matched safety (%)', '8.29', b9.loc['Confidence gate', 'healthy frames escalated (%)'], 'R15/R15_burden_matched_safety.csv')
 check('3.8', 'disagreement gate healthy escalation at matched safety (%)', '18.77', b9.loc['Disagreement gate', 'healthy frames escalated (%)'], 'R15/R15_burden_matched_safety.csv')
 
+# ---------- revision: alarm-only event metrics (Section 3.6, last paragraph) ----------
+e16 = f('R16/R16_summary.csv').set_index(['group', 'config'])
+for (g, c, col, v) in [('holdout, nine faults', 'S+B', 'detected by automatic alarm', '73'), ('holdout, nine faults', 'S+B', 'detected by correct-gas alarm', '58'),
+                       ('holdout, nine faults', 'A', 'detected by automatic alarm', '76'), ('holdout, nine faults', 'A', 'detected by correct-gas alarm', '68'),
+                       ('holdout, nine faults', 'A', 'max longest time without warning (s)', '16.3'), ('holdout, nine faults', 'S+B', 'max longest time without warning (s)', '0.5'),
+                       ('holdout, nine faults', 'A', 'max time to first warning (s)', '14.8'), ('holdout, nine faults', 'S+B', 'max time to first warning (s)', '0.0'),
+                       ('session 18 Oct', 'S+B', 'max longest time without warning (s)', '2.5'), ('session 12 Dec', 'S+B', 'max longest time without warning (s)', '0.0'),
+                       ('session 18 Oct', 'S+B', 'events', '12'), ('session 18 Oct', 'S+B', 'detected by automatic alarm', '3'), ('session 18 Oct', 'S+B', 'detected by correct-gas alarm', '3'),
+                       ('session 12 Dec', 'S+B', 'events', '22'), ('session 12 Dec', 'S+B', 'detected by automatic alarm', '19'), ('session 12 Dec', 'S+B', 'detected by correct-gas alarm', '9')]:
+    check('3.6', f'{g} {c}: {col}', v, e16.loc[(g, c), col], 'R16/R16_summary.csv')
+
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()
 with open(os.path.join(ROOT, 'CROSSCHECK.md'), 'w', encoding='utf-8') as fh:

@@ -1,0 +1,463 @@
+data,condition,config,recording,class,detected (alarm or escalation),detected by automatic alarm,detected by correct-gas alarm,time to first warning (s),time to first alarm (s),longest time without warning (s),longest alarm interruption after first alarm (s),duration (s)
+holdout,healthy,A,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,healthy,A,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,healthy,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,A,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,healthy,A,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,healthy,A,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.03,59.72
+holdout,healthy,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,0.52,59.73
+holdout,healthy,A,LPG_1,LPG,True,True,True,0.0,1.01,0.0,1.03,59.73
+holdout,healthy,A,LPG_2,LPG,True,True,True,0.0,0.51,0.0,1.03,59.72
+holdout,healthy,S,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,S,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,healthy,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,S,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,3.56,59.74
+holdout,healthy,S,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,healthy,S,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,2.56,59.72
+holdout,healthy,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,1.01,59.73
+holdout,healthy,S,LPG_1,LPG,True,True,True,0.0,0.0,0.0,1.02,59.73
+holdout,healthy,S,LPG_2,LPG,True,True,True,0.0,1.02,0.0,1.53,59.72
+holdout,healthy,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,S+B,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,healthy,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,S+B,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,healthy,S+B,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,healthy,S+B,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.53,59.72
+holdout,healthy,S+B,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.51,59.73
+holdout,healthy,S+B,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,S+B,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.0,59.72
+holdout,Sensor: all channels dead,A,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: all channels dead,A,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: all channels dead,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: all channels dead,A,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: all channels dead,A,Isobutane_1,Isobutane,True,True,True,0.0,1.02,0.0,1.01,59.74
+holdout,Sensor: all channels dead,A,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.03,59.72
+holdout,Sensor: all channels dead,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,1.02,59.73
+holdout,Sensor: all channels dead,A,LPG_1,LPG,True,True,True,0.0,1.01,0.0,1.03,59.73
+holdout,Sensor: all channels dead,A,LPG_2,LPG,True,True,True,0.0,0.51,0.0,1.03,59.72
+holdout,Sensor: all channels dead,S,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,3.56,59.74
+holdout,Sensor: all channels dead,S,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,2.55,59.74
+holdout,Sensor: all channels dead,S,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,2.56,59.72
+holdout,Sensor: all channels dead,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,1.53,59.73
+holdout,Sensor: all channels dead,S,LPG_1,LPG,True,True,True,0.0,0.0,0.0,1.02,59.73
+holdout,Sensor: all channels dead,S,LPG_2,LPG,True,True,True,0.0,1.02,0.0,1.53,59.72
+holdout,Sensor: all channels dead,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S+B,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S+B,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: all channels dead,S+B,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: all channels dead,S+B,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.53,59.72
+holdout,Sensor: all channels dead,S+B,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.51,59.73
+holdout,Sensor: all channels dead,S+B,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S+B,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.0,59.72
+holdout,Sensor: drift,A,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: drift,A,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: drift,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: drift,A,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: drift,A,Isobutane_1,Isobutane,True,True,True,0.0,1.02,0.0,1.01,59.74
+holdout,Sensor: drift,A,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.03,59.72
+holdout,Sensor: drift,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,1.02,59.73
+holdout,Sensor: drift,A,LPG_1,LPG,True,True,True,0.0,1.01,0.0,1.03,59.73
+holdout,Sensor: drift,A,LPG_2,LPG,True,True,True,0.0,0.51,0.0,1.03,59.72
+holdout,Sensor: drift,S,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: drift,S,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: drift,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: drift,S,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,3.56,59.74
+holdout,Sensor: drift,S,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,2.55,59.74
+holdout,Sensor: drift,S,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,2.56,59.72
+holdout,Sensor: drift,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,1.53,59.73
+holdout,Sensor: drift,S,LPG_1,LPG,True,True,True,0.0,0.0,0.0,1.02,59.73
+holdout,Sensor: drift,S,LPG_2,LPG,True,True,True,0.0,1.02,0.0,0.52,59.72
+holdout,Sensor: drift,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: drift,S+B,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: drift,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: drift,S+B,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: drift,S+B,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: drift,S+B,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.53,59.72
+holdout,Sensor: drift,S+B,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.51,59.73
+holdout,Sensor: drift,S+B,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: drift,S+B,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.0,59.72
+holdout,Sensor: noise,A,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: noise,A,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: noise,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: noise,A,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: noise,A,Isobutane_1,Isobutane,True,True,True,0.0,1.02,0.0,1.01,59.74
+holdout,Sensor: noise,A,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.03,59.72
+holdout,Sensor: noise,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,1.02,59.73
+holdout,Sensor: noise,A,LPG_1,LPG,True,True,True,0.0,1.01,0.0,1.03,59.73
+holdout,Sensor: noise,A,LPG_2,LPG,True,True,True,0.0,0.51,0.0,1.03,59.72
+holdout,Sensor: noise,S,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: noise,S,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: noise,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: noise,S,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,3.56,59.74
+holdout,Sensor: noise,S,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,2.55,59.74
+holdout,Sensor: noise,S,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,2.56,59.72
+holdout,Sensor: noise,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,1.53,59.73
+holdout,Sensor: noise,S,LPG_1,LPG,True,True,True,0.0,0.0,0.0,1.02,59.73
+holdout,Sensor: noise,S,LPG_2,LPG,True,True,True,0.0,1.02,0.0,1.53,59.72
+holdout,Sensor: noise,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: noise,S+B,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: noise,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: noise,S+B,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: noise,S+B,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: noise,S+B,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.53,59.72
+holdout,Sensor: noise,S+B,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.51,59.73
+holdout,Sensor: noise,S+B,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: noise,S+B,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.0,59.72
+holdout,Sensor: MQ-2 (LPG) dead,A,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: MQ-2 (LPG) dead,A,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: MQ-2 (LPG) dead,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.52,59.73
+holdout,Sensor: MQ-2 (LPG) dead,A,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: MQ-2 (LPG) dead,A,Isobutane_1,Isobutane,True,True,True,0.0,1.02,0.0,1.01,59.74
+holdout,Sensor: MQ-2 (LPG) dead,A,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.03,59.72
+holdout,Sensor: MQ-2 (LPG) dead,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,1.02,59.73
+holdout,Sensor: MQ-2 (LPG) dead,A,LPG_1,LPG,True,True,True,0.0,1.01,0.0,1.03,59.73
+holdout,Sensor: MQ-2 (LPG) dead,A,LPG_2,LPG,True,True,True,0.0,0.51,0.0,1.03,59.72
+holdout,Sensor: MQ-2 (LPG) dead,S,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,3.56,59.74
+holdout,Sensor: MQ-2 (LPG) dead,S,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,2.55,59.74
+holdout,Sensor: MQ-2 (LPG) dead,S,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,2.56,59.72
+holdout,Sensor: MQ-2 (LPG) dead,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,1.53,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S,LPG_1,LPG,True,True,True,0.0,0.0,0.0,1.02,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S,LPG_2,LPG,True,True,True,0.0,1.02,0.0,1.53,59.72
+holdout,Sensor: MQ-2 (LPG) dead,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+B,HFC_1,HFC,True,True,True,0.0,0.5,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+B,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: MQ-2 (LPG) dead,S+B,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,1.02,59.74
+holdout,Sensor: MQ-2 (LPG) dead,S+B,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.53,59.72
+holdout,Sensor: MQ-2 (LPG) dead,S+B,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.51,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+B,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+B,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.0,59.72
+holdout,Camera: occlusion,A,HFC_0,HFC,True,False,False,0.0,,16.34,,59.73
+holdout,Camera: occlusion,A,HFC_1,HFC,True,True,True,14.8,49.01,7.65,0.0,59.73
+holdout,Camera: occlusion,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: occlusion,A,Isobutane_0,Isobutane,True,True,True,0.0,1.53,0.0,13.26,59.74
+holdout,Camera: occlusion,A,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: occlusion,A,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,43.91,59.72
+holdout,Camera: occlusion,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,14.81,59.73
+holdout,Camera: occlusion,A,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: occlusion,A,LPG_2,LPG,True,True,True,0.0,41.35,0.0,10.72,59.72
+holdout,Camera: occlusion,S,HFC_0,HFC,True,False,False,0.0,,22.98,,59.73
+holdout,Camera: occlusion,S,HFC_1,HFC,True,True,True,15.82,49.01,15.82,0.0,59.73
+holdout,Camera: occlusion,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: occlusion,S,Isobutane_0,Isobutane,True,True,True,0.0,2.05,0.0,15.32,59.74
+holdout,Camera: occlusion,S,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: occlusion,S,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,44.41,59.72
+holdout,Camera: occlusion,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,14.81,59.73
+holdout,Camera: occlusion,S,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: occlusion,S,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,Camera: occlusion,S+B,HFC_0,HFC,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: occlusion,S+B,HFC_1,HFC,True,True,True,0.0,49.01,0.0,0.0,59.73
+holdout,Camera: occlusion,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: occlusion,S+B,Isobutane_0,Isobutane,True,True,False,0.0,40.85,0.0,3.06,59.74
+holdout,Camera: occlusion,S+B,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,6.65,59.74
+holdout,Camera: occlusion,S+B,Isobutane_2,Isobutane,True,True,False,0.0,8.67,0.0,45.43,59.72
+holdout,Camera: occlusion,S+B,LPG_0,LPG,True,True,False,0.0,39.82,0.0,13.27,59.73
+holdout,Camera: occlusion,S+B,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: occlusion,S+B,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,Camera: global offset,A,HFC_0,HFC,True,True,True,0.0,0.0,0.52,1.01,59.73
+holdout,Camera: global offset,A,HFC_1,HFC,True,True,True,0.5,0.5,1.02,1.02,59.73
+holdout,Camera: global offset,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: global offset,A,Isobutane_0,Isobutane,True,True,True,0.0,1.53,0.0,13.26,59.74
+holdout,Camera: global offset,A,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: global offset,A,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,43.91,59.72
+holdout,Camera: global offset,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,0.52,59.73
+holdout,Camera: global offset,A,LPG_1,LPG,True,True,False,0.0,1.01,0.0,1.03,59.73
+holdout,Camera: global offset,A,LPG_2,LPG,True,True,True,0.0,0.51,0.0,1.03,59.72
+holdout,Camera: global offset,S,HFC_0,HFC,True,True,True,0.0,0.0,3.56,7.66,59.73
+holdout,Camera: global offset,S,HFC_1,HFC,True,True,True,0.5,1.02,2.55,3.57,59.73
+holdout,Camera: global offset,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: global offset,S,Isobutane_0,Isobutane,True,True,True,0.0,2.05,0.0,15.32,59.74
+holdout,Camera: global offset,S,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: global offset,S,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,44.41,59.72
+holdout,Camera: global offset,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,2.55,59.73
+holdout,Camera: global offset,S,LPG_1,LPG,True,True,False,0.0,1.01,0.0,2.55,59.73
+holdout,Camera: global offset,S,LPG_2,LPG,True,True,False,0.0,1.02,0.0,2.04,59.72
+holdout,Camera: global offset,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.51,2.54,59.73
+holdout,Camera: global offset,S+B,HFC_1,HFC,True,True,True,0.0,0.5,0.0,1.53,59.73
+holdout,Camera: global offset,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: global offset,S+B,Isobutane_0,Isobutane,True,True,False,0.0,40.85,0.0,3.06,59.74
+holdout,Camera: global offset,S+B,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,6.65,59.74
+holdout,Camera: global offset,S+B,Isobutane_2,Isobutane,True,True,False,0.0,8.67,0.0,45.43,59.72
+holdout,Camera: global offset,S+B,LPG_0,LPG,True,True,True,0.0,1.03,0.0,1.53,59.73
+holdout,Camera: global offset,S+B,LPG_1,LPG,True,True,False,0.0,1.01,0.0,1.02,59.73
+holdout,Camera: global offset,S+B,LPG_2,LPG,True,True,False,0.0,1.02,0.0,1.53,59.72
+holdout,Camera: blur,A,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,A,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,A,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.5,59.74
+holdout,Camera: blur,A,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: blur,A,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Camera: blur,A,LPG_0,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,A,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,A,LPG_2,LPG,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Camera: blur,S,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: blur,S,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: blur,S,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Camera: blur,S,LPG_0,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S,LPG_2,LPG,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Camera: blur,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+B,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+B,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: blur,S+B,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: blur,S+B,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Camera: blur,S+B,LPG_0,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+B,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+B,LPG_2,LPG,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Camera: dead pixels,A,HFC_0,HFC,True,True,True,0.0,0.0,0.0,16.34,59.73
+holdout,Camera: dead pixels,A,HFC_1,HFC,True,True,True,0.0,14.8,0.0,4.6,59.73
+holdout,Camera: dead pixels,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead pixels,A,Isobutane_0,Isobutane,True,True,True,0.0,2.05,0.0,13.26,59.74
+holdout,Camera: dead pixels,A,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.52,59.74
+holdout,Camera: dead pixels,A,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,43.91,59.72
+holdout,Camera: dead pixels,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,14.81,59.73
+holdout,Camera: dead pixels,A,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead pixels,A,LPG_2,LPG,True,True,True,0.0,41.35,0.0,10.72,59.72
+holdout,Camera: dead pixels,S,HFC_0,HFC,True,True,True,0.0,0.0,0.0,29.11,59.73
+holdout,Camera: dead pixels,S,HFC_1,HFC,True,True,True,0.0,48.5,0.0,0.0,59.73
+holdout,Camera: dead pixels,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead pixels,S,Isobutane_0,Isobutane,True,True,True,0.0,2.05,0.0,15.32,59.74
+holdout,Camera: dead pixels,S,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: dead pixels,S,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,44.41,59.72
+holdout,Camera: dead pixels,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,14.81,59.73
+holdout,Camera: dead pixels,S,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead pixels,S,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,Camera: dead pixels,S+B,HFC_0,HFC,True,True,True,0.0,0.0,0.0,29.11,59.73
+holdout,Camera: dead pixels,S+B,HFC_1,HFC,True,True,True,0.0,48.5,0.0,0.0,59.73
+holdout,Camera: dead pixels,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead pixels,S+B,Isobutane_0,Isobutane,True,True,False,0.0,40.85,0.0,3.06,59.74
+holdout,Camera: dead pixels,S+B,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,6.65,59.74
+holdout,Camera: dead pixels,S+B,Isobutane_2,Isobutane,True,True,False,0.0,8.67,0.0,45.43,59.72
+holdout,Camera: dead pixels,S+B,LPG_0,LPG,True,True,True,0.0,39.82,0.0,13.27,59.73
+holdout,Camera: dead pixels,S+B,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead pixels,S+B,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,Camera: dead,A,HFC_0,HFC,True,False,False,0.0,,16.34,,59.73
+holdout,Camera: dead,A,HFC_1,HFC,True,True,True,14.8,49.01,7.65,0.0,59.73
+holdout,Camera: dead,A,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead,A,Isobutane_0,Isobutane,True,True,True,0.0,1.53,0.0,13.26,59.74
+holdout,Camera: dead,A,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: dead,A,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,43.91,59.72
+holdout,Camera: dead,A,LPG_0,LPG,True,True,True,0.0,0.5,0.0,14.81,59.73
+holdout,Camera: dead,A,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead,A,LPG_2,LPG,True,True,True,0.0,41.35,0.0,10.72,59.72
+holdout,Camera: dead,S,HFC_0,HFC,True,False,False,0.0,,22.98,,59.73
+holdout,Camera: dead,S,HFC_1,HFC,True,True,True,15.82,49.01,15.82,0.0,59.73
+holdout,Camera: dead,S,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead,S,Isobutane_0,Isobutane,True,True,True,0.0,2.05,0.0,15.32,59.74
+holdout,Camera: dead,S,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: dead,S,Isobutane_2,Isobutane,True,True,False,0.0,0.0,0.0,44.41,59.72
+holdout,Camera: dead,S,LPG_0,LPG,True,True,True,0.0,1.03,0.0,14.81,59.73
+holdout,Camera: dead,S,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead,S,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,Camera: dead,S+B,HFC_0,HFC,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead,S+B,HFC_1,HFC,True,True,True,0.0,49.01,0.0,0.0,59.73
+holdout,Camera: dead,S+B,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead,S+B,Isobutane_0,Isobutane,True,True,False,0.0,40.85,0.0,3.06,59.74
+holdout,Camera: dead,S+B,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,6.65,59.74
+holdout,Camera: dead,S+B,Isobutane_2,Isobutane,True,True,False,0.0,8.67,0.0,45.43,59.72
+holdout,Camera: dead,S+B,LPG_0,LPG,True,True,False,0.0,39.82,0.0,13.27,59.73
+holdout,Camera: dead,S+B,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead,S+B,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,healthy,S+D,HFC_0,HFC,True,True,True,0.0,0.0,0.0,1.53,59.73
+holdout,healthy,S+D,HFC_1,HFC,True,True,True,0.0,2.05,0.0,2.05,59.73
+holdout,healthy,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,S+D,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,healthy,S+D,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,healthy,S+D,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,healthy,S+D,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.0,59.73
+holdout,healthy,S+D,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,healthy,S+D,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.51,59.72
+holdout,Sensor: all channels dead,S+D,HFC_0,HFC,True,True,True,0.0,1.01,0.0,1.53,59.73
+holdout,Sensor: all channels dead,S+D,HFC_1,HFC,True,True,True,0.0,2.05,0.0,2.05,59.73
+holdout,Sensor: all channels dead,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,2.56,59.73
+holdout,Sensor: all channels dead,S+D,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: all channels dead,S+D,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: all channels dead,S+D,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Sensor: all channels dead,S+D,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S+D,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: all channels dead,S+D,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.51,59.72
+holdout,Sensor: drift,S+D,HFC_0,HFC,True,True,True,0.0,1.01,0.0,1.53,59.73
+holdout,Sensor: drift,S+D,HFC_1,HFC,True,True,True,0.0,2.05,0.0,2.05,59.73
+holdout,Sensor: drift,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,2.56,59.73
+holdout,Sensor: drift,S+D,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: drift,S+D,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: drift,S+D,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Sensor: drift,S+D,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.0,59.73
+holdout,Sensor: drift,S+D,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: drift,S+D,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.51,59.72
+holdout,Sensor: noise,S+D,HFC_0,HFC,True,True,True,0.0,1.01,0.0,1.53,59.73
+holdout,Sensor: noise,S+D,HFC_1,HFC,True,True,True,0.0,2.05,0.0,2.05,59.73
+holdout,Sensor: noise,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,2.56,59.73
+holdout,Sensor: noise,S+D,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: noise,S+D,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: noise,S+D,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Sensor: noise,S+D,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.0,59.73
+holdout,Sensor: noise,S+D,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: noise,S+D,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.51,59.72
+holdout,Sensor: MQ-2 (LPG) dead,S+D,HFC_0,HFC,True,True,True,0.0,1.01,0.0,1.53,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+D,HFC_1,HFC,True,True,True,0.0,2.05,0.0,2.05,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,2.56,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+D,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: MQ-2 (LPG) dead,S+D,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Sensor: MQ-2 (LPG) dead,S+D,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Sensor: MQ-2 (LPG) dead,S+D,LPG_0,LPG,True,True,True,0.0,1.03,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+D,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Sensor: MQ-2 (LPG) dead,S+D,LPG_2,LPG,True,True,True,0.0,0.51,0.0,0.51,59.72
+holdout,Camera: occlusion,S+D,HFC_0,HFC,True,True,True,0.0,0.0,0.0,58.2,59.73
+holdout,Camera: occlusion,S+D,HFC_1,HFC,True,True,True,0.0,49.01,0.0,0.0,59.73
+holdout,Camera: occlusion,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: occlusion,S+D,Isobutane_0,Isobutane,True,True,False,0.0,41.35,0.0,3.59,59.74
+holdout,Camera: occlusion,S+D,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,7.15,59.74
+holdout,Camera: occlusion,S+D,Isobutane_2,Isobutane,True,True,False,0.0,8.67,0.0,45.94,59.72
+holdout,Camera: occlusion,S+D,LPG_0,LPG,True,True,False,0.0,40.84,0.0,13.27,59.73
+holdout,Camera: occlusion,S+D,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: occlusion,S+D,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,Camera: global offset,S+D,HFC_0,HFC,True,True,True,0.0,0.0,4.6,22.98,59.73
+holdout,Camera: global offset,S+D,HFC_1,HFC,True,True,True,0.0,14.3,1.03,10.21,59.73
+holdout,Camera: global offset,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: global offset,S+D,Isobutane_0,Isobutane,True,True,False,0.0,41.35,0.0,3.59,59.74
+holdout,Camera: global offset,S+D,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,7.15,59.74
+holdout,Camera: global offset,S+D,Isobutane_2,Isobutane,True,True,False,0.0,8.67,0.0,45.94,59.72
+holdout,Camera: global offset,S+D,LPG_0,LPG,True,True,True,0.0,1.03,0.0,1.02,59.73
+holdout,Camera: global offset,S+D,LPG_1,LPG,True,True,False,0.0,0.0,0.0,2.55,59.73
+holdout,Camera: global offset,S+D,LPG_2,LPG,True,True,False,0.0,1.02,0.0,1.01,59.72
+holdout,Camera: blur,S+D,HFC_0,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+D,HFC_1,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+D,Isobutane_0,Isobutane,True,True,True,0.0,0.0,0.0,9.7,59.74
+holdout,Camera: blur,S+D,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.74
+holdout,Camera: blur,S+D,Isobutane_2,Isobutane,True,True,True,0.0,0.0,0.0,1.54,59.72
+holdout,Camera: blur,S+D,LPG_0,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+D,LPG_1,LPG,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: blur,S+D,LPG_2,LPG,True,True,True,0.0,0.0,0.0,0.0,59.72
+holdout,Camera: dead pixels,S+D,HFC_0,HFC,True,True,True,0.0,0.0,0.0,22.98,59.73
+holdout,Camera: dead pixels,S+D,HFC_1,HFC,True,True,True,0.0,15.82,0.0,10.21,59.73
+holdout,Camera: dead pixels,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead pixels,S+D,Isobutane_0,Isobutane,True,True,True,0.0,41.35,0.0,3.59,59.74
+holdout,Camera: dead pixels,S+D,Isobutane_1,Isobutane,True,True,True,0.0,0.0,0.0,7.15,59.74
+holdout,Camera: dead pixels,S+D,Isobutane_2,Isobutane,True,True,True,0.0,8.67,0.0,45.94,59.72
+holdout,Camera: dead pixels,S+D,LPG_0,LPG,True,True,True,0.0,40.84,0.0,13.27,59.73
+holdout,Camera: dead pixels,S+D,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead pixels,S+D,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+holdout,Camera: dead,S+D,HFC_0,HFC,True,True,True,0.0,0.0,0.0,58.2,59.73
+holdout,Camera: dead,S+D,HFC_1,HFC,True,True,True,0.0,49.01,0.0,0.0,59.73
+holdout,Camera: dead,S+D,HFC_2,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+holdout,Camera: dead,S+D,Isobutane_0,Isobutane,True,True,False,0.0,41.35,0.0,3.59,59.74
+holdout,Camera: dead,S+D,Isobutane_1,Isobutane,True,True,False,0.0,0.0,0.0,7.15,59.74
+holdout,Camera: dead,S+D,Isobutane_2,Isobutane,True,True,False,0.0,8.67,0.0,45.94,59.72
+holdout,Camera: dead,S+D,LPG_0,LPG,True,True,False,0.0,40.84,0.0,13.27,59.73
+holdout,Camera: dead,S+D,LPG_1,LPG,True,False,False,0.0,,0.0,,59.73
+holdout,Camera: dead,S+D,LPG_2,LPG,True,False,False,0.0,,0.0,,59.72
+session 18 Oct,physical faults,A,3,LPG,True,False,False,0.0,,0.0,,59.74
+session 18 Oct,physical faults,A,4,Isobutane,True,True,True,0.0,24.0,0.0,34.2,59.74
+session 18 Oct,physical faults,A,5,HFC,True,False,False,0.0,,0.0,,59.75
+session 18 Oct,physical faults,A,6,HFC,True,False,False,0.0,,0.0,,59.73
+session 18 Oct,physical faults,A,7,HFC,True,False,False,0.0,,0.0,,59.75
+session 18 Oct,physical faults,A,9,Isobutane,True,True,True,0.0,0.0,0.0,38.28,59.73
+session 18 Oct,physical faults,A,10,LPG,True,False,False,0.0,,0.0,,59.73
+session 18 Oct,physical faults,A,11,LPG,True,False,False,0.0,,0.0,,59.74
+session 18 Oct,physical faults,A,12,LPG,True,False,False,0.0,,0.0,,59.74
+session 18 Oct,physical faults,A,13,Isobutane,True,False,False,0.0,,0.0,,59.72
+session 18 Oct,physical faults,A,16,Isobutane,True,True,True,0.0,10.73,0.0,46.43,59.7
+session 18 Oct,physical faults,A,17,LPG,True,False,False,0.0,,0.0,,59.69
+session 18 Oct,physical faults,S+B,3,LPG,True,False,False,0.0,,0.0,,59.74
+session 18 Oct,physical faults,S+B,4,Isobutane,True,False,False,0.0,,0.0,,59.74
+session 18 Oct,physical faults,S+B,5,HFC,True,False,False,0.0,,0.0,,59.75
+session 18 Oct,physical faults,S+B,6,HFC,True,True,True,0.0,0.0,0.0,3.58,59.73
+session 18 Oct,physical faults,S+B,7,HFC,True,False,False,0.0,,0.0,,59.75
+session 18 Oct,physical faults,S+B,9,Isobutane,True,True,True,0.0,0.0,0.0,36.75,59.73
+session 18 Oct,physical faults,S+B,10,LPG,True,False,False,0.0,,0.0,,59.73
+session 18 Oct,physical faults,S+B,11,LPG,True,False,False,0.0,,0.0,,59.74
+session 18 Oct,physical faults,S+B,12,LPG,True,True,True,0.0,0.0,0.0,56.67,59.74
+session 18 Oct,physical faults,S+B,13,Isobutane,True,False,False,0.0,,0.0,,59.72
+session 18 Oct,physical faults,S+B,16,Isobutane,True,False,False,0.0,,0.0,,59.7
+session 18 Oct,physical faults,S+B,17,LPG,True,False,False,0.0,,2.54,,59.69
+session 18 Oct,physical faults,S+D,3,LPG,True,True,False,0.0,7.66,0.0,35.74,59.74
+session 18 Oct,physical faults,S+D,4,Isobutane,True,True,True,0.0,0.51,0.0,13.27,59.74
+session 18 Oct,physical faults,S+D,5,HFC,True,True,True,0.0,0.0,0.0,3.58,59.75
+session 18 Oct,physical faults,S+D,6,HFC,True,True,True,0.0,0.0,0.0,0.0,59.73
+session 18 Oct,physical faults,S+D,7,HFC,True,True,True,0.0,0.0,0.0,0.0,59.75
+session 18 Oct,physical faults,S+D,9,Isobutane,True,False,False,0.0,,0.0,,59.73
+session 18 Oct,physical faults,S+D,10,LPG,True,False,False,0.0,,0.0,,59.73
+session 18 Oct,physical faults,S+D,11,LPG,True,True,False,0.0,6.14,0.0,3.59,59.74
+session 18 Oct,physical faults,S+D,12,LPG,True,True,True,0.0,0.0,0.0,56.15,59.74
+session 18 Oct,physical faults,S+D,13,Isobutane,True,False,False,0.0,,0.0,,59.72
+session 18 Oct,physical faults,S+D,16,Isobutane,True,True,True,0.0,0.0,0.0,11.22,59.7
+session 18 Oct,physical faults,S+D,17,LPG,True,True,False,0.0,9.7,0.0,4.08,59.69
+session 12 Dec,physical faults,A,2,LPG,True,True,False,0.0,4.59,0.0,2.05,59.76
+session 12 Dec,physical faults,A,3,HFC,True,True,True,0.0,0.0,0.0,0.52,59.75
+session 12 Dec,physical faults,A,5,Isobutane,True,True,False,0.0,2.05,0.0,1.02,59.78
+session 12 Dec,physical faults,A,6,LPG,True,False,False,0.0,,0.0,,59.76
+session 12 Dec,physical faults,A,8,HFC,True,False,False,0.0,,0.0,,59.75
+session 12 Dec,physical faults,A,9,HFC,True,False,False,0.0,,0.0,,59.78
+session 12 Dec,physical faults,A,10,Isobutane,True,False,False,0.0,,0.0,,59.78
+session 12 Dec,physical faults,A,11,HFC,True,False,False,0.0,,0.0,,59.72
+session 12 Dec,physical faults,A,12,LPG,True,False,False,0.0,,0.0,,59.75
+session 12 Dec,physical faults,A,13,LPG,True,False,False,0.0,,0.0,,59.78
+session 12 Dec,physical faults,A,15,LPG,True,False,False,0.0,,0.0,,59.69
+session 12 Dec,physical faults,A,17,Isobutane,True,False,False,0.0,,0.0,,59.7
+session 12 Dec,physical faults,A,18,HFC,True,True,False,0.0,0.0,0.0,15.83,59.76
+session 12 Dec,physical faults,A,19,HFC,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,A,20,Isobutane,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,A,21,HFC,True,False,False,0.0,,0.0,,59.81
+session 12 Dec,physical faults,A,23,LPG,True,False,False,0.0,,0.0,,59.8
+session 12 Dec,physical faults,A,24,LPG,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,A,25,Isobutane,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,A,26,LPG,True,False,False,0.0,,0.0,,59.81
+session 12 Dec,physical faults,A,27,Isobutane,True,False,False,0.0,,0.0,,59.82
+session 12 Dec,physical faults,A,30,Isobutane,True,True,True,0.0,0.0,0.0,25.56,59.81
+session 12 Dec,physical faults,S+B,2,LPG,True,True,False,0.0,0.0,0.0,0.0,59.76
+session 12 Dec,physical faults,S+B,3,HFC,True,True,False,0.0,0.0,0.0,0.0,59.75
+session 12 Dec,physical faults,S+B,5,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.78
+session 12 Dec,physical faults,S+B,6,LPG,True,True,True,0.0,8.17,0.0,0.0,59.76
+session 12 Dec,physical faults,S+B,8,HFC,True,True,False,0.0,0.0,0.0,0.0,59.75
+session 12 Dec,physical faults,S+B,9,HFC,True,True,False,0.0,6.65,0.0,35.26,59.78
+session 12 Dec,physical faults,S+B,10,Isobutane,True,True,True,0.0,33.21,0.0,3.07,59.78
+session 12 Dec,physical faults,S+B,11,HFC,True,True,False,0.0,0.0,0.0,0.0,59.72
+session 12 Dec,physical faults,S+B,12,LPG,True,True,True,0.0,0.0,0.0,7.16,59.75
+session 12 Dec,physical faults,S+B,13,LPG,True,True,False,0.0,3.57,0.0,8.17,59.78
+session 12 Dec,physical faults,S+B,15,LPG,True,True,True,0.0,0.0,0.0,0.0,59.69
+session 12 Dec,physical faults,S+B,17,Isobutane,True,True,True,0.0,0.0,0.0,12.24,59.7
+session 12 Dec,physical faults,S+B,18,HFC,True,True,False,0.0,0.0,0.0,0.0,59.76
+session 12 Dec,physical faults,S+B,19,HFC,True,True,False,0.0,0.0,0.0,0.0,59.79
+session 12 Dec,physical faults,S+B,20,Isobutane,True,True,False,0.0,0.0,0.0,0.0,59.79
+session 12 Dec,physical faults,S+B,21,HFC,True,False,False,0.0,,0.0,,59.81
+session 12 Dec,physical faults,S+B,23,LPG,True,True,True,0.0,0.0,0.0,0.0,59.8
+session 12 Dec,physical faults,S+B,24,LPG,True,True,True,0.0,0.0,0.0,0.0,59.79
+session 12 Dec,physical faults,S+B,25,Isobutane,True,True,True,0.0,22.49,0.0,26.57,59.79
+session 12 Dec,physical faults,S+B,26,LPG,True,False,False,0.0,,0.0,,59.81
+session 12 Dec,physical faults,S+B,27,Isobutane,True,False,False,0.0,,0.0,,59.82
+session 12 Dec,physical faults,S+B,30,Isobutane,True,True,True,0.0,0.0,0.0,0.0,59.81
+session 12 Dec,physical faults,S+D,2,LPG,True,False,False,0.0,,0.0,,59.76
+session 12 Dec,physical faults,S+D,3,HFC,True,False,False,3.06,,9.7,,59.75
+session 12 Dec,physical faults,S+D,5,Isobutane,True,True,True,0.0,1.02,0.0,7.66,59.78
+session 12 Dec,physical faults,S+D,6,LPG,True,False,False,0.0,,0.0,,59.76
+session 12 Dec,physical faults,S+D,8,HFC,True,False,False,0.0,,0.0,,59.75
+session 12 Dec,physical faults,S+D,9,HFC,True,False,False,0.0,,0.0,,59.78
+session 12 Dec,physical faults,S+D,10,Isobutane,True,False,False,0.0,,0.0,,59.78
+session 12 Dec,physical faults,S+D,11,HFC,True,False,False,0.0,,0.0,,59.72
+session 12 Dec,physical faults,S+D,12,LPG,True,False,False,0.0,,0.0,,59.75
+session 12 Dec,physical faults,S+D,13,LPG,True,False,False,0.0,,0.0,,59.78
+session 12 Dec,physical faults,S+D,15,LPG,True,False,False,0.0,,0.0,,59.69
+session 12 Dec,physical faults,S+D,17,Isobutane,True,False,False,0.0,,0.0,,59.7
+session 12 Dec,physical faults,S+D,18,HFC,True,False,False,0.0,,0.0,,59.76
+session 12 Dec,physical faults,S+D,19,HFC,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,S+D,20,Isobutane,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,S+D,21,HFC,True,False,False,0.0,,0.0,,59.81
+session 12 Dec,physical faults,S+D,23,LPG,True,False,False,0.0,,0.0,,59.8
+session 12 Dec,physical faults,S+D,24,LPG,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,S+D,25,Isobutane,True,False,False,0.0,,0.0,,59.79
+session 12 Dec,physical faults,S+D,26,LPG,True,False,False,0.0,,0.0,,59.81
+session 12 Dec,physical faults,S+D,27,Isobutane,True,False,False,0.0,,0.0,,59.82
+session 12 Dec,physical faults,S+D,30,Isobutane,True,False,False,0.0,,0.0,,59.81

@@ -1,0 +1,15 @@
+group,config,events,detected (alarm or escalation),detected by automatic alarm,detected by correct-gas alarm,median time to first warning (s),max time to first warning (s),median time to first alarm (s),max time to first alarm (s),max longest time without warning (s),median longest alarm interruption (s)
+"holdout, healthy",A,9.0,9.0,9.0,9.0,0.0,0.0,0.0,1.01,0.0,0.52
+"holdout, healthy",S,9.0,9.0,9.0,9.0,0.0,0.0,0.0,1.03,0.0,1.01
+"holdout, healthy",S+B,9.0,9.0,9.0,9.0,0.0,0.0,0.0,1.03,0.0,0.0
+"holdout, nine faults",A,81.0,81.0,76.0,68.0,0.0,14.8,0.0,49.01,16.34,1.02
+"holdout, nine faults",S,81.0,81.0,73.0,63.0,0.0,15.82,0.0,49.01,22.98,1.02
+"holdout, nine faults",S+B,81.0,81.0,73.0,58.0,0.0,0.0,0.0,49.01,0.51,0.51
+"holdout, healthy",S+D,9.0,9.0,9.0,9.0,0.0,0.0,0.0,2.05,0.0,0.0
+"holdout, nine faults",S+D,81.0,81.0,75.0,62.0,0.0,0.0,0.0,49.01,4.6,1.01
+session 18 Oct,A,12.0,12.0,3.0,3.0,0.0,0.0,10.73,24.0,0.0,38.28
+session 18 Oct,S+B,12.0,12.0,3.0,3.0,0.0,0.0,0.0,0.0,2.54,36.75
+session 18 Oct,S+D,12.0,12.0,9.0,6.0,0.0,0.0,0.0,9.7,0.0,4.08
+session 12 Dec,A,22.0,22.0,5.0,2.0,0.0,0.0,0.0,4.59,0.0,2.05
+session 12 Dec,S+B,22.0,22.0,19.0,9.0,0.0,0.0,0.0,33.21,0.0,0.0
+session 12 Dec,S+D,22.0,22.0,1.0,1.0,0.0,3.06,1.02,1.02,9.7,7.66
