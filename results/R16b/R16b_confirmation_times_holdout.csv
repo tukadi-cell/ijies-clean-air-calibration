@@ -1,0 +1,325 @@
+config,fault,recording,warning_onset_s,warning_confirmed_s,alarm_onset_s,alarm_confirmed_s
+A,Camera: blur,HFC_0,0.0,1.014,0.0,1.014
+A,Camera: blur,HFC_1,0.0,1.023,0.0,1.023
+A,Camera: blur,HFC_2,0.0,1.013,0.0,1.013
+A,Camera: blur,Isobutane_0,0.0,1.028,0.0,1.028
+A,Camera: blur,Isobutane_1,0.0,1.019,0.0,1.019
+A,Camera: blur,Isobutane_2,0.0,1.009,0.0,1.009
+A,Camera: blur,LPG_0,0.0,1.031,0.0,1.031
+A,Camera: blur,LPG_1,0.0,1.01,0.0,1.01
+A,Camera: blur,LPG_2,0.0,1.016,0.0,1.016
+A,Camera: dead,HFC_0,0.0,1.014,,
+A,Camera: dead,HFC_1,14.799,15.821,49.01,50.036
+A,Camera: dead,HFC_2,0.0,1.013,0.0,1.013
+A,Camera: dead,Isobutane_0,0.0,1.028,1.533,2.559
+A,Camera: dead,Isobutane_1,0.0,1.019,0.0,1.019
+A,Camera: dead,Isobutane_2,0.0,1.009,0.0,1.009
+A,Camera: dead,LPG_0,0.0,1.031,0.504,1.536
+A,Camera: dead,LPG_1,0.0,1.01,,
+A,Camera: dead,LPG_2,0.0,1.016,41.35,42.363
+A,Camera: dead pixels,HFC_0,0.0,1.014,0.0,1.014
+A,Camera: dead pixels,HFC_1,0.0,1.023,14.799,15.821
+A,Camera: dead pixels,HFC_2,0.0,1.013,0.0,1.013
+A,Camera: dead pixels,Isobutane_0,0.0,1.028,2.049,3.063
+A,Camera: dead pixels,Isobutane_1,0.0,1.019,0.0,1.019
+A,Camera: dead pixels,Isobutane_2,0.0,1.009,0.0,1.009
+A,Camera: dead pixels,LPG_0,0.0,1.031,0.504,1.536
+A,Camera: dead pixels,LPG_1,0.0,1.01,,
+A,Camera: dead pixels,LPG_2,0.0,1.016,41.35,42.363
+A,Camera: global offset,HFC_0,0.0,1.014,0.0,1.014
+A,Camera: global offset,HFC_1,0.505,1.527,0.505,1.527
+A,Camera: global offset,HFC_2,0.0,1.013,0.0,1.013
+A,Camera: global offset,Isobutane_0,0.0,1.028,1.533,2.559
+A,Camera: global offset,Isobutane_1,0.0,1.019,0.0,1.019
+A,Camera: global offset,Isobutane_2,0.0,1.009,0.0,1.009
+A,Camera: global offset,LPG_0,0.0,1.031,0.504,1.536
+A,Camera: global offset,LPG_1,0.0,1.01,1.01,2.034
+A,Camera: global offset,LPG_2,0.0,1.016,0.51,1.536
+A,Camera: occlusion,HFC_0,0.0,1.014,,
+A,Camera: occlusion,HFC_1,14.799,15.821,49.01,50.036
+A,Camera: occlusion,HFC_2,0.0,1.013,0.0,1.013
+A,Camera: occlusion,Isobutane_0,0.0,1.028,1.533,2.559
+A,Camera: occlusion,Isobutane_1,0.0,1.019,0.0,1.019
+A,Camera: occlusion,Isobutane_2,0.0,1.009,0.0,1.009
+A,Camera: occlusion,LPG_0,0.0,1.031,0.504,1.536
+A,Camera: occlusion,LPG_1,0.0,1.01,,
+A,Camera: occlusion,LPG_2,0.0,1.016,41.35,42.363
+A,Sensor: MQ-2 (LPG) dead,HFC_0,0.0,1.014,0.0,1.014
+A,Sensor: MQ-2 (LPG) dead,HFC_1,0.0,1.023,0.0,1.023
+A,Sensor: MQ-2 (LPG) dead,HFC_2,0.0,1.013,0.0,1.013
+A,Sensor: MQ-2 (LPG) dead,Isobutane_0,0.0,1.028,0.0,1.028
+A,Sensor: MQ-2 (LPG) dead,Isobutane_1,0.0,1.019,1.019,2.047
+A,Sensor: MQ-2 (LPG) dead,Isobutane_2,0.0,1.009,0.0,1.009
+A,Sensor: MQ-2 (LPG) dead,LPG_0,0.0,1.031,0.504,1.536
+A,Sensor: MQ-2 (LPG) dead,LPG_1,0.0,1.01,1.01,2.034
+A,Sensor: MQ-2 (LPG) dead,LPG_2,0.0,1.016,0.51,1.536
+A,Sensor: all channels dead,HFC_0,0.0,1.014,0.0,1.014
+A,Sensor: all channels dead,HFC_1,0.0,1.023,0.0,1.023
+A,Sensor: all channels dead,HFC_2,0.0,1.013,0.0,1.013
+A,Sensor: all channels dead,Isobutane_0,0.0,1.028,0.0,1.028
+A,Sensor: all channels dead,Isobutane_1,0.0,1.019,1.019,2.047
+A,Sensor: all channels dead,Isobutane_2,0.0,1.009,0.0,1.009
+A,Sensor: all channels dead,LPG_0,0.0,1.031,0.504,1.536
+A,Sensor: all channels dead,LPG_1,0.0,1.01,1.01,2.034
+A,Sensor: all channels dead,LPG_2,0.0,1.016,0.51,1.536
+A,Sensor: drift,HFC_0,0.0,1.014,0.0,1.014
+A,Sensor: drift,HFC_1,0.0,1.023,0.0,1.023
+A,Sensor: drift,HFC_2,0.0,1.013,0.0,1.013
+A,Sensor: drift,Isobutane_0,0.0,1.028,0.0,1.028
+A,Sensor: drift,Isobutane_1,0.0,1.019,1.019,2.047
+A,Sensor: drift,Isobutane_2,0.0,1.009,0.0,1.009
+A,Sensor: drift,LPG_0,0.0,1.031,0.504,1.536
+A,Sensor: drift,LPG_1,0.0,1.01,1.01,2.034
+A,Sensor: drift,LPG_2,0.0,1.016,0.51,1.536
+A,Sensor: noise,HFC_0,0.0,1.014,0.0,1.014
+A,Sensor: noise,HFC_1,0.0,1.023,0.0,1.023
+A,Sensor: noise,HFC_2,0.0,1.013,0.0,1.013
+A,Sensor: noise,Isobutane_0,0.0,1.028,0.0,1.028
+A,Sensor: noise,Isobutane_1,0.0,1.019,1.019,2.047
+A,Sensor: noise,Isobutane_2,0.0,1.009,0.0,1.009
+A,Sensor: noise,LPG_0,0.0,1.031,0.504,1.536
+A,Sensor: noise,LPG_1,0.0,1.01,1.01,2.034
+A,Sensor: noise,LPG_2,0.0,1.016,0.51,1.536
+S,Camera: blur,HFC_0,0.0,1.014,0.0,1.014
+S,Camera: blur,HFC_1,0.0,1.023,0.0,1.023
+S,Camera: blur,HFC_2,0.0,1.013,0.0,1.013
+S,Camera: blur,Isobutane_0,0.0,1.028,0.0,1.028
+S,Camera: blur,Isobutane_1,0.0,1.019,0.0,1.019
+S,Camera: blur,Isobutane_2,0.0,1.009,0.0,1.009
+S,Camera: blur,LPG_0,0.0,1.031,0.0,1.031
+S,Camera: blur,LPG_1,0.0,1.01,0.0,1.01
+S,Camera: blur,LPG_2,0.0,1.016,0.0,1.016
+S,Camera: dead,HFC_0,0.0,1.014,,
+S,Camera: dead,HFC_1,15.821,16.857,49.01,50.036
+S,Camera: dead,HFC_2,0.0,1.013,0.0,1.013
+S,Camera: dead,Isobutane_0,0.0,1.028,2.049,3.063
+S,Camera: dead,Isobutane_1,0.0,1.019,0.0,1.019
+S,Camera: dead,Isobutane_2,0.0,1.009,0.0,1.009
+S,Camera: dead,LPG_0,0.0,1.031,1.031,2.044
+S,Camera: dead,LPG_1,0.0,1.01,,
+S,Camera: dead,LPG_2,0.0,1.016,,
+S,Camera: dead pixels,HFC_0,0.0,1.014,0.0,1.014
+S,Camera: dead pixels,HFC_1,0.0,1.023,48.501,49.517
+S,Camera: dead pixels,HFC_2,0.0,1.013,0.0,1.013
+S,Camera: dead pixels,Isobutane_0,0.0,1.028,2.049,3.063
+S,Camera: dead pixels,Isobutane_1,0.0,1.019,0.0,1.019
+S,Camera: dead pixels,Isobutane_2,0.0,1.009,0.0,1.009
+S,Camera: dead pixels,LPG_0,0.0,1.031,1.031,2.044
+S,Camera: dead pixels,LPG_1,0.0,1.01,,
+S,Camera: dead pixels,LPG_2,0.0,1.016,,
+S,Camera: global offset,HFC_0,0.0,1.014,0.0,1.014
+S,Camera: global offset,HFC_1,0.505,1.527,1.023,2.049
+S,Camera: global offset,HFC_2,0.0,1.013,0.0,1.013
+S,Camera: global offset,Isobutane_0,0.0,1.028,2.049,3.063
+S,Camera: global offset,Isobutane_1,0.0,1.019,0.0,1.019
+S,Camera: global offset,Isobutane_2,0.0,1.009,0.0,1.009
+S,Camera: global offset,LPG_0,0.0,1.031,1.031,2.044
+S,Camera: global offset,LPG_1,0.0,1.01,1.01,2.034
+S,Camera: global offset,LPG_2,0.0,1.016,1.016,2.043
+S,Camera: occlusion,HFC_0,0.0,1.014,,
+S,Camera: occlusion,HFC_1,15.821,16.857,49.01,50.036
+S,Camera: occlusion,HFC_2,0.0,1.013,0.0,1.013
+S,Camera: occlusion,Isobutane_0,0.0,1.028,2.049,3.063
+S,Camera: occlusion,Isobutane_1,0.0,1.019,0.0,1.019
+S,Camera: occlusion,Isobutane_2,0.0,1.009,0.0,1.009
+S,Camera: occlusion,LPG_0,0.0,1.031,1.031,2.044
+S,Camera: occlusion,LPG_1,0.0,1.01,,
+S,Camera: occlusion,LPG_2,0.0,1.016,,
+S,Sensor: MQ-2 (LPG) dead,HFC_0,0.0,1.014,0.0,1.014
+S,Sensor: MQ-2 (LPG) dead,HFC_1,0.0,1.023,0.505,1.527
+S,Sensor: MQ-2 (LPG) dead,HFC_2,0.0,1.013,0.0,1.013
+S,Sensor: MQ-2 (LPG) dead,Isobutane_0,0.0,1.028,0.0,1.028
+S,Sensor: MQ-2 (LPG) dead,Isobutane_1,0.0,1.019,0.0,1.019
+S,Sensor: MQ-2 (LPG) dead,Isobutane_2,0.0,1.009,0.0,1.009
+S,Sensor: MQ-2 (LPG) dead,LPG_0,0.0,1.031,1.031,2.044
+S,Sensor: MQ-2 (LPG) dead,LPG_1,0.0,1.01,0.0,1.01
+S,Sensor: MQ-2 (LPG) dead,LPG_2,0.0,1.016,1.016,2.043
+S,Sensor: all channels dead,HFC_0,0.0,1.014,0.0,1.014
+S,Sensor: all channels dead,HFC_1,0.0,1.023,0.505,1.527
+S,Sensor: all channels dead,HFC_2,0.0,1.013,0.0,1.013
+S,Sensor: all channels dead,Isobutane_0,0.0,1.028,0.0,1.028
+S,Sensor: all channels dead,Isobutane_1,0.0,1.019,0.0,1.019
+S,Sensor: all channels dead,Isobutane_2,0.0,1.009,0.0,1.009
+S,Sensor: all channels dead,LPG_0,0.0,1.031,1.031,2.044
+S,Sensor: all channels dead,LPG_1,0.0,1.01,0.0,1.01
+S,Sensor: all channels dead,LPG_2,0.0,1.016,1.016,2.043
+S,Sensor: drift,HFC_0,0.0,1.014,0.0,1.014
+S,Sensor: drift,HFC_1,0.0,1.023,0.505,1.527
+S,Sensor: drift,HFC_2,0.0,1.013,0.0,1.013
+S,Sensor: drift,Isobutane_0,0.0,1.028,0.0,1.028
+S,Sensor: drift,Isobutane_1,0.0,1.019,0.0,1.019
+S,Sensor: drift,Isobutane_2,0.0,1.009,0.0,1.009
+S,Sensor: drift,LPG_0,0.0,1.031,1.031,2.044
+S,Sensor: drift,LPG_1,0.0,1.01,0.0,1.01
+S,Sensor: drift,LPG_2,0.0,1.016,1.016,2.043
+S,Sensor: noise,HFC_0,0.0,1.014,0.0,1.014
+S,Sensor: noise,HFC_1,0.0,1.023,0.505,1.527
+S,Sensor: noise,HFC_2,0.0,1.013,0.0,1.013
+S,Sensor: noise,Isobutane_0,0.0,1.028,0.0,1.028
+S,Sensor: noise,Isobutane_1,0.0,1.019,0.0,1.019
+S,Sensor: noise,Isobutane_2,0.0,1.009,0.0,1.009
+S,Sensor: noise,LPG_0,0.0,1.031,1.031,2.044
+S,Sensor: noise,LPG_1,0.0,1.01,0.0,1.01
+S,Sensor: noise,LPG_2,0.0,1.016,1.016,2.043
+S+B,Camera: blur,HFC_0,0.0,1.014,0.0,1.014
+S+B,Camera: blur,HFC_1,0.0,1.023,0.0,1.023
+S+B,Camera: blur,HFC_2,0.0,1.013,0.0,1.013
+S+B,Camera: blur,Isobutane_0,0.0,1.028,0.0,1.028
+S+B,Camera: blur,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Camera: blur,Isobutane_2,0.0,1.009,0.0,1.009
+S+B,Camera: blur,LPG_0,0.0,1.031,0.0,1.031
+S+B,Camera: blur,LPG_1,0.0,1.01,0.0,1.01
+S+B,Camera: blur,LPG_2,0.0,1.016,0.0,1.016
+S+B,Camera: dead,HFC_0,0.0,1.014,,
+S+B,Camera: dead,HFC_1,0.0,1.023,49.01,50.036
+S+B,Camera: dead,HFC_2,0.0,1.013,0.0,1.013
+S+B,Camera: dead,Isobutane_0,0.0,1.028,40.847,41.874
+S+B,Camera: dead,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Camera: dead,Isobutane_2,0.0,1.009,8.673,9.701
+S+B,Camera: dead,LPG_0,0.0,1.031,39.823,40.841
+S+B,Camera: dead,LPG_1,0.0,1.01,,
+S+B,Camera: dead,LPG_2,0.0,1.016,,
+S+B,Camera: dead pixels,HFC_0,0.0,1.014,0.0,1.014
+S+B,Camera: dead pixels,HFC_1,0.0,1.023,48.501,49.517
+S+B,Camera: dead pixels,HFC_2,0.0,1.013,0.0,1.013
+S+B,Camera: dead pixels,Isobutane_0,0.0,1.028,40.847,41.874
+S+B,Camera: dead pixels,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Camera: dead pixels,Isobutane_2,0.0,1.009,8.673,9.701
+S+B,Camera: dead pixels,LPG_0,0.0,1.031,39.823,40.841
+S+B,Camera: dead pixels,LPG_1,0.0,1.01,,
+S+B,Camera: dead pixels,LPG_2,0.0,1.016,,
+S+B,Camera: global offset,HFC_0,0.0,1.014,0.0,1.014
+S+B,Camera: global offset,HFC_1,0.0,1.023,0.505,1.527
+S+B,Camera: global offset,HFC_2,0.0,1.013,0.0,1.013
+S+B,Camera: global offset,Isobutane_0,0.0,1.028,40.847,41.874
+S+B,Camera: global offset,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Camera: global offset,Isobutane_2,0.0,1.009,8.673,9.701
+S+B,Camera: global offset,LPG_0,0.0,1.031,1.031,2.044
+S+B,Camera: global offset,LPG_1,0.0,1.01,1.01,2.034
+S+B,Camera: global offset,LPG_2,0.0,1.016,1.016,2.043
+S+B,Camera: occlusion,HFC_0,0.0,1.014,,
+S+B,Camera: occlusion,HFC_1,0.0,1.023,49.01,50.036
+S+B,Camera: occlusion,HFC_2,0.0,1.013,0.0,1.013
+S+B,Camera: occlusion,Isobutane_0,0.0,1.028,40.847,41.874
+S+B,Camera: occlusion,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Camera: occlusion,Isobutane_2,0.0,1.009,8.673,9.701
+S+B,Camera: occlusion,LPG_0,0.0,1.031,39.823,40.841
+S+B,Camera: occlusion,LPG_1,0.0,1.01,,
+S+B,Camera: occlusion,LPG_2,0.0,1.016,,
+S+B,Sensor: MQ-2 (LPG) dead,HFC_0,0.0,1.014,0.0,1.014
+S+B,Sensor: MQ-2 (LPG) dead,HFC_1,0.0,1.023,0.505,1.527
+S+B,Sensor: MQ-2 (LPG) dead,HFC_2,0.0,1.013,0.0,1.013
+S+B,Sensor: MQ-2 (LPG) dead,Isobutane_0,0.0,1.028,0.0,1.028
+S+B,Sensor: MQ-2 (LPG) dead,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Sensor: MQ-2 (LPG) dead,Isobutane_2,0.0,1.009,0.0,1.009
+S+B,Sensor: MQ-2 (LPG) dead,LPG_0,0.0,1.031,1.031,2.044
+S+B,Sensor: MQ-2 (LPG) dead,LPG_1,0.0,1.01,0.0,1.01
+S+B,Sensor: MQ-2 (LPG) dead,LPG_2,0.0,1.016,0.51,1.536
+S+B,Sensor: all channels dead,HFC_0,0.0,1.014,0.0,1.014
+S+B,Sensor: all channels dead,HFC_1,0.0,1.023,0.505,1.527
+S+B,Sensor: all channels dead,HFC_2,0.0,1.013,0.0,1.013
+S+B,Sensor: all channels dead,Isobutane_0,0.0,1.028,0.0,1.028
+S+B,Sensor: all channels dead,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Sensor: all channels dead,Isobutane_2,0.0,1.009,0.0,1.009
+S+B,Sensor: all channels dead,LPG_0,0.0,1.031,1.031,2.044
+S+B,Sensor: all channels dead,LPG_1,0.0,1.01,0.0,1.01
+S+B,Sensor: all channels dead,LPG_2,0.0,1.016,0.51,1.536
+S+B,Sensor: drift,HFC_0,0.0,1.014,0.0,1.014
+S+B,Sensor: drift,HFC_1,0.0,1.023,0.505,1.527
+S+B,Sensor: drift,HFC_2,0.0,1.013,0.0,1.013
+S+B,Sensor: drift,Isobutane_0,0.0,1.028,0.0,1.028
+S+B,Sensor: drift,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Sensor: drift,Isobutane_2,0.0,1.009,0.0,1.009
+S+B,Sensor: drift,LPG_0,0.0,1.031,1.031,2.044
+S+B,Sensor: drift,LPG_1,0.0,1.01,0.0,1.01
+S+B,Sensor: drift,LPG_2,0.0,1.016,0.51,1.536
+S+B,Sensor: noise,HFC_0,0.0,1.014,0.0,1.014
+S+B,Sensor: noise,HFC_1,0.0,1.023,0.505,1.527
+S+B,Sensor: noise,HFC_2,0.0,1.013,0.0,1.013
+S+B,Sensor: noise,Isobutane_0,0.0,1.028,0.0,1.028
+S+B,Sensor: noise,Isobutane_1,0.0,1.019,0.0,1.019
+S+B,Sensor: noise,Isobutane_2,0.0,1.009,0.0,1.009
+S+B,Sensor: noise,LPG_0,0.0,1.031,1.031,2.044
+S+B,Sensor: noise,LPG_1,0.0,1.01,0.0,1.01
+S+B,Sensor: noise,LPG_2,0.0,1.016,0.51,1.536
+S+D,Camera: blur,HFC_0,0.0,1.014,0.0,1.014
+S+D,Camera: blur,HFC_1,0.0,1.023,0.0,1.023
+S+D,Camera: blur,HFC_2,0.0,1.013,0.0,1.013
+S+D,Camera: blur,Isobutane_0,0.0,1.028,0.0,1.028
+S+D,Camera: blur,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Camera: blur,Isobutane_2,0.0,1.009,0.0,1.009
+S+D,Camera: blur,LPG_0,0.0,1.031,0.0,1.031
+S+D,Camera: blur,LPG_1,0.0,1.01,0.0,1.01
+S+D,Camera: blur,LPG_2,0.0,1.016,0.0,1.016
+S+D,Camera: dead,HFC_0,0.0,1.014,0.0,1.014
+S+D,Camera: dead,HFC_1,0.0,1.023,49.01,50.036
+S+D,Camera: dead,HFC_2,0.0,1.013,0.0,1.013
+S+D,Camera: dead,Isobutane_0,0.0,1.028,41.354,42.378
+S+D,Camera: dead,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Camera: dead,Isobutane_2,0.0,1.009,8.673,9.701
+S+D,Camera: dead,LPG_0,0.0,1.031,40.841,41.865
+S+D,Camera: dead,LPG_1,0.0,1.01,,
+S+D,Camera: dead,LPG_2,0.0,1.016,,
+S+D,Camera: dead pixels,HFC_0,0.0,1.014,0.0,1.014
+S+D,Camera: dead pixels,HFC_1,0.0,1.023,15.821,16.857
+S+D,Camera: dead pixels,HFC_2,0.0,1.013,0.0,1.013
+S+D,Camera: dead pixels,Isobutane_0,0.0,1.028,41.354,42.378
+S+D,Camera: dead pixels,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Camera: dead pixels,Isobutane_2,0.0,1.009,8.673,9.701
+S+D,Camera: dead pixels,LPG_0,0.0,1.031,40.841,41.865
+S+D,Camera: dead pixels,LPG_1,0.0,1.01,,
+S+D,Camera: dead pixels,LPG_2,0.0,1.016,,
+S+D,Camera: global offset,HFC_0,0.0,1.014,0.0,1.014
+S+D,Camera: global offset,HFC_1,0.0,1.023,14.296,15.317
+S+D,Camera: global offset,HFC_2,0.0,1.013,0.0,1.013
+S+D,Camera: global offset,Isobutane_0,0.0,1.028,41.354,42.378
+S+D,Camera: global offset,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Camera: global offset,Isobutane_2,0.0,1.009,8.673,9.701
+S+D,Camera: global offset,LPG_0,0.0,1.031,1.031,2.044
+S+D,Camera: global offset,LPG_1,0.0,1.01,0.0,1.01
+S+D,Camera: global offset,LPG_2,0.0,1.016,1.016,2.043
+S+D,Camera: occlusion,HFC_0,0.0,1.014,0.0,1.014
+S+D,Camera: occlusion,HFC_1,0.0,1.023,49.01,50.036
+S+D,Camera: occlusion,HFC_2,0.0,1.013,0.0,1.013
+S+D,Camera: occlusion,Isobutane_0,0.0,1.028,41.354,42.378
+S+D,Camera: occlusion,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Camera: occlusion,Isobutane_2,0.0,1.009,8.673,9.701
+S+D,Camera: occlusion,LPG_0,0.0,1.031,40.841,41.865
+S+D,Camera: occlusion,LPG_1,0.0,1.01,,
+S+D,Camera: occlusion,LPG_2,0.0,1.016,,
+S+D,Sensor: MQ-2 (LPG) dead,HFC_0,0.0,1.014,1.014,2.035
+S+D,Sensor: MQ-2 (LPG) dead,HFC_1,0.0,1.023,2.049,3.058
+S+D,Sensor: MQ-2 (LPG) dead,HFC_2,0.0,1.013,0.0,1.013
+S+D,Sensor: MQ-2 (LPG) dead,Isobutane_0,0.0,1.028,0.0,1.028
+S+D,Sensor: MQ-2 (LPG) dead,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Sensor: MQ-2 (LPG) dead,Isobutane_2,0.0,1.009,0.0,1.009
+S+D,Sensor: MQ-2 (LPG) dead,LPG_0,0.0,1.031,1.031,2.044
+S+D,Sensor: MQ-2 (LPG) dead,LPG_1,0.0,1.01,0.0,1.01
+S+D,Sensor: MQ-2 (LPG) dead,LPG_2,0.0,1.016,0.51,1.536
+S+D,Sensor: all channels dead,HFC_0,0.0,1.014,1.014,2.035
+S+D,Sensor: all channels dead,HFC_1,0.0,1.023,2.049,3.058
+S+D,Sensor: all channels dead,HFC_2,0.0,1.013,0.0,1.013
+S+D,Sensor: all channels dead,Isobutane_0,0.0,1.028,0.0,1.028
+S+D,Sensor: all channels dead,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Sensor: all channels dead,Isobutane_2,0.0,1.009,0.0,1.009
+S+D,Sensor: all channels dead,LPG_0,0.0,1.031,1.031,2.044
+S+D,Sensor: all channels dead,LPG_1,0.0,1.01,0.0,1.01
+S+D,Sensor: all channels dead,LPG_2,0.0,1.016,0.51,1.536
+S+D,Sensor: drift,HFC_0,0.0,1.014,1.014,2.035
+S+D,Sensor: drift,HFC_1,0.0,1.023,2.049,3.058
+S+D,Sensor: drift,HFC_2,0.0,1.013,0.0,1.013
+S+D,Sensor: drift,Isobutane_0,0.0,1.028,0.0,1.028
+S+D,Sensor: drift,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Sensor: drift,Isobutane_2,0.0,1.009,0.0,1.009
+S+D,Sensor: drift,LPG_0,0.0,1.031,1.031,2.044
+S+D,Sensor: drift,LPG_1,0.0,1.01,0.0,1.01
+S+D,Sensor: drift,LPG_2,0.0,1.016,0.51,1.536
+S+D,Sensor: noise,HFC_0,0.0,1.014,1.014,2.035
+S+D,Sensor: noise,HFC_1,0.0,1.023,2.049,3.058
+S+D,Sensor: noise,HFC_2,0.0,1.013,0.0,1.013
+S+D,Sensor: noise,Isobutane_0,0.0,1.028,0.0,1.028
+S+D,Sensor: noise,Isobutane_1,0.0,1.019,0.0,1.019
+S+D,Sensor: noise,Isobutane_2,0.0,1.009,0.0,1.009
+S+D,Sensor: noise,LPG_0,0.0,1.031,1.031,2.044
+S+D,Sensor: noise,LPG_1,0.0,1.01,0.0,1.01
+S+D,Sensor: noise,LPG_2,0.0,1.016,0.51,1.536
