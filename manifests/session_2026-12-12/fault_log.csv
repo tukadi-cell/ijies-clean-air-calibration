@@ -1,0 +1,121 @@
+timestamp,no_urut,kelas,kode_gangguan,event,catatan
+2026-12-12T11:48:54.018,1,background,BACKGROUND,R,jadwal #0; baseline ? ()
+2026-12-12T11:52:54.086,1,background,BACKGROUND,E,otomatis 240s; frame kamera hilang: 0
+2026-12-12T11:58:24.560,2,LPG,SEHAT,R,"jadwal #1; baseline TINGGI (iso 4225/18, HFC 1131/47 ppm)"
+2026-12-12T11:59:24.824,2,LPG,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:09:25.489,3,HFC,SEHAT,R,"jadwal #2; baseline TINGGI (iso 37/18, HFC 82/47 ppm)"
+2026-12-12T12:10:25.763,3,HFC,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:12:11.494,4,Clean air,SEHAT,R,"jadwal #3; baseline TINGGI (iso 40/18, HFC 83/47 ppm)"
+2026-12-12T12:13:11.774,4,Clean air,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:14:38.111,5,Isobutane,SEHAT,R,"jadwal #4; baseline TINGGI (iso 53/18, HFC 80/47 ppm)"
+2026-12-12T12:15:38.399,5,Isobutane,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:33:31.184,6,LPG,S2,R,"jadwal #5; baseline TINGGI (iso 63/18, HFC 208/47 ppm)"
+2026-12-12T12:33:33.735,6,LPG,S2,F,
+2026-12-12T12:34:31.468,6,LPG,S2,X,otomatis saat stop
+2026-12-12T12:34:31.468,6,LPG,S2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:41:04.777,7,Clean air,C4,R,"jadwal #6; baseline TINGGI (iso 180/18, HFC 245/47 ppm)"
+2026-12-12T12:41:06.817,7,Clean air,C4,F,
+2026-12-12T12:42:05.052,7,Clean air,C4,X,otomatis saat stop
+2026-12-12T12:42:05.052,7,Clean air,C4,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:44:28.594,8,HFC,C2,R,"jadwal #7; baseline TINGGI (iso 172/18, HFC 268/47 ppm)"
+2026-12-12T12:44:31.139,8,HFC,C2,F,
+2026-12-12T12:45:28.868,8,HFC,C2,X,otomatis saat stop
+2026-12-12T12:45:28.868,8,HFC,C2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:47:47.798,9,HFC,S2,R,"jadwal #8; baseline TINGGI (iso 114/18, HFC 245/47 ppm)"
+2026-12-12T12:47:50.350,9,HFC,S2,F,
+2026-12-12T12:48:48.083,9,HFC,S2,X,otomatis saat stop
+2026-12-12T12:48:48.083,9,HFC,S2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:50:47.101,10,Isobutane,C1,R,"jadwal #9; baseline TINGGI (iso 48530/18, HFC 5107/47 ppm)"
+2026-12-12T12:50:48.633,10,Isobutane,C1,F,
+2026-12-12T12:51:47.382,10,Isobutane,C1,X,otomatis saat stop
+2026-12-12T12:51:47.382,10,Isobutane,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T12:59:28.107,11,HFC,N1,R,"jadwal #10; baseline TINGGI (iso 1420/18, HFC 289/47 ppm)"
+2026-12-12T12:59:31.166,11,HFC,N1,F,
+2026-12-12T13:00:28.333,11,HFC,N1,X,otomatis saat stop
+2026-12-12T13:00:28.333,11,HFC,N1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:02:34.914,12,LPG,C1,R,"jadwal #11; baseline TINGGI (iso 4107/18, HFC 575/47 ppm)"
+2026-12-12T13:02:36.954,12,LPG,C1,F,
+2026-12-12T13:03:35.165,12,LPG,C1,X,otomatis saat stop
+2026-12-12T13:03:35.165,12,LPG,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:08:14.033,13,LPG,C4,R,"jadwal #13; baseline TINGGI (iso 10949/18, HFC 1833/47 ppm)"
+2026-12-12T13:08:16.076,13,LPG,C4,F,
+2026-12-12T13:09:14.328,13,LPG,C4,X,otomatis saat stop
+2026-12-12T13:09:14.328,13,LPG,C4,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:15:43.535,14,Clean air,S2,R,"jadwal #14; baseline TINGGI (iso 80/18, HFC 268/47 ppm)"
+2026-12-12T13:15:46.597,14,Clean air,S2,F,
+2026-12-12T13:16:43.768,14,Clean air,S2,X,otomatis saat stop
+2026-12-12T13:16:43.768,14,Clean air,S2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:18:45.713,15,LPG,C2,R,"jadwal #15; baseline TINGGI (iso 205/18, HFC 233/47 ppm)"
+2026-12-12T13:18:49.787,15,LPG,C2,F,
+2026-12-12T13:19:45.916,15,LPG,C2,X,otomatis saat stop
+2026-12-12T13:19:45.916,15,LPG,C2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:24:03.018,16,Clean air,N1,R,"jadwal #17; baseline TINGGI (iso 225/18, HFC 316/47 ppm)"
+2026-12-12T13:24:06.077,16,Clean air,N1,F,
+2026-12-12T13:25:03.227,16,Clean air,N1,X,otomatis saat stop
+2026-12-12T13:25:03.227,16,Clean air,N1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:25:58.320,17,Isobutane,C2,R,"jadwal #18; baseline TINGGI (iso 221/18, HFC 302/47 ppm)"
+2026-12-12T13:26:00.859,17,Isobutane,C2,F,
+2026-12-12T13:26:58.527,17,Isobutane,C2,X,otomatis saat stop
+2026-12-12T13:26:58.527,17,Isobutane,C2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:33:41.939,18,HFC,C1,R,"jadwal #19; baseline TINGGI (iso 227/18, HFC 362/47 ppm)"
+2026-12-12T13:33:57.253,18,HFC,C1,F,
+2026-12-12T13:34:42.218,18,HFC,C1,X,otomatis saat stop
+2026-12-12T13:34:42.218,18,HFC,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:37:41.533,19,HFC,C4,R,"jadwal #20; baseline TINGGI (iso 251/18, HFC 289/47 ppm)"
+2026-12-12T13:37:50.217,19,HFC,C4,F,
+2026-12-12T13:38:41.832,19,HFC,C4,X,otomatis saat stop
+2026-12-12T13:38:41.832,19,HFC,C4,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:39:27.305,20,Isobutane,N1,R,"jadwal #21; baseline TINGGI (iso 251/18, HFC 294/47 ppm)"
+2026-12-12T13:39:43.145,20,Isobutane,N1,F,
+2026-12-12T13:40:27.618,20,Isobutane,N1,X,otomatis saat stop
+2026-12-12T13:40:27.618,20,Isobutane,N1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:45:03.060,21,HFC,S3,R,"jadwal #22; baseline TINGGI (iso 842/18, HFC 796/47 ppm)"
+2026-12-12T13:45:11.748,21,HFC,S3,F,
+2026-12-12T13:46:03.373,21,HFC,S3,X,otomatis saat stop
+2026-12-12T13:46:03.373,21,HFC,S3,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:52:50.183,22,Clean air,C1,R,"jadwal #24; baseline TINGGI (iso 215/18, HFC 358/47 ppm)"
+2026-12-12T13:52:56.307,22,Clean air,C1,F,
+2026-12-12T13:53:50.479,22,Clean air,C1,X,otomatis saat stop
+2026-12-12T13:53:50.479,22,Clean air,C1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:55:06.110,23,LPG,N1,R,"jadwal #25; baseline TINGGI (iso 211/18, HFC 337/47 ppm)"
+2026-12-12T13:55:20.409,23,LPG,N1,F,
+2026-12-12T13:56:06.412,23,LPG,N1,X,otomatis saat stop
+2026-12-12T13:56:06.412,23,LPG,N1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:56:35.026,24,LPG,N1,R,"jadwal #25; baseline TINGGI (iso 2431/18, HFC 2199/47 ppm)"
+2026-12-12T13:56:37.581,24,LPG,N1,F,
+2026-12-12T13:57:35.335,24,LPG,N1,X,otomatis saat stop
+2026-12-12T13:57:35.335,24,LPG,N1,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T13:59:41.547,25,Isobutane,S2,R,"jadwal #26; baseline TINGGI (iso 124/18, HFC 368/47 ppm)"
+2026-12-12T13:59:46.647,25,Isobutane,S2,F,
+2026-12-12T14:00:41.857,25,Isobutane,S2,X,otomatis saat stop
+2026-12-12T14:00:41.857,25,Isobutane,S2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T14:02:22.024,26,LPG,S3,R,"jadwal #27; baseline OK (iso 12/18, HFC 18/47 ppm)"
+2026-12-12T14:02:24.578,26,LPG,S3,F,
+2026-12-12T14:03:22.354,26,LPG,S3,X,otomatis saat stop
+2026-12-12T14:03:22.354,26,LPG,S3,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T14:03:51.988,27,Isobutane,S3,R,"jadwal #28; baseline OK (iso 12/18, HFC 18/47 ppm)"
+2026-12-12T14:03:56.589,27,Isobutane,S3,F,
+2026-12-12T14:04:52.316,27,Isobutane,S3,X,otomatis saat stop
+2026-12-12T14:04:52.316,27,Isobutane,S3,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T14:05:35.771,28,Clean air,S3,R,"jadwal #29; baseline OK (iso 12/18, HFC 18/47 ppm)"
+2026-12-12T14:05:38.318,28,Clean air,S3,F,
+2026-12-12T14:06:36.092,28,Clean air,S3,X,otomatis saat stop
+2026-12-12T14:06:36.092,28,Clean air,S3,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T14:07:49.193,29,Clean air,C2,R,"jadwal #30; baseline TINGGI (iso 450/18, HFC 686/47 ppm)"
+2026-12-12T14:07:58.386,29,Clean air,C2,F,
+2026-12-12T14:08:49.499,29,Clean air,C2,X,otomatis saat stop
+2026-12-12T14:08:49.500,29,Clean air,C2,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T14:09:47.253,30,Isobutane,C4,R,"jadwal #31; baseline TINGGI (iso 417/18, HFC 626/47 ppm)"
+2026-12-12T14:09:50.829,30,Isobutane,C4,F,
+2026-12-12T14:10:47.569,30,Isobutane,C4,X,otomatis saat stop
+2026-12-12T14:10:47.569,30,Isobutane,C4,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T14:11:17.214,31,Clean air,SEHAT,R,"jadwal #35; baseline TINGGI (iso 5999/18, HFC 6213/47 ppm)"
+2026-12-12T14:12:17.543,31,Clean air,SEHAT,E,otomatis 60s; frame kamera hilang: 0
+2026-12-12T14:12:39.930,32,HFC,C3,R,"jadwal #32; baseline TINGGI (iso 7369/18, HFC 5348/47 ppm)"
+2026-12-12T14:12:41.403,32,HFC,C3,F,
+2026-12-12T14:13:39.954,32,HFC,C3,X,otomatis saat stop
+2026-12-12T14:13:39.954,32,HFC,C3,E,otomatis 60s; frame kamera hilang: 4921
+2026-12-12T14:14:09.283,33,HFC,C3,R,"jadwal #32; baseline TINGGI (iso 1019/18, HFC 3136/47 ppm)"
+2026-12-12T14:14:10.175,33,HFC,C3,F,
+2026-12-12T14:15:09.303,33,HFC,C3,X,otomatis saat stop
+2026-12-12T14:15:09.303,33,HFC,C3,E,otomatis 60s; frame kamera hilang: 5264

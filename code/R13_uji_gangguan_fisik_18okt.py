@@ -21,9 +21,10 @@ need = ['predict_all', 'apply_norm', 'nrm_p', 'FUSION', 'raw_arrays_cal', 'thr_f
 miss = [k for k in need if k not in globals()]
 assert not miss, f"Jalankan dulu SEL R78 (dan prasyaratnya) di kernel ini. Belum ada: {miss}"
 SES_DIR = globals().get('SES_DIR', r'C:\1. Tukadi_ITS\3. FUSI DATA\1. Data_R6_GangguanFisik\2026-10-18_S1')
-R13_DIR = os.path.join(OUT_DIR, 'riset_lanjutan_R13'); os.makedirs(R13_DIR, exist_ok=True)
+R13_DIR = os.path.join(OUT_DIR, globals().get('R13_SUB', 'riset_lanjutan_R13')); os.makedirs(R13_DIR, exist_ok=True)
 CODE_DESC = {'SEHAT': 'healthy', 'C1': 'lens half covered (cardboard, left half)', 'C2': 'lens fully covered',
-             'C4': 'thin plastic film on the lens', 'N1': 'fan blowing on sensor board'}
+             'C4': 'thin plastic film on the lens', 'N1': 'fan blowing on sensor board',
+             'C3': 'camera USB unplugged', 'S2': 'MQ-2 cable unplugged', 'S3': 'sensor module power removed'}
 
 def npy_time(p):
     m = re.search(r'_(\d{8})_(\d{6})_(\d+)\.npy$', os.path.basename(p))

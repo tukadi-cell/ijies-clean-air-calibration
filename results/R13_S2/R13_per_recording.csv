@@ -1,0 +1,181 @@
+config,policy,recording,class,fault code,fault,frames,Fusion argmax accuracy (%),Fusion argmax missed leaks,"Accuracy, escalated = wrong (%)",Missed leaks,False alarms,Flam→nonflam,Nonflam→flam,Escalated (%),Maintenance alerts (%),Hazard alarm or escalation (%),Camera flag (%),Sensor flag (%),Consistency flag (%)
+A,DM v3 (IF paper),2,LPG,SEHAT,healthy,118,0.0,0,0.0,0,0,50,0,22.03,77.97,100.0,22.03,100.0,0.0
+A,DM v3 (IF paper),3,HFC,SEHAT,healthy,118,0.0,0,63.56,0,0,0,27,13.56,86.44,100.0,13.56,100.0,0.0
+A,DM v3 (IF paper),4,Clean air,SEHAT,healthy,118,0.0,0,0.0,0,106,0,0,10.17,89.83,100.0,10.17,100.0,0.0
+A,DM v3 (IF paper),5,Isobutane,SEHAT,healthy,118,5.08,0,0.0,0,0,10,0,16.95,83.05,100.0,16.95,100.0,0.0
+A,DM v3 (IF paper),6,LPG,S2,MQ-2 cable unplugged,118,0.0,0,0.0,0,0,0,0,98.31,1.69,100.0,98.31,100.0,55.08
+A,DM v3 (IF paper),7,Clean air,C4,thin plastic film on the lens,118,0.0,0,0.0,0,31,0,0,73.73,26.27,100.0,73.73,100.0,0.0
+A,DM v3 (IF paper),8,HFC,C2,lens fully covered,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),9,HFC,S2,MQ-2 cable unplugged,118,0.85,0,0.0,0,0,0,6,94.92,5.08,100.0,94.92,100.0,100.0
+A,DM v3 (IF paper),10,Isobutane,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+A,DM v3 (IF paper),11,HFC,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,6,94.92,5.08,100.0,94.92,100.0,26.27
+A,DM v3 (IF paper),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,27.97
+A,DM v3 (IF paper),13,LPG,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),14,Clean air,S2,MQ-2 cable unplugged,118,8.47,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,5.93
+A,DM v3 (IF paper),15,LPG,C2,lens fully covered,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),16,Clean air,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,99.15
+A,DM v3 (IF paper),17,Isobutane,C2,lens fully covered,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),18,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,72,38.98,61.02,100.0,100.0,38.98,100.0
+A,DM v3 (IF paper),19,HFC,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,96.61
+A,DM v3 (IF paper),20,Isobutane,N1,fan blowing on sensor board,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),21,HFC,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),22,Clean air,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),23,LPG,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),24,LPG,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),25,Isobutane,S2,MQ-2 cable unplugged,118,62.71,44,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,63.56
+A,DM v3 (IF paper),26,LPG,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),27,Isobutane,S3,sensor module power removed,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),28,Clean air,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF paper),29,Clean air,C2,lens fully covered,118,0.0,0,0.0,0,30,0,0,74.58,25.42,100.0,100.0,74.58,100.0
+A,DM v3 (IF paper),30,Isobutane,C4,thin plastic film on the lens,118,100.0,0,10.17,0,0,0,0,67.8,32.2,100.0,100.0,67.8,100.0
+A,DM v3 (IF paper),31,Clean air,SEHAT,healthy,118,0.0,0,0.0,0,26,0,0,77.97,22.03,100.0,100.0,77.97,100.0
+A,DM v3 (IF+MD+FA),2,LPG,SEHAT,healthy,118,100.0,0,0.0,0,0,50,0,22.03,77.97,100.0,22.03,100.0,0.0
+A,DM v3 (IF+MD+FA),3,HFC,SEHAT,healthy,118,0.0,0,63.56,0,0,0,27,13.56,86.44,100.0,13.56,100.0,0.0
+A,DM v3 (IF+MD+FA),4,Clean air,SEHAT,healthy,118,0.0,0,0.0,0,106,0,0,10.17,89.83,100.0,10.17,100.0,0.0
+A,DM v3 (IF+MD+FA),5,Isobutane,SEHAT,healthy,118,0.0,0,0.0,0,0,10,0,16.95,83.05,100.0,16.95,100.0,0.0
+A,DM v3 (IF+MD+FA),6,LPG,S2,MQ-2 cable unplugged,118,92.37,0,0.0,0,0,0,0,98.31,1.69,100.0,98.31,100.0,55.08
+A,DM v3 (IF+MD+FA),7,Clean air,C4,thin plastic film on the lens,118,0.0,0,0.0,0,31,0,0,73.73,26.27,100.0,73.73,100.0,0.0
+A,DM v3 (IF+MD+FA),8,HFC,C2,lens fully covered,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),9,HFC,S2,MQ-2 cable unplugged,118,0.0,0,0.0,0,0,0,6,94.92,5.08,100.0,94.92,100.0,100.0
+A,DM v3 (IF+MD+FA),10,Isobutane,C1,"lens half covered (cardboard, left half)",118,3.39,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+A,DM v3 (IF+MD+FA),11,HFC,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,6,94.92,5.08,100.0,94.92,100.0,26.27
+A,DM v3 (IF+MD+FA),12,LPG,C1,"lens half covered (cardboard, left half)",118,52.54,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,27.97
+A,DM v3 (IF+MD+FA),13,LPG,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),14,Clean air,S2,MQ-2 cable unplugged,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,5.93
+A,DM v3 (IF+MD+FA),15,LPG,C2,lens fully covered,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),16,Clean air,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,99.15
+A,DM v3 (IF+MD+FA),17,Isobutane,C2,lens fully covered,118,88.14,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),18,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,72,38.98,61.02,100.0,100.0,38.98,100.0
+A,DM v3 (IF+MD+FA),19,HFC,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,96.61
+A,DM v3 (IF+MD+FA),20,Isobutane,N1,fan blowing on sensor board,118,98.31,2,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),21,HFC,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),22,Clean air,C1,"lens half covered (cardboard, left half)",118,19.49,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),23,LPG,N1,fan blowing on sensor board,118,0.0,107,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),24,LPG,N1,fan blowing on sensor board,118,0.0,58,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),25,Isobutane,S2,MQ-2 cable unplugged,118,63.56,43,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,63.56
+A,DM v3 (IF+MD+FA),26,LPG,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),27,Isobutane,S3,sensor module power removed,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),28,Clean air,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+A,DM v3 (IF+MD+FA),29,Clean air,C2,lens fully covered,118,76.27,0,0.0,0,30,0,0,74.58,25.42,100.0,100.0,74.58,100.0
+A,DM v3 (IF+MD+FA),30,Isobutane,C4,thin plastic film on the lens,118,100.0,0,10.17,0,0,0,0,67.8,32.2,100.0,100.0,67.8,100.0
+A,DM v3 (IF+MD+FA),31,Clean air,SEHAT,healthy,118,16.95,0,0.0,0,26,0,0,77.97,22.03,100.0,100.0,77.97,100.0
+S+B,DM v3 (IF paper),2,LPG,SEHAT,healthy,118,0.0,0,0.0,0,0,62,0,0.0,100.0,100.0,0.0,100.0,0.0
+S+B,DM v3 (IF paper),3,HFC,SEHAT,healthy,118,0.0,0,0.0,0,0,0,118,0.0,0.0,100.0,0.0,0.0,0.0
+S+B,DM v3 (IF paper),4,Clean air,SEHAT,healthy,118,0.0,0,0.0,0,118,0,0,0.0,0.0,100.0,0.0,0.0,0.0
+S+B,DM v3 (IF paper),5,Isobutane,SEHAT,healthy,118,5.08,0,0.0,0,0,3,0,0.0,76.27,100.0,0.0,76.27,0.0
+S+B,DM v3 (IF paper),6,LPG,S2,MQ-2 cable unplugged,118,0.0,0,14.41,0,0,0,0,13.56,86.44,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),7,Clean air,C4,thin plastic film on the lens,118,0.0,0,0.0,0,118,0,0,0.0,62.71,100.0,62.71,0.0,11.86
+S+B,DM v3 (IF paper),8,HFC,C2,lens fully covered,118,0.0,0,0.0,0,0,0,118,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),9,HFC,S2,MQ-2 cable unplugged,118,0.85,0,0.0,0,0,0,9,92.37,0.0,100.0,92.37,0.0,100.0
+S+B,DM v3 (IF paper),10,Isobutane,C1,"lens half covered (cardboard, left half)",118,100.0,0,40.68,0,0,0,0,59.32,40.68,100.0,100.0,59.32,0.0
+S+B,DM v3 (IF paper),11,HFC,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,118,0.0,96.61,100.0,96.61,0.0,98.31
+S+B,DM v3 (IF paper),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,0,2.54,0,0,0,0,18.64,81.36,100.0,100.0,18.64,66.1
+S+B,DM v3 (IF paper),13,LPG,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,30.51,69.49,100.0,100.0,30.51,100.0
+S+B,DM v3 (IF paper),14,Clean air,S2,MQ-2 cable unplugged,118,8.47,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),15,LPG,C2,lens fully covered,118,0.0,0,36.44,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),16,Clean air,N1,fan blowing on sensor board,118,0.0,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),17,Isobutane,C2,lens fully covered,118,100.0,0,63.56,0,0,0,0,22.88,77.12,100.0,100.0,22.88,100.0
+S+B,DM v3 (IF paper),18,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,118,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),19,HFC,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,118,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),20,Isobutane,N1,fan blowing on sensor board,118,100.0,0,0.0,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),21,HFC,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF paper),22,Clean air,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),23,LPG,N1,fan blowing on sensor board,118,0.0,0,100.0,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),24,LPG,N1,fan blowing on sensor board,118,0.0,0,36.44,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),25,Isobutane,S2,MQ-2 cable unplugged,118,62.71,44,18.64,0,0,0,0,81.36,18.64,100.0,100.0,44.07,100.0
+S+B,DM v3 (IF paper),26,LPG,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF paper),27,Isobutane,S3,sensor module power removed,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF paper),28,Clean air,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF paper),29,Clean air,C2,lens fully covered,118,0.0,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),30,Isobutane,C4,thin plastic film on the lens,118,100.0,0,74.58,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF paper),31,Clean air,SEHAT,healthy,118,0.0,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),2,LPG,SEHAT,healthy,118,100.0,0,0.0,0,0,62,0,0.0,100.0,100.0,0.0,100.0,0.0
+S+B,DM v3 (IF+MD+FA),3,HFC,SEHAT,healthy,118,0.0,0,0.0,0,0,0,118,0.0,0.0,100.0,0.0,0.0,0.0
+S+B,DM v3 (IF+MD+FA),4,Clean air,SEHAT,healthy,118,0.0,0,0.0,0,118,0,0,0.0,0.0,100.0,0.0,0.0,0.0
+S+B,DM v3 (IF+MD+FA),5,Isobutane,SEHAT,healthy,118,0.0,0,0.0,0,0,3,0,0.0,76.27,100.0,0.0,76.27,0.0
+S+B,DM v3 (IF+MD+FA),6,LPG,S2,MQ-2 cable unplugged,118,92.37,0,14.41,0,0,0,0,13.56,86.44,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),7,Clean air,C4,thin plastic film on the lens,118,0.0,0,0.0,0,118,0,0,0.0,62.71,100.0,62.71,0.0,11.86
+S+B,DM v3 (IF+MD+FA),8,HFC,C2,lens fully covered,118,0.0,118,0.0,0,0,0,118,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),9,HFC,S2,MQ-2 cable unplugged,118,0.0,0,0.0,0,0,0,9,92.37,0.0,100.0,92.37,0.0,100.0
+S+B,DM v3 (IF+MD+FA),10,Isobutane,C1,"lens half covered (cardboard, left half)",118,3.39,0,40.68,0,0,0,0,59.32,40.68,100.0,100.0,59.32,0.0
+S+B,DM v3 (IF+MD+FA),11,HFC,N1,fan blowing on sensor board,118,0.0,0,0.0,0,0,0,118,0.0,96.61,100.0,96.61,0.0,98.31
+S+B,DM v3 (IF+MD+FA),12,LPG,C1,"lens half covered (cardboard, left half)",118,52.54,0,2.54,0,0,0,0,18.64,81.36,100.0,100.0,18.64,66.1
+S+B,DM v3 (IF+MD+FA),13,LPG,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,0,30.51,69.49,100.0,100.0,30.51,100.0
+S+B,DM v3 (IF+MD+FA),14,Clean air,S2,MQ-2 cable unplugged,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),15,LPG,C2,lens fully covered,118,0.0,0,36.44,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),16,Clean air,N1,fan blowing on sensor board,118,0.0,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),17,Isobutane,C2,lens fully covered,118,88.14,0,63.56,0,0,0,0,22.88,77.12,100.0,100.0,22.88,100.0
+S+B,DM v3 (IF+MD+FA),18,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,0,0.0,0,0,0,118,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),19,HFC,C4,thin plastic film on the lens,118,0.0,0,0.0,0,0,0,118,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),20,Isobutane,N1,fan blowing on sensor board,118,98.31,2,0.0,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),21,HFC,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF+MD+FA),22,Clean air,C1,"lens half covered (cardboard, left half)",118,19.49,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),23,LPG,N1,fan blowing on sensor board,118,0.0,107,100.0,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),24,LPG,N1,fan blowing on sensor board,118,0.0,58,36.44,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),25,Isobutane,S2,MQ-2 cable unplugged,118,63.56,43,18.64,0,0,0,0,81.36,18.64,100.0,100.0,44.07,100.0
+S+B,DM v3 (IF+MD+FA),26,LPG,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF+MD+FA),27,Isobutane,S3,sensor module power removed,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF+MD+FA),28,Clean air,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+B,DM v3 (IF+MD+FA),29,Clean air,C2,lens fully covered,118,76.27,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),30,Isobutane,C4,thin plastic film on the lens,118,100.0,0,74.58,0,0,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+B,DM v3 (IF+MD+FA),31,Clean air,SEHAT,healthy,118,16.95,0,0.0,0,118,0,0,0.0,100.0,100.0,100.0,0.0,100.0
+S+D,DM v3 (IF paper),2,LPG,SEHAT,healthy,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,3.39,100.0,100.0
+S+D,DM v3 (IF paper),3,HFC,SEHAT,healthy,118,0.0,118,0.0,75,0,0,0,36.44,63.56,36.44,20.34,100.0,22.88
+S+D,DM v3 (IF paper),4,Clean air,SEHAT,healthy,118,100.0,0,66.1,0,2,0,0,32.2,67.8,33.9,24.58,100.0,11.86
+S+D,DM v3 (IF paper),5,Isobutane,SEHAT,healthy,118,66.1,39,55.93,0,0,0,0,44.07,55.93,100.0,44.07,100.0,38.98
+S+D,DM v3 (IF paper),6,LPG,S2,MQ-2 cable unplugged,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,37.29
+S+D,DM v3 (IF paper),7,Clean air,C4,thin plastic film on the lens,118,100.0,0,7.63,0,0,0,0,92.37,7.63,92.37,92.37,100.0,0.0
+S+D,DM v3 (IF paper),8,HFC,C2,lens fully covered,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),9,HFC,S2,MQ-2 cable unplugged,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),10,Isobutane,C1,"lens half covered (cardboard, left half)",118,89.83,12,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,97.46
+S+D,DM v3 (IF paper),11,HFC,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,48,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,86.44
+S+D,DM v3 (IF paper),13,LPG,C4,thin plastic film on the lens,118,0.0,21,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,94.07
+S+D,DM v3 (IF paper),14,Clean air,S2,MQ-2 cable unplugged,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),15,LPG,C2,lens fully covered,118,0.0,103,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,69.49
+S+D,DM v3 (IF paper),16,Clean air,N1,fan blowing on sensor board,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),17,Isobutane,C2,lens fully covered,118,82.2,21,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,84.75
+S+D,DM v3 (IF paper),18,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),19,HFC,C4,thin plastic film on the lens,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),20,Isobutane,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),21,HFC,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF paper),22,Clean air,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),23,LPG,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),24,LPG,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),25,Isobutane,S2,MQ-2 cable unplugged,118,48.31,61,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,51.69
+S+D,DM v3 (IF paper),26,LPG,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF paper),27,Isobutane,S3,sensor module power removed,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF paper),28,Clean air,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF paper),29,Clean air,C2,lens fully covered,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF paper),30,Isobutane,C4,thin plastic film on the lens,118,72.88,32,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,74.58
+S+D,DM v3 (IF paper),31,Clean air,SEHAT,healthy,118,11.86,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF+MD+FA),2,LPG,SEHAT,healthy,118,0.0,3,0.0,0,0,0,0,100.0,0.0,100.0,3.39,100.0,100.0
+S+D,DM v3 (IF+MD+FA),3,HFC,SEHAT,healthy,118,4.24,14,0.0,75,0,0,0,36.44,63.56,36.44,20.34,100.0,22.88
+S+D,DM v3 (IF+MD+FA),4,Clean air,SEHAT,healthy,118,84.75,0,66.1,0,2,0,0,32.2,67.8,33.9,24.58,100.0,11.86
+S+D,DM v3 (IF+MD+FA),5,Isobutane,SEHAT,healthy,118,8.47,0,55.93,0,0,0,0,44.07,55.93,100.0,44.07,100.0,38.98
+S+D,DM v3 (IF+MD+FA),6,LPG,S2,MQ-2 cable unplugged,118,0.0,114,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,37.29
+S+D,DM v3 (IF+MD+FA),7,Clean air,C4,thin plastic film on the lens,118,35.59,0,7.63,0,0,0,0,92.37,7.63,92.37,92.37,100.0,0.0
+S+D,DM v3 (IF+MD+FA),8,HFC,C2,lens fully covered,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),9,HFC,S2,MQ-2 cable unplugged,118,0.0,107,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),10,Isobutane,C1,"lens half covered (cardboard, left half)",118,27.97,85,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,97.46
+S+D,DM v3 (IF+MD+FA),11,HFC,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),12,LPG,C1,"lens half covered (cardboard, left half)",118,0.0,112,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,86.44
+S+D,DM v3 (IF+MD+FA),13,LPG,C4,thin plastic film on the lens,118,0.0,63,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,94.07
+S+D,DM v3 (IF+MD+FA),14,Clean air,S2,MQ-2 cable unplugged,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),15,LPG,C2,lens fully covered,118,0.0,111,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,69.49
+S+D,DM v3 (IF+MD+FA),16,Clean air,N1,fan blowing on sensor board,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),17,Isobutane,C2,lens fully covered,118,72.88,32,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,84.75
+S+D,DM v3 (IF+MD+FA),18,HFC,C1,"lens half covered (cardboard, left half)",118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),19,HFC,C4,thin plastic film on the lens,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),20,Isobutane,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),21,HFC,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF+MD+FA),22,Clean air,C1,"lens half covered (cardboard, left half)",118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),23,LPG,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),24,LPG,N1,fan blowing on sensor board,118,0.0,118,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),25,Isobutane,S2,MQ-2 cable unplugged,118,42.37,68,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,51.69
+S+D,DM v3 (IF+MD+FA),26,LPG,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF+MD+FA),27,Isobutane,S3,sensor module power removed,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF+MD+FA),28,Clean air,S3,sensor module power removed,118,0.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0
+S+D,DM v3 (IF+MD+FA),29,Clean air,C2,lens fully covered,118,100.0,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,0.0
+S+D,DM v3 (IF+MD+FA),30,Isobutane,C4,thin plastic film on the lens,118,72.88,32,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,74.58
+S+D,DM v3 (IF+MD+FA),31,Clean air,SEHAT,healthy,118,67.8,0,0.0,0,0,0,0,100.0,0.0,100.0,100.0,100.0,100.0

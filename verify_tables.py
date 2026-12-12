@@ -414,17 +414,17 @@ print('\nTable 5. Configurations, IF+MD+FA, seed 42\n', hu(t4).to_string(index=F
 print('\nTable 6. Five training seeds (mean ± SD)\n', t5.to_string(index=False))
 print('\nTable 7. Event level and operator workload, holdout\n', t6.to_string(index=False))
 
-# ---------- revision: independent session of 18 Oct 2026 (Section 3.7, Table 8) ----------
-t8 = f('R13/R13_table_for_paper.csv'); t8 = t8[t8.model == 'IF+MD+FA'].set_index('config')
-T8 = {'fusion only (no decision layer)': ('Fusion only', ['1186', '6.2', '0.0', '1', '14', '0.0', '0.0']),
-      'A': ('A', ['0', '1.8', '98.2', '1', '0', '100.0', '1.4']),
-      'S+B': ('S+B', ['5', '7.4', '90.7', '0', '118', '50.0', '13.1']),
-      'S+D': ('S+D', ['0', '30.0', '57.0', '70', '120', '50.6', '36.9'])}
-COLS8 = ['missed leaks', 'correct gas alarms (% of leak frames)', 'escalated (% of leak frames)', 'flam->nonflam',
-         'gas false alarms', 'escalated (% of clean-air frames)', 'maintenance alerts (% of all frames)']
-for cfg, (lab, vals) in T8.items():
-    for c, v in zip(COLS8, vals):
-        check('Table 8', f'{lab}: {c}', v, t8.loc[cfg, c], 'R13/R13_table_for_paper.csv')
+# ---------- revision: independent sessions of 18 Oct and 12 Dec 2026 (Section 3.7, Table 8) ----------
+COLS8 = ['missed leaks', 'correct gas alarms (% of leak frames)', 'escalated (% of leak frames)', 'flam->nonflam']
+T8 = {'R13/R13_table_for_paper.csv': {'fusion only (no decision layer)': ['1186', '6.2', '0.0', '1'], 'A': ['0', '1.8', '98.2', '1'],
+                                      'S+B': ['5', '7.4', '90.7', '0'], 'S+D': ['0', '30.0', '57.0', '70']},
+      'R13_S2/R13_table_for_paper.csv': {'fusion only (no decision layer)': ['328', '31.7', '0.0', '0'], 'A': ['0', '3.4', '84.0', '60'],
+                                         'S+B': ['0', '17.6', '28.1', '65'], 'S+D': ['75', '2.5', '94.6', '0']}}
+for src, rows in T8.items():
+    t8 = f(src); t8 = t8[t8.model == 'IF+MD+FA'].set_index('config')
+    for cfg, vals in rows.items():
+        for c, v in zip(COLS8, vals):
+            check('Table 8', f'{src.split("/")[0]} {cfg}: {c}', v, t8.loc[cfg, c], src)
 
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()

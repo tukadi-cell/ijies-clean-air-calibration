@@ -1,0 +1,9 @@
+model,config,leak frames,missed leaks,correct gas alarms (% of leak frames),any gas alarm (% of leak frames),escalated (% of leak frames),flam->nonflam,clean-air frames,gas false alarms,clean air correct (%),escalated (% of clean-air frames),maintenance alerts (% of all frames)
+IF+MD+FA,fusion only (no decision layer),2596,328,31.74,87.37,0.0,0,944,811,14.09,0.0,0.0
+IF+MD+FA,A,2596,0,3.35,16.02,83.98,60,944,193,0.0,79.56,17.2
+IF+MD+FA,S+B,2596,0,17.6,71.88,28.12,65,944,708,0.0,25.0,63.64
+IF+MD+FA,S+D,2596,75,2.54,2.54,94.57,0,944,2,9.22,90.57,6.5
+IF paper,fusion only (no decision layer),2596,44,25.85,98.31,0.0,0,944,934,1.06,0.0,0.0
+IF paper,A,2596,0,3.35,16.02,83.98,60,944,193,0.0,79.56,17.2
+IF paper,S+B,2596,0,17.6,71.88,28.12,65,944,708,0.0,25.0,63.64
+IF paper,S+D,2596,75,2.54,2.54,94.57,0,944,2,9.22,90.57,6.5
