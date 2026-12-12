@@ -1,0 +1,4 @@
+policy,"target missed leaks (S+B, nine faults)",threshold,healthy frames escalated (%)
+Confidence gate,1,0.846,8.286
+Disagreement gate,1,0.255,18.768
+DM v3 S+B,1,,5.878

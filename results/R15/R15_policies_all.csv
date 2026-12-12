@@ -1,0 +1,73 @@
+data,condition,policy,leak frames,missed leaks,correct gas alarms (% leak),escalated (% leak),flam->nonflam,nonflam->flam,clean-air frames,gas false alarms,escalated (% clean air),operator events (% frames)
+holdout,healthy,Fusion only,1062,0,99.91,0.0,0,1,350,0,0.0,0.0
+holdout,healthy,Either-modality alarm,1062,0,99.91,0.0,0,1,350,0,0.0,0.0
+holdout,healthy,Confidence gate,1062,0,96.61,3.39,0,0,350,0,13.43,5.88
+holdout,healthy,Disagreement gate,1062,0,92.18,7.72,0,1,350,0,0.0,5.81
+holdout,healthy,DM v3 A,1062,0,93.97,2.64,14,7,350,20,2.57,32.79
+holdout,healthy,DM v3 S+B,1062,0,98.68,0.94,0,1,350,0,20.86,44.26
+holdout,Sensor: all channels dead,Fusion only,1062,0,99.81,0.0,1,1,350,15,0.0,0.0
+holdout,Sensor: all channels dead,Either-modality alarm,1062,0,99.81,0.0,1,1,350,0,0.0,0.0
+holdout,Sensor: all channels dead,Confidence gate,1062,0,92.84,7.16,0,0,350,0,33.71,13.74
+holdout,Sensor: all channels dead,Disagreement gate,1062,0,0.0,100.0,0,0,350,15,0.0,75.21
+holdout,Sensor: all channels dead,DM v3 A,1062,0,93.22,4.52,13,11,350,18,5.14,100.0
+holdout,Sensor: all channels dead,DM v3 S+B,1062,0,98.02,1.22,0,8,350,0,13.14,100.0
+holdout,Sensor: drift,Fusion only,1062,0,99.34,0.0,0,7,350,85,0.0,0.0
+holdout,Sensor: drift,Either-modality alarm,1062,0,99.34,0.0,0,7,350,350,0.0,0.0
+holdout,Sensor: drift,Confidence gate,1062,0,95.01,4.99,0,0,350,7,75.14,22.38
+holdout,Sensor: drift,Disagreement gate,1062,0,99.34,0.0,0,7,350,9,97.43,24.15
+holdout,Sensor: drift,DM v3 A,1062,0,93.69,4.14,8,11,350,18,94.86,93.34
+holdout,Sensor: drift,DM v3 S+B,1062,0,98.02,1.22,0,8,350,0,100.0,99.72
+holdout,Sensor: noise,Fusion only,1062,0,99.25,0.0,0,8,350,42,0.0,0.0
+holdout,Sensor: noise,Either-modality alarm,1062,0,99.25,0.0,0,8,350,196,0.0,0.0
+holdout,Sensor: noise,Confidence gate,1062,0,91.62,8.29,0,1,350,5,63.71,22.03
+holdout,Sensor: noise,Disagreement gate,1062,0,95.29,3.95,0,8,350,17,25.43,9.28
+holdout,Sensor: noise,DM v3 A,1062,0,93.13,4.52,14,11,350,21,52.29,97.73
+holdout,Sensor: noise,DM v3 S+B,1062,0,98.02,1.22,0,8,350,0,95.43,100.0
+holdout,Sensor: MQ-2 (LPG) dead,Fusion only,1062,0,99.62,0.0,0,4,350,16,0.0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,Either-modality alarm,1062,0,99.62,0.0,0,4,350,0,0.0,0.0
+holdout,Sensor: MQ-2 (LPG) dead,Confidence gate,1062,0,95.57,4.43,0,0,350,0,38.86,12.96
+holdout,Sensor: MQ-2 (LPG) dead,Disagreement gate,1062,0,61.96,38.04,0,0,350,16,0.0,28.61
+holdout,Sensor: MQ-2 (LPG) dead,DM v3 A,1062,0,93.22,4.52,13,11,350,18,4.86,100.0
+holdout,Sensor: MQ-2 (LPG) dead,DM v3 S+B,1062,0,98.02,1.22,0,8,350,0,13.14,100.0
+holdout,Camera: occlusion,Fusion only,1062,215,28.44,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: occlusion,Either-modality alarm,1062,199,29.94,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: occlusion,Confidence gate,1062,69,1.22,86.63,0,0,350,0,0.0,65.16
+holdout,Camera: occlusion,Disagreement gate,1062,215,0.0,79.76,0,0,350,0,0.0,59.99
+holdout,Camera: occlusion,DM v3 A,1062,152,17.33,45.39,0,0,350,0,0.0,34.14
+holdout,Camera: occlusion,DM v3 S+B,1062,0,13.37,71.37,0,0,350,0,0.0,53.68
+holdout,Camera: global offset,Fusion only,1062,0,100.0,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: global offset,Either-modality alarm,1062,70,93.41,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: global offset,Confidence gate,1062,0,99.91,0.09,0,0,350,0,0.0,0.07
+holdout,Camera: global offset,Disagreement gate,1062,0,64.69,35.31,0,0,350,0,0.0,26.56
+holdout,Camera: global offset,DM v3 A,1062,16,37.85,15.25,0,0,350,0,0.0,73.65
+holdout,Camera: global offset,DM v3 S+B,1062,1,32.2,24.01,0,0,350,0,0.0,76.06
+holdout,Camera: blur,Fusion only,1062,0,99.44,0.0,6,0,350,0,0.0,0.0
+holdout,Camera: blur,Either-modality alarm,1062,0,99.44,0.0,6,0,350,0,0.0,0.0
+holdout,Camera: blur,Confidence gate,1062,0,90.4,9.51,1,0,350,0,0.0,7.15
+holdout,Camera: blur,Disagreement gate,1062,0,91.71,7.72,6,0,350,0,0.0,5.81
+holdout,Camera: blur,DM v3 A,1062,0,98.96,0.09,10,0,350,0,0.29,29.89
+holdout,Camera: blur,DM v3 S+B,1062,0,100.0,0.0,0,0,350,0,1.43,38.88
+holdout,Camera: dead pixels,Fusion only,1062,0,100.0,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: dead pixels,Either-modality alarm,1062,0,100.0,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: dead pixels,Confidence gate,1062,0,97.36,2.64,0,0,350,0,0.0,1.98
+holdout,Camera: dead pixels,Disagreement gate,1062,0,59.42,40.58,0,0,350,0,0.0,30.52
+holdout,Camera: dead pixels,DM v3 A,1062,0,27.97,54.24,0,0,350,0,0.0,71.67
+holdout,Camera: dead pixels,DM v3 S+B,1062,0,15.91,69.96,0,0,350,0,0.0,74.86
+holdout,Camera: dead,Fusion only,1062,215,28.44,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: dead,Either-modality alarm,1062,199,29.94,0.0,0,0,350,0,0.0,0.0
+holdout,Camera: dead,Confidence gate,1062,69,1.22,86.63,0,0,350,0,0.0,65.16
+holdout,Camera: dead,Disagreement gate,1062,215,0.0,79.76,0,0,350,0,0.0,59.99
+holdout,Camera: dead,DM v3 A,1062,152,17.33,45.39,0,0,350,0,0.0,34.14
+holdout,Camera: dead,DM v3 S+B,1062,0,13.37,71.37,0,0,350,0,0.0,53.68
+session 18 Oct,all recordings,Fusion only,1416,1202,5.86,0.0,0,4,472,15,0.0,0.0
+session 18 Oct,all recordings,Either-modality alarm,1416,0,34.32,0.0,5,340,472,472,0.0,0.0
+session 18 Oct,all recordings,Confidence gate,1416,983,3.81,26.62,0,0,472,8,7.2,21.77
+session 18 Oct,all recordings,Disagreement gate,1416,0,0.0,100.0,0,0,472,0,100.0,100.0
+session 18 Oct,all recordings,DM v3 A,1416,0,1.77,98.16,1,0,472,0,100.0,100.0
+session 18 Oct,all recordings,DM v3 S+B,1416,5,7.42,90.68,0,22,472,118,50.0,93.64
+session 12 Dec,all recordings,Fusion only,2596,344,31.82,0.0,0,708,944,837,0.0,0.0
+session 12 Dec,all recordings,Either-modality alarm,2596,50,31.66,0.0,0,826,944,826,0.0,0.0
+session 12 Dec,all recordings,Confidence gate,2596,131,28.81,19.03,0,608,944,417,55.83,28.84
+session 12 Dec,all recordings,Disagreement gate,2596,45,10.59,68.1,0,227,944,354,62.5,66.61
+session 12 Dec,all recordings,DM v3 A,2596,0,3.35,83.98,60,111,944,193,79.56,100.0
+session 12 Dec,all recordings,DM v3 S+B,2596,0,17.6,28.12,65,599,944,708,25.0,90.93

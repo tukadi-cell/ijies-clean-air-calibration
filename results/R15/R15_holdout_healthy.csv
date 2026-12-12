@@ -1,0 +1,7 @@
+policy,healthy: gas false alarms,healthy: escalated clean air (%),healthy: operator events (% frames),healthy: correct alarms (% leak)
+Fusion only,0,0.0,0.0,99.91
+Either-modality alarm,0,0.0,0.0,99.91
+Confidence gate,0,13.43,5.88,96.61
+Disagreement gate,0,0.0,5.81,92.18
+DM v3 A,20,2.57,32.79,93.97
+DM v3 S+B,0,20.86,44.26,98.68

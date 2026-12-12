@@ -426,6 +426,19 @@ for src, rows in T8.items():
         for c, v in zip(COLS8, vals):
             check('Table 8', f'{src.split("/")[0]} {cfg}: {c}', v, t8.loc[cfg, c], src)
 
+# ---------- revision: Table 9 (simple policies) ----------
+t9 = f('R15/R15_summary.csv'); t9 = t9.set_index(['data', 'policy'])
+T9 = {'Fusion only': ['430', '7', '1202', '0.0', '15', '344', '0.0'], 'Either-modality alarm': ['468', '7', '0', '0.0', '472', '50', '0.0'],
+      'Confidence gate': ['138', '1', '983', '26.6', '8', '131', '19.0'], 'Disagreement gate': ['430', '6', '0', '100.0', '0', '45', '68.1'],
+      'DM v3 A': ['320', '58', '0', '98.2', '0', '0', '84.0'], 'DM v3 S+B': ['1', '0', '5', '90.7', '118', '0', '28.1']}
+for pol, v in T9.items():
+    for (d_, c), val in zip([('holdout', 'missed leaks'), ('holdout', 'flam->nonflam'), ('session 18 Oct', 'missed leaks'), ('session 18 Oct', 'escalated (% leak)'),
+                             ('session 18 Oct', 'gas false alarms'), ('session 12 Dec', 'missed leaks'), ('session 12 Dec', 'escalated (% leak)')], v):
+        check('Table 9', f'{pol} {d_}: {c}', val, t9.loc[(d_, pol), c], 'R15/R15_summary.csv')
+b9 = f('R15/R15_burden_matched_safety.csv').set_index('policy')
+check('3.8', 'confidence gate healthy escalation at matched safety (%)', '8.29', b9.loc['Confidence gate', 'healthy frames escalated (%)'], 'R15/R15_burden_matched_safety.csv')
+check('3.8', 'disagreement gate healthy escalation at matched safety (%)', '18.77', b9.loc['Disagreement gate', 'healthy frames escalated (%)'], 'R15/R15_burden_matched_safety.csv')
+
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()
 with open(os.path.join(ROOT, 'CROSSCHECK.md'), 'w', encoding='utf-8') as fh:

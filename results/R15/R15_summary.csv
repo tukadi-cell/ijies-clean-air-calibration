@@ -1,0 +1,19 @@
+data,policy,leak frames,missed leaks,flam->nonflam,nonflam->flam,gas false alarms,correct gas alarms (% leak),escalated (% leak),escalated (% clean air),operator events (% frames)
+holdout,Fusion only,9558,430,7,20,158,,,,
+holdout,Either-modality alarm,9558,468,7,20,546,,,,
+holdout,Confidence gate,9558,138,1,1,12,,,,
+holdout,Disagreement gate,9558,430,6,15,57,,,,
+holdout,DM v3 A,9558,320,58,44,75,,,,
+holdout,DM v3 S+B,9558,1,0,32,0,,,,
+session 18 Oct,Fusion only,1416,1202,0,4,15,5.86,0.0,0.0,0.0
+session 18 Oct,Either-modality alarm,1416,0,5,340,472,34.32,0.0,0.0,0.0
+session 18 Oct,Confidence gate,1416,983,0,0,8,3.81,26.62,7.2,21.77
+session 18 Oct,Disagreement gate,1416,0,0,0,0,0.0,100.0,100.0,100.0
+session 18 Oct,DM v3 A,1416,0,1,0,0,1.77,98.16,100.0,100.0
+session 18 Oct,DM v3 S+B,1416,5,0,22,118,7.42,90.68,50.0,93.64
+session 12 Dec,Fusion only,2596,344,0,708,837,31.82,0.0,0.0,0.0
+session 12 Dec,Either-modality alarm,2596,50,0,826,826,31.66,0.0,0.0,0.0
+session 12 Dec,Confidence gate,2596,131,0,608,417,28.81,19.03,55.83,28.84
+session 12 Dec,Disagreement gate,2596,45,0,227,354,10.59,68.1,62.5,66.61
+session 12 Dec,DM v3 A,2596,0,60,111,193,3.35,83.98,79.56,100.0
+session 12 Dec,DM v3 S+B,2596,0,65,599,708,17.6,28.12,25.0,90.93
