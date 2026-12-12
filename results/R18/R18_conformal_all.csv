@@ -1,0 +1,49 @@
+data,condition,policy,leak frames,missed leaks,correct gas alarms (% leak),escalated (% leak),flam->nonflam,nonflam->flam,clean-air frames,gas false alarms,escalated (% clean air),operator events (% frames)
+holdout,healthy,CP (0.05),1062,0,93.88,6.12,0,0,350,0,24.57,10.69
+holdout,healthy,CP-hazard (0.05),1062,0,93.88,6.12,0,0,350,0,24.57,10.69
+holdout,healthy,CP (0.10),1062,0,86.82,13.18,0,0,350,0,46.86,21.53
+holdout,healthy,CP-hazard (0.10),1062,0,86.82,13.18,0,0,350,0,46.86,21.53
+holdout,Sensor: all channels dead,CP (0.05),1062,0,88.04,11.96,0,0,350,0,46.57,20.54
+holdout,Sensor: all channels dead,CP-hazard (0.05),1062,0,88.04,11.96,0,0,350,0,46.57,20.54
+holdout,Sensor: all channels dead,CP (0.10),1062,0,80.79,19.21,0,0,350,0,73.71,32.72
+holdout,Sensor: all channels dead,CP-hazard (0.10),1062,0,80.79,19.21,0,0,350,0,73.71,32.72
+holdout,Sensor: drift,CP (0.05),1062,0,92.0,8.0,0,0,350,1,87.14,27.62
+holdout,Sensor: drift,CP-hazard (0.05),1062,0,92.0,8.0,0,0,350,1,87.14,27.62
+holdout,Sensor: drift,CP (0.10),1062,0,87.01,12.99,0,0,350,0,100.0,34.56
+holdout,Sensor: drift,CP-hazard (0.10),1062,0,87.01,12.99,0,0,350,0,100.0,34.56
+holdout,Sensor: noise,CP (0.05),1062,0,85.4,14.6,0,0,350,4,79.14,30.59
+holdout,Sensor: noise,CP-hazard (0.05),1062,0,85.4,14.6,0,0,350,4,79.14,30.59
+holdout,Sensor: noise,CP (0.10),1062,0,78.34,21.66,0,0,350,1,93.14,39.38
+holdout,Sensor: noise,CP-hazard (0.10),1062,0,78.34,21.66,0,0,350,1,93.14,39.38
+holdout,Sensor: MQ-2 (LPG) dead,CP (0.05),1062,0,92.75,7.25,0,0,350,0,50.57,17.99
+holdout,Sensor: MQ-2 (LPG) dead,CP-hazard (0.05),1062,0,92.75,7.25,0,0,350,0,50.57,17.99
+holdout,Sensor: MQ-2 (LPG) dead,CP (0.10),1062,0,85.5,14.5,0,0,350,0,80.0,30.74
+holdout,Sensor: MQ-2 (LPG) dead,CP-hazard (0.10),1062,0,85.5,14.5,0,0,350,0,80.0,30.74
+holdout,Camera: occlusion,CP (0.05),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+holdout,Camera: occlusion,CP-hazard (0.05),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+holdout,Camera: occlusion,CP (0.10),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+holdout,Camera: occlusion,CP-hazard (0.10),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+holdout,Camera: global offset,CP (0.05),1062,0,97.08,2.92,0,0,350,0,0.0,2.2
+holdout,Camera: global offset,CP-hazard (0.05),1062,0,97.08,2.92,0,0,350,0,0.0,2.2
+holdout,Camera: global offset,CP (0.10),1062,0,63.09,36.91,0,0,350,0,57.14,41.93
+holdout,Camera: global offset,CP-hazard (0.10),1062,0,63.09,36.91,0,0,350,0,57.14,41.93
+holdout,Camera: blur,CP (0.05),1062,0,86.44,13.47,1,0,350,0,0.0,10.13
+holdout,Camera: blur,CP-hazard (0.05),1062,0,86.44,13.47,1,0,350,0,0.0,10.13
+holdout,Camera: blur,CP (0.10),1062,0,74.11,25.89,0,0,350,0,8.86,21.67
+holdout,Camera: blur,CP-hazard (0.10),1062,0,74.11,25.89,0,0,350,0,8.86,21.67
+holdout,Camera: dead pixels,CP (0.05),1062,0,94.63,5.37,0,0,350,0,0.0,4.04
+holdout,Camera: dead pixels,CP-hazard (0.05),1062,0,94.63,5.37,0,0,350,0,0.0,4.04
+holdout,Camera: dead pixels,CP (0.10),1062,0,71.09,28.91,0,0,350,0,3.14,22.52
+holdout,Camera: dead pixels,CP-hazard (0.10),1062,0,71.09,28.91,0,0,350,0,3.14,22.52
+holdout,Camera: dead,CP (0.05),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+holdout,Camera: dead,CP-hazard (0.05),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+holdout,Camera: dead,CP (0.10),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+holdout,Camera: dead,CP-hazard (0.10),1062,0,0.0,100.0,0,0,350,0,100.0,100.0
+session 18 Oct,all recordings,CP (0.05),1416,881,3.11,34.68,0,0,472,6,9.53,28.39
+session 18 Oct,all recordings,CP-hazard (0.05),1416,881,3.11,34.68,0,0,472,6,9.53,28.39
+session 18 Oct,all recordings,CP (0.10),1416,541,0.56,61.23,0,0,472,1,47.88,57.89
+session 18 Oct,all recordings,CP-hazard (0.10),1416,541,0.56,61.23,0,0,472,1,47.88,57.89
+session 12 Dec,all recordings,CP (0.05),2596,43,24.42,30.93,0,532,944,392,58.47,38.28
+session 12 Dec,all recordings,CP-hazard (0.05),2596,43,24.42,30.93,0,532,944,392,58.47,38.28
+session 12 Dec,all recordings,CP (0.10),2596,0,15.14,49.19,0,413,944,354,62.5,52.74
+session 12 Dec,all recordings,CP-hazard (0.10),2596,0,15.14,49.19,0,413,944,354,62.5,52.74

@@ -1,0 +1,13 @@
+data,policy,leak frames,missed leaks,flam->nonflam,gas false alarms,correct gas alarms (% leak),escalated (% leak)
+holdout,CP (0.05),9558,0,1,5,,
+holdout,CP-hazard (0.05),9558,0,1,5,,
+holdout,CP (0.10),9558,0,0,1,,
+holdout,CP-hazard (0.10),9558,0,0,1,,
+session 18 Oct,CP (0.05),1416,881,0,6,3.11,34.68
+session 18 Oct,CP-hazard (0.05),1416,881,0,6,3.11,34.68
+session 18 Oct,CP (0.10),1416,541,0,1,0.56,61.23
+session 18 Oct,CP-hazard (0.10),1416,541,0,1,0.56,61.23
+session 12 Dec,CP (0.05),2596,43,0,392,24.42,30.93
+session 12 Dec,CP-hazard (0.05),2596,43,0,392,24.42,30.93
+session 12 Dec,CP (0.10),2596,0,0,354,15.14,49.19
+session 12 Dec,CP-hazard (0.10),2596,0,0,354,15.14,49.19

@@ -459,6 +459,13 @@ wn = f('R17/R17_cost_sensitivity_wins.csv').set_index('data')
 for d_, v in [('holdout', '108'), ('session 18 Oct', '29'), ('session 12 Dec', '42')]:
     check('3.8', f'cost grid: S+B lowest cost, {d_}', v, wn.loc[d_, 'S+B'], 'R17/R17_cost_sensitivity_wins.csv')
 
+# ---------- revision: conformal comparator (Table 9, row CP) ----------
+c18 = f('R18/R18_summary.csv').set_index(['data', 'policy']); h18 = f('R18/R18_holdout_healthy.csv').set_index('policy')
+for (d_, c, v) in [('holdout', 'missed leaks', '0'), ('holdout', 'flam->nonflam', '1'), ('session 18 Oct', 'missed leaks', '881'), ('session 18 Oct', 'escalated (% leak)', '34.7'),
+                   ('session 18 Oct', 'gas false alarms', '6'), ('session 12 Dec', 'missed leaks', '43'), ('session 12 Dec', 'escalated (% leak)', '30.9')]:
+    check('Table 9', f'CP (0.05) {d_}: {c}', v, c18.loc[(d_, 'CP (0.05)'), c], 'R18/R18_summary.csv')
+check('Table 9', 'CP (0.05) healthy holdout escalated (%)', '10.69', h18.loc['CP (0.05)', 'healthy holdout escalated (%)'], 'R18/R18_holdout_healthy.csv')
+
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()
 with open(os.path.join(ROOT, 'CROSSCHECK.md'), 'w', encoding='utf-8') as fh:
