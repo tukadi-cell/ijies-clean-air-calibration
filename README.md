@@ -24,9 +24,9 @@ python verify_tables.py
 `verify_tables.py` needs only the files in `results/` (no dataset, no GPU, no training). It
 
 1. rebuilds Tables 2-7 of the manuscript from the result files and prints them, and
-2. compares **499 reported quantities** (every cell of Tables 2-8 and every number in the abstract, Sections 2.6-3.8 and the conclusion of the revised manuscript) with the value in the result file, rounded to the decimals printed in the manuscript,
+2. compares **589 reported quantities** (every cell of Tables 2-9 and every number in the abstract, Sections 2.6-3.9 and the conclusion of the revised manuscript) with the value in the result file, rounded to the decimals printed in the manuscript,
 
-and writes the outcome, with the source file of each number, to [`CROSSCHECK.md`](CROSSCHECK.md). Current result: **498 OK, 0 mismatch, 1 not in the exported files** (the healthy internal flag rates in Section 3.2, which need the frame-level detector scores and are printed by `code/R4d_final_degraded_mode.py`). The exit code is 0 only when nothing mismatches, so the check can also run in CI.
+and writes the outcome, with the source file of each number, to [`CROSSCHECK.md`](CROSSCHECK.md). Current result: **588 OK, 0 mismatch, 1 not in the exported files** (the healthy internal flag rates in Section 3.2, which need the frame-level detector scores and are printed by `code/R4d_final_degraded_mode.py`). The exit code is 0 only when nothing mismatches, so the check can also run in CI.
 
 ## How the cells are run
 
@@ -45,8 +45,13 @@ The cells are Jupyter cells that share one kernel. Run them in this order:
 11. `R10_ketidakpastian.py`, `R10b_ketidakpastian_unseen.py` — uncertainty-based gating (Table 2, Section 3.2).
 12. `R11_rekaman_bootstrap_beban.py` — event-level detection and operator workload with recording-level bootstrap (Table 7).
 13. `R12_kestabilan_kalibrasi.py` — stability of the calibration (window length, block bootstrap, another day).
-14. `R13_uji_gangguan_fisik_18okt.py`, `R13b_ringkasan_naskah.py`, `R13c_sensitivitas_ambang_terpilih.py` — frozen pipeline on the independent session of 18 Oct 2026 with physical faults (Section 3.7, Table 8) and indicator flag rates at the selected thresholds (Section 3.2). Set `SES_DIR` to the session folder before running.
+14. `R13_uji_gangguan_fisik_18okt.py`, `R13b_ringkasan_naskah.py`, `R13c_sensitivitas_ambang_terpilih.py` — frozen pipeline on the additional sessions of 18 Oct and 12 Dec 2026 with physical faults (Section 3.7, Table 8) and indicator flag rates at the selected thresholds (Section 3.2). Set `SES_DIR` to the session folder and `R13_SUB` to the output subfolder (`R13`, `R13_S2`) before running.
 15. `R14_paket_reproduksi.py` — reproduction package: fault draws (hashes and masks) and per-frame decisions.
+16. `R15_pembanding_sederhana.py` — simple policies (fusion alone, either-modality alarm, confidence and disagreement gates matched retrospectively to the healthy escalation rate of S+B) and deferral burden at matched safety (Section 3.8, Table 9).
+17. `R16_alarm_dan_waktu.py` — alarm-only event metrics, longest time without warning, and time to first warning (Section 3.6).
+18. `R16b_waktu_konfirmasi.py` — real-time confirmation times on the frame timestamps (third frame of the first three-frame run) from the per-frame decisions of R14 (Section 3.6); runs on `results/` alone.
+19. `R17_bootstrap_berpasangan_biaya.py` — paired recording-level bootstrap (10,000 draws) and the 108-combination cost grid (Section 3.8).
+20. `R18_pembanding_konformal.py` — split conformal prediction comparator (Table 9, row CP).
 
 Each cell checks that the variables of the previous cells exist and writes its results to `riset_lanjutan_<cell>/`. The path `BASE_DIR` in the base notebook must point to the local copy of the dataset.
 
@@ -64,7 +69,10 @@ Each cell checks that the variables of the previous cells exist and writes its r
 | Table 7 and Section 3.6 (events and workload) | `results/R11/R11_events_max_severity.csv`, `R11_operator_burden_healthy.csv`, `R11_summary_ci.csv`, `R11_per_recording.csv` |
 | Calibration stability (Section 3.4) | `results/R12/R12_holdout_by_source.csv`, `R12_thresholds_by_source.csv`, `R12_SB_range_over_sources.csv` |
 | Section 3.2, flag rates at the selected thresholds | `results/R13/R13_indicator_sensitivity_selected_thresholds.csv` |
-| Section 3.7 and Table 8 (independent session, 18 Oct 2026) | `results/R13/R13_table_for_paper.csv`, `R13_per_recording.csv`, `R13_summary.csv`, `R13_thresholds.csv`, `R13_baseline_shift.csv` |
+| Section 3.7 and Table 8 (additional sessions, 18 Oct and 12 Dec 2026) | `results/R13/` (18 Oct) and `results/R13_S2/` (12 Dec): `R13_table_for_paper.csv`, `R13_per_recording.csv`, `R13_summary.csv`, `R13_thresholds.csv`, `R13_baseline_shift.csv` |
+| Section 3.6, alarm-only metrics and timing | `results/R16/R16_summary.csv`, `R16_events_per_recording.csv`; confirmation times `results/R16b/R16b_summary.csv`, `R16b_confirmation_times_holdout.csv` |
+| Section 3.8 and Table 9 (simple policies, conformal comparator, bootstrap, cost grid) | `results/R15/R15_summary.csv`, `R15_burden_matched_safety.csv`; `results/R18/R18_summary.csv`, `R18_holdout_healthy.csv`; `results/R17/R17_paired_bootstrap.csv`, `R17_cost_sensitivity_wins.csv` |
+| Table 10 (scope of related studies) | taken from the cited articles, not from result files |
 
 Key values (holdout, five seeds, `results/R9/R9b_mean_sd_for_paper.csv`): missed leak frames at s = 1 summed over nine faults, A = 337.20 ± 20.28, S+B = 2.40 ± 1.95; flammable-to-non-flammable errors, A = 52.80 ± 3.27, S+B = 0.00 ± 0.00; healthy coverage of S+B = 94.22 ± 0.22 %.
 
@@ -84,7 +92,7 @@ Re-running the experiments: Python 3, NumPy, pandas, scikit-learn, SciPy, Tensor
 
 ## Data availability
 
-The dataset of [25] (raw thermal-camera and MOS-sensor recordings of one acquisition session: 28 internal and 12 holdout recordings) is **private and is not included in this repository**. It is shared through Google Drive by the corresponding author (Tukadi, tukadi@itats.ac.id) on reasonable request. The cross-check (`verify_tables.py`) does not need the dataset; re-running the experiments in `code/` does.
+The dataset of [25] (raw thermal-camera and MOS-sensor recordings of one acquisition session: 28 internal and 12 holdout recordings) and the recordings of the sessions of 18 Oct and 12 Dec 2026 are **private and are not included in this repository**. It is shared through Google Drive by the corresponding author (Tukadi, tukadi@itats.ac.id) on reasonable request. The cross-check (`verify_tables.py`) does not need the dataset; re-running the experiments in `code/` does.
 
 ## License
 
@@ -95,16 +103,21 @@ Code: MIT License (`LICENSE`). Result files and figures: CC BY 4.0.
 | File | Content |
 |---|---|
 | `manifests/recording_manifest_2026-10-04.csv` | All 50 recordings of the 4 Oct 2026 session in acquisition order: ID, role (internal, holdout, calibration), start and end time, frames |
-| `manifests/pipeline_freeze_2026-12-11.csv` | SHA-256 of all configuration, threshold and weight files, frozen before new sessions |
+| `manifests/pipeline_freeze_2026-12-11.csv` | SHA-256 of all 105 configuration, threshold and weight files of the complete pipeline (models, detectors, rule, smoothing and calibration). Committed as `037801f` and pushed to GitHub on 11 Dec 2026 at 11:07:34 UTC (18:07 WIB), before the session of 12 Dec 2026 began (see the repository activity log) |
 | `manifests/archive_comparison_2026-10-23.csv` | Byte-level comparison of the pipeline files with the archive of 23 Oct 2026 (file times 17 Oct 2026) |
 | `manifests/session_2026-10-18/fault_log.csv` | Start and end time and fault code of every recording of the 18 Oct 2026 session |
+| `manifests/session_2026-12-12/fault_log.csv`, `README.md` | The same for the 12 Dec 2026 session, with notes on the failed first attempt, the repeated LPG recording, the camera-USB recordings without frames, and residual gas in the clean-air recordings |
 | `results/R14/R14_fault_draws.csv` | Every simulated fault (data set, fault, severity, seed): frames changed and SHA-256 of the corrupted arrays, to verify that a re-run reproduces the same draws |
 | `results/R14/R14_fault_masks.npz` | Bit-packed masks of the changed frames and pixels for every fault draw |
 | `results/R14/R14_per_frame_decisions.csv.gz` | Per-frame decisions of IF+MD+FA (seed 42) for configurations A, S (internal and holdout) and S+B, S+D (holdout), healthy and at s = 1 for each fault: decided class or ESCALATE, maintenance alert, and the three flags |
-| `results/R13/R13_per_recording.csv` | Per-recording decisions of the 18 Oct 2026 session, alarms, escalations and alerts separated |
+| `results/R13/R13_per_recording.csv`, `results/R13_S2/R13_per_recording.csv` | Per-recording decisions of the 18 Oct and 12 Dec 2026 sessions, alarms, escalations and alerts separated |
 
 `results/R2b/R2b_LOFO_external.csv` is the complete-holdout result of 17 Oct 2026; a re-run on 17 Nov 2026, made while the LPG holdout files were temporarily incomplete, is kept as `R2b_LOFO_external_incomplete_holdout_2026-11-17.csv` for transparency.
 
 ## Notes on scope
 
-The faults of Sections 3.1-3.6 are simulated and come from one acquisition session; the holdout is chronological within each class but not across classes (see the manifest). Section 3.7 adds one independent session with physical faults, recorded after the decision rule had been fixed. The three-frame event criterion and the 2-s episode merging gap are evaluation conventions, not operating procedures.
+The faults of Sections 3.1-3.6 are simulated and come from one acquisition session; the holdout is chronological within each class but not across classes and was used during development (see the manifest and Section 2.5). Section 3.7 adds two later sessions with physical faults, both recorded after the decision rule had been fixed on 17 Oct 2026: the session of 18 Oct 2026 predates the choice of smoothing and calibration (its clean-air recording is used in Section 3.4, its leak recordings were not used in development), and only the session of 12 Dec 2026 was recorded after the complete pipeline freeze. The three-frame event criterion and the 2-s episode merging gap are evaluation conventions, not operating procedures; the onset of a three-frame run is known only in retrospect, and its real-time confirmation (third frame) is reported separately (R16b).
+
+## Related publication of the same team
+
+Tukadi, M. Rivai, T. Mujiono, "Multi-Filter Infrared Pattern Classification for HFC Refrigerant Leakage Detection Using CNN under Outdoor Conditions", IJIES Vol. 20, No. 1, 2027, pp. 1339–1361, doi: 10.22266/ijies2027.0131.59. It uses the same thermal camera with optical filters for camera-only HFC detection on a different dataset; no recording or result is shared with this artifact.

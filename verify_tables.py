@@ -466,6 +466,13 @@ for (d_, c, v) in [('holdout', 'missed leaks', '0'), ('holdout', 'flam->nonflam'
     check('Table 9', f'CP (0.05) {d_}: {c}', v, c18.loc[(d_, 'CP (0.05)'), c], 'R18/R18_summary.csv')
 check('Table 9', 'CP (0.05) healthy holdout escalated (%)', '10.69', h18.loc['CP (0.05)', 'healthy holdout escalated (%)'], 'R18/R18_holdout_healthy.csv')
 
+# ---------- revision: real-time confirmation times (Section 3.6, R16b) ----------
+c16 = pd.read_csv(os.path.join(RES, 'R16b/R16b_summary.csv'), header=[0, 1], index_col=0)
+for (cfg, col, stat, v) in [('S+B', 'warning_confirmed_s', 'max', '1.03'), ('A', 'warning_confirmed_s', 'max', '15.82'),
+                            ('S+B', 'warning_confirmed_s', 'median', '1.02'), ('A', 'warning_confirmed_s', 'median', '1.02'),
+                            ('A', 'warning_onset_s', 'max', '14.8'), ('S+B', 'warning_onset_s', 'max', '0.0')]:
+    check('3.6', f'{cfg}: {col} ({stat})', v, c16.loc[cfg, (col, stat)], 'R16b/R16b_summary.csv')
+
 R = pd.DataFrame(ROWS, columns=['Section', 'Reported quantity', 'Manuscript', 'Source file', 'Value in file', 'Status'])
 n_ok, n_bad, n_na = (R.Status == 'OK').sum(), (R.Status.isin(['MISMATCH', 'MISSING'])).sum(), (R.Status == 'NOT-IN-EXPORT').sum()
 with open(os.path.join(ROOT, 'CROSSCHECK.md'), 'w', encoding='utf-8') as fh:
